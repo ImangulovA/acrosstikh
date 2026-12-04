@@ -1,0 +1,406 @@
+<script>
+  // ===========================================================================
+  // GAME SHELL — PLATFORM code. Loads the right day, owns the timer, persistence,
+  // backend events, the end screen and the share loop. The actual puzzle is the
+  // pluggable <GAME.component>. You should rarely need to touch this per fork.
+  // ===========================================================================
+  import { onMount, onDestroy } from 'svelte';
+  import { base } from '$app/paths';
+  import { GAME } from '$lib/game/index.js';
+  import { resolveDay, todayIndex, fmtDate, msUntilLocalMidnight } from '$lib/platform/days.js';
+  import { loadDay as loadRecord, saveDay } from '$lib/platform/storage.js';
+  import { makeTimer, fmtTime } from '$lib/platform/timer.js';
+  import { submitStart, submitFinish, fetchAgg, statsEnabled } from '$lib/platform/api.js';
+  import { applyUnlockFromUrl, isUnlocked } from '$lib/platform/unlock.js';
+
+  let dayIdx = $state(0);
+  let puzzle = $state(null);
+  let record = $state(null);
+  let view = $state('loading'); // loading | intro | play | end | empty
+  let isFuture = $state(false);
+  let agg = $state(null); // global cross-player numbers for this day
+  let untilMidnight = $state('');
+
+  let timer = null;
+  let tick = null;
+
+  onMount(() => {
+    const unlocked = applyUnlockFromUrl();
+    const requested = new URLSearchParams(location.search).get('day');
+    dayIdx = resolveDay(requested, new Date(), unlocked);
+    puzzle = GAME.loadDay(dayIdx);
+    if (!puzzle) {
+      view = 'empty';
+      return;
+    }
+    isFuture = dayIdx > todayIndex();
+    record = loadRecord(dayIdx);
+
+    timer = makeTimer(record.elapsedMs || 0);
+
+    if (record.finished) {
+      view = 'end';
+      loadAgg({ settle: true });
+    } else if (record.started) {
+      timer.start();
+      view = 'play';
+    } else {
+      view = 'intro';
+    }
+
+    tick = setInterval(() => {
+      untilMidnight = fmtTime(msUntilLocalMidnight());
+    }, 30000);
+    untilMidnight = fmtTime(msUntilLocalMidnight());
+  });
+
+  onDestroy(() => {
+    timer?.destroy();
+    if (tick) clearInterval(tick);
+  });
+
+  function persist() {
+    saveDay(dayIdx, record);
+  }
+
+  function beginPlay() {
+    view = 'play';
+  }
+
+  // --- callbacks handed to the game component -------------------------------
+  function handleStart() {
+    if (!record.started) {
+      record.started = true;
+      record.startedAt = Date.now();
+      record.live = dayIdx === todayIndex();
+      timer.start();
+      persist();
+      submitStart(dayIdx);
+    }
+  }
+
+  function handleProgress(state) {
+    record.state = state;
+    record.elapsedMs = timer.elapsed();
+    persist();
+  }
+
+  async function handleFinish(result) {
+    const ms = timer.stop();
+    record.finished = true;
+    record.finishedAt = Date.now();
+    record.elapsedMs = ms;
+    record.result = { ...result, ms };
+    persist();
+    view = 'end';
+    // Wait for the finish to be recorded before reading aggregates, so the end
+    // screen counts our own solve. (settle: true adds a short buffer on top, in
+    // case D1's read-after-write lags slightly behind the write ack.)
+    await submitFinish(dayIdx, ms, GAME.scoreOf ? GAME.scoreOf(record.result) : null);
+    loadAgg({ settle: true });
+  }
+
+  // --- end screen -----------------------------------------------------------
+  const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+  async function loadAgg({ settle = false } = {}) {
+    if (!statsEnabled()) return;
+    agg = await fetchAgg([dayIdx]);
+    if (settle) {
+      // Give a just-submitted finish a moment to become visible, then refresh
+      // so our own solve is reflected in the counts and time distribution.
+      await sleep(1200);
+      const fresh = await fetchAgg([dayIdx]);
+      if (fresh) agg = fresh;
+    }
+  }
+
+  function dayAgg() {
+    return agg?.agg?.[dayIdx] || null;
+  }
+
+  function shareText() {
+    const url = `${location.origin}${base}/`;
+    return GAME.shareLine(record.result, dayIdx, url);
+  }
+
+  let shared = $state('');
+
+  // Last-resort copy for desktop browsers without navigator.share and without a
+  // secure-context clipboard (http/file://, older browsers). Uses a hidden
+  // textarea + execCommand('copy'), which works from a user gesture almost
+  // everywhere.
+  function legacyCopy(text) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      const ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function flashCopied() {
+    shared = 'Скопировано!';
+    setTimeout(() => (shared = ''), 2000);
+  }
+
+  async function share() {
+    const text = shareText();
+
+    // Native share sheet (mainly mobile, some desktop browsers).
+    if (navigator.share) {
+      try {
+        await navigator.share({ text });
+        shared = '';
+        return;
+      } catch (e) {
+        // User cancelled the share sheet on purpose — do nothing, don't copy.
+        if (e && e.name === 'AbortError') return;
+        // Any other failure: fall through to clipboard copy below.
+      }
+    }
+
+    // Secure-context clipboard API.
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      try {
+        await navigator.clipboard.writeText(text);
+        flashCopied();
+        return;
+      } catch (e) {
+        /* fall through to legacy copy */
+      }
+    }
+
+    // Last resort for http/file:// and older desktop browsers.
+    if (legacyCopy(text)) {
+      flashCopied();
+    } else {
+      shared = 'Не вышло скопировать';
+    }
+  }
+
+  // Game-supplied end stats ([{num, lbl}]), or the default moves + time pair.
+  function endStats() {
+    if (GAME.endStats) return GAME.endStats(record.result, record.elapsedMs);
+    return [
+      { num: record.result?.moves ?? '—', lbl: 'ходов' },
+      { num: fmtTime(record.elapsedMs), lbl: 'время' }
+    ];
+  }
+
+  const pct = (x) => Math.round((x || 0) * 100);
+</script>
+
+{#if view === 'loading'}
+  <p class="status">Загрузка…</p>
+{:else if view === 'empty'}
+  <div class="card">
+    <h1>Нет данных на этот день</h1>
+    <p class="muted">Головоломки на этот день ещё нет. <a href="{base}/archive">Открыть архив →</a></p>
+  </div>
+{:else}
+  <div class="daybar">
+    <span class="daychip" class:future={isFuture}>
+      #{dayIdx} · {fmtDate(dayIdx)}{#if isFuture} · превью{/if}
+    </span>
+  </div>
+
+  {#if view === 'intro'}
+    <div class="card intro">
+      <h1>{GAME.title}</h1>
+      <p class="muted">{GAME.tagline}</p>
+      {#if isFuture}<p class="future-note">🔓 Режим автора: будущий день</p>{/if}
+      <button class="primary" onclick={beginPlay}>Играть</button>
+    </div>
+  {/if}
+
+  {#if view === 'play'}
+    <div class="card play">
+      <GAME.component
+        {puzzle}
+        {dayIdx}
+        {timer}
+        saved={record.state}
+        onstart={handleStart}
+        onprogress={handleProgress}
+        onfinish={handleFinish}
+      />
+    </div>
+  {/if}
+
+  {#if view === 'end'}
+    <div class="card end">
+      <h1>{GAME.endTitle ? GAME.endTitle(record.result) : record.result?.won ? '💡 Готово!' : 'Конец'}</h1>
+      <div class="bigstats">
+        {#each endStats() as st}
+          <div><span class="num">{st.num}</span><span class="lbl">{st.lbl}</span></div>
+        {/each}
+      </div>
+      {#if GAME.endComponent}
+        <GAME.endComponent {puzzle} {dayIdx} result={record.result} />
+      {/if}
+
+      {#if dayAgg()}
+        <div class="global">
+          <h2>Все игроки</h2>
+          <div class="grow">
+            <div><span class="num">{dayAgg().started}</span><span class="lbl">начали</span></div>
+            <div><span class="num">{pct(dayAgg().finishRate)}%</span><span class="lbl">дошли до конца</span></div>
+            <div><span class="num">{fmtTime(dayAgg().avgMs)}</span><span class="lbl">среднее время</span></div>
+          </div>
+        </div>
+      {/if}
+
+      <div class="actions">
+        <button class="primary" onclick={share}>Поделиться</button>
+        <a class="ghost" href="{base}/stats">Вся статистика →</a>
+      </div>
+      {#if shared}<p class="copied">{shared}</p>{/if}
+
+      <p class="nextgame">Новая игра через {untilMidnight}</p>
+    </div>
+  {/if}
+{/if}
+
+<style>
+  .status {
+    text-align: center;
+    color: var(--muted);
+    margin-top: 40px;
+  }
+  .daybar {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 12px;
+  }
+  .daychip {
+    font-family: var(--mono);
+    font-size: 13px;
+    border: var(--border);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    border-radius: 999px;
+    padding: 4px 12px;
+  }
+  .daychip.future {
+    border-style: dashed;
+    color: var(--accent-2);
+  }
+  .card {
+    background: var(--surface);
+    border: var(--border);
+    box-shadow: var(--shadow);
+    border-radius: 14px;
+    padding: 22px;
+  }
+  .card.play {
+    padding: 10px;
+  }
+  @media (max-width: 600px) {
+    .card.play {
+      padding: 4px;
+    }
+  }
+  .intro,
+  .end {
+    max-width: 560px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  h1 {
+    margin: 0 0 8px;
+    font-size: 26px;
+  }
+  h2 {
+    font-size: 16px;
+    margin: 0 0 10px;
+  }
+  .muted {
+    color: var(--muted);
+  }
+  .future-note {
+    color: var(--accent-2);
+    font-weight: 600;
+  }
+  .primary {
+    border: var(--border);
+    background: var(--accent);
+    color: #111;
+    box-shadow: var(--shadow);
+    border-radius: 10px;
+    padding: 10px 22px;
+    font-weight: 800;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  .primary:active {
+    transform: translate(2px, 2px);
+    box-shadow: none;
+  }
+  .ghost {
+    color: var(--ink);
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 15px;
+  }
+  .ghost:hover {
+    text-decoration: underline;
+  }
+  .bigstats,
+  .grow {
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+    margin: 16px 0;
+  }
+  .bigstats div,
+  .grow div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .num {
+    font-family: var(--mono);
+    font-size: 28px;
+    font-weight: 700;
+  }
+  .grow .num {
+    font-size: 22px;
+  }
+  .lbl {
+    color: var(--muted);
+    font-size: 12px;
+  }
+  .global {
+    border-top: var(--border);
+    margin-top: 16px;
+    padding-top: 14px;
+  }
+  .actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 18px;
+  }
+  .copied {
+    color: var(--good);
+    font-size: 14px;
+    margin: 8px 0 0;
+  }
+  .nextgame {
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 13px;
+    margin: 16px 0 0;
+  }
+</style>

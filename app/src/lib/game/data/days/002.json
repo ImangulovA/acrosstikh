@@ -1,0 +1,206 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-01",
+  "title": "Знаете ли вы 1",
+  "date": null,
+  "fact": "Хорст Реллеке превратил заброшенный фабричный корпус в стеклянного слона.",
+  "key": "Хорст Реллеке",
+  "key_src": "article_title",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Реллеке, Хорст",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D0%B5%2C_%D0%A5%D0%BE%D1%80%D1%81%D1%82"
+  },
+  "author": "Факт: русская Википедия, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-12#1%E2%80%944_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 716
+  },
+  "clues": [
+    {
+      "clue": "Экономика; система производительных сил и производственных отношений",
+      "answer": "ХОЗЯЙСТВО",
+      "display": "хозяйство",
+      "cells": [
+        1,
+        26,
+        22,
+        54,
+        41,
+        60,
+        19,
+        48,
+        59
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L177390"
+    },
+    {
+      "clue": "Персонаж древнегреческой мифологии, чудовищный двуглавый пёс",
+      "answer": "ОРФ",
+      "display": "Орф",
+      "cells": [
+        2,
+        17,
+        33
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q336230"
+    },
+    {
+      "clue": "Американский кинорежиссёр, актёр, продюсер и сценарист",
+      "answer": "РОБРАЙНЕР",
+      "display": "Роб Райнер",
+      "cells": [
+        44,
+        62,
+        35,
+        36,
+        23,
+        32,
+        55,
+        51,
+        25
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q287607"
+    },
+    {
+      "clue": "Лицо мужского пола по отношению к родителям",
+      "answer": "СЫН",
+      "display": "сын",
+      "cells": [
+        4,
+        31,
+        56
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1117214"
+    },
+    {
+      "clue": "Открытая короткая небольшого объёма маечка как предмет летней женской одежды",
+      "answer": "ТОП",
+      "display": "топ",
+      "cells": [
+        5,
+        57,
+        13
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%BE%D0%BF"
+    },
+    {
+      "clue": "Город в Ярославской области России",
+      "answer": "РЫБИНСК",
+      "display": "Рыбинск",
+      "cells": [
+        3,
+        40,
+        24,
+        20,
+        30,
+        47,
+        11
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q193413"
+    },
+    {
+      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "answer": "ЕВАНГЕЛИОН",
+      "display": "Евангелион",
+      "cells": [
+        15,
+        16,
+        64,
+        63,
+        58,
+        12,
+        61,
+        37,
+        43,
+        29
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q662"
+    },
+    {
+      "clue": "Белорусский певец, рэпер и автор песен",
+      "answer": "ЛСП",
+      "display": "ЛСП",
+      "cells": [
+        8,
+        49,
+        45
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q18400720"
+    },
+    {
+      "clue": "Узкая полоса света, исходящая от какого-нибудь светящегося предмета",
+      "answer": "ЛУЧ",
+      "display": "луч",
+      "cells": [
+        9,
+        46,
+        38
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D1%83%D1%87"
+    },
+    {
+      "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
+      "answer": "ЕЛКА",
+      "display": "Ёлка",
+      "cells": [
+        28,
+        53,
+        52,
+        18
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%91%D0%BB%D0%BA%D0%B0"
+    },
+    {
+      "clue": "Деревянный духовой музыкальный инструмент",
+      "answer": "КЛАРНЕТ",
+      "display": "Кларнет",
+      "cells": [
+        42,
+        21,
+        34,
+        14,
+        39,
+        7,
+        50
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q8343"
+    },
+    {
+      "clue": "Вид пресноводных рыб",
+      "answer": "ЕРШ",
+      "display": "Ёрш",
+      "cells": [
+        10,
+        6,
+        27
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q187981"
+    }
+  ]
+}

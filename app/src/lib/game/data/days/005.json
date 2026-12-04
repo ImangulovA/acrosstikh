@@ -1,0 +1,247 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-04",
+  "title": "Знаете ли вы 4",
+  "date": null,
+  "fact": "Часы веронских ворот «озвучил» колокол кондотьера, переехавший с одной средневековой башни на другую.",
+  "key": "веронских ворот",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Портони-делла-Бра",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D1%82%D0%BE%D0%BD%D0%B8-%D0%B4%D0%B5%D0%BB%D0%BB%D0%B0-%D0%91%D1%80%D0%B0"
+  },
+  "author": "Факт: русская Википедия, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-09#20%E2%80%9423_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 18.1
+  },
+  "clues": [
+    {
+      "clue": "Химический элемент",
+      "answer": "ВОДОРОД",
+      "display": "Водород",
+      "cells": [
+        5,
+        71,
+        56,
+        27,
+        7,
+        19,
+        36
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q556"
+    },
+    {
+      "clue": "Часть света, где лежат Франция и Италия",
+      "answer": "ЕВРОПА",
+      "display": "Европа",
+      "cells": [
+        6,
+        70,
+        41,
+        17,
+        43,
+        49
+      ],
+      "clue_src": "manual",
+      "clue_license": "own (Amal)",
+      "clue_url": null
+    },
+    {
+      "clue": "Мальчик или девочка в раннем возрасте",
+      "answer": "РЕБЕНОК",
+      "display": "ребёнок",
+      "cells": [
+        16,
+        40,
+        73,
+        47,
+        78,
+        69,
+        33
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1117215"
+    },
+    {
+      "clue": "Древнегреческое мужское имя",
+      "answer": "ОДИССЕЙ",
+      "display": "Одиссей",
+      "cells": [
+        37,
+        80,
+        12,
+        60,
+        3,
+        62,
+        53
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B4%D0%B8%D1%81%D1%81%D0%B5%D0%B9"
+    },
+    {
+      "clue": "Российская певица, автор песен, композитор, актриса",
+      "answer": "НЮША",
+      "display": "Нюша",
+      "cells": [
+        64,
+        85,
+        75,
+        2
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q125666"
+    },
+    {
+      "clue": "Явление или проявление чего-либо",
+      "answer": "СЛУЧАЙ",
+      "display": "случай",
+      "cells": [
+        54,
+        28,
+        82,
+        1,
+        79,
+        72
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B9"
+    },
+    {
+      "clue": "Государство на Аравийском полуострове",
+      "answer": "КУВЕЙТ",
+      "display": "Кувейт",
+      "cells": [
+        30,
+        84,
+        50,
+        44,
+        59,
+        38
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q817"
+    },
+    {
+      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
+      "answer": "ИЗВНЕ",
+      "display": "Извне",
+      "cells": [
+        24,
+        20,
+        21,
+        35,
+        65
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
+    },
+    {
+      "clue": "Американский рестлер и актёр",
+      "answer": "ХАЛКХОГАН",
+      "display": "Халк Хоган",
+      "cells": [
+        13,
+        42,
+        32,
+        11,
+        48,
+        29,
+        83,
+        74,
+        9
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q44176"
+    },
+    {
+      "clue": "Незаконнорождённый потомок благородного родителя",
+      "answer": "ВЫРОДОК",
+      "display": "выродок",
+      "cells": [
+        14,
+        4,
+        81,
+        31,
+        63,
+        55,
+        26
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q4468679"
+    },
+    {
+      "clue": "Химический элемент с порядковым номером 50",
+      "answer": "ОЛОВО",
+      "display": "Олово",
+      "cells": [
+        8,
+        25,
+        34,
+        66,
+        15
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1096"
+    },
+    {
+      "clue": "Способность говорить",
+      "answer": "РЕЧЬ",
+      "display": "речь",
+      "cells": [
+        45,
+        67,
+        23,
+        39
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L158290"
+    },
+    {
+      "clue": "Род растений",
+      "answer": "ОРЕШНИК",
+      "display": "Орешник",
+      "cells": [
+        58,
+        61,
+        46,
+        51,
+        57,
+        52,
+        68
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q145889"
+    },
+    {
+      "clue": "Государство на севере Африки",
+      "answer": "ТУНИС",
+      "display": "Тунис",
+      "cells": [
+        18,
+        22,
+        76,
+        77,
+        10
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q948"
+    }
+  ]
+}
