@@ -14,7 +14,7 @@ const WORD_PENALTY_S = 90;
 
 export const GAME = {
   id: 'acrostic-ru', // MUST stay stable: namespaces saved progress and backend rows
-  title: 'Акростих',
+  title: 'Акросстих',
   tagline: 'Угадайте слова по подсказкам и откройте спрятанный факт. Один акростих в день.',
 
   // Day 0 = 5 December 2026 (monthIndex 11 = December).

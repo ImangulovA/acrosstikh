@@ -4,10 +4,10 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "KIT_OUT_DIR=$HOME/.cache/sporcle-dailies/node/acrostic-ru/svelte-kit vite dev",
+    "dev": "vite dev",
     "prebuild": "node ../scripts/validate_days.mjs",
-    "build": "KIT_OUT_DIR=$HOME/.cache/sporcle-dailies/node/acrostic-ru/svelte-kit vite build",
-    "preview": "KIT_OUT_DIR=$HOME/.cache/sporcle-dailies/node/acrostic-ru/svelte-kit vite preview",
+    "build": "vite build",
+    "preview": "vite preview",
     "test": "node ../scripts/test_matching.mjs",
     "validate": "node ../scripts/validate_days.mjs"
   },

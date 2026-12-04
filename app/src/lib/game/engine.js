@@ -185,7 +185,7 @@ export function createEngine(P, S) {
   function feedbackFor(fresh) {
     const t = fresh[0];
     if (t.kind === 'key') return 'Ключ разгадан: открыты первые буквы всех слов';
-    if (t.kind === 'answer') return `Подсказка ${t.c + 1}: ${P.clues[t.c].answer.toUpperCase()}`;
+    if (t.kind === 'answer') return `Подсказка ${t.c + 1}: ${(P.clues[t.c].display || P.clues[t.c].answer).toUpperCase()}`;
     return fresh.length > 1 ? `Слово из текста, ${fresh.length} места` : 'Слово из текста';
   }
 

@@ -10,7 +10,7 @@
   // the view: one answer box for every clue, the fact grid, the clue column.
   // ===========================================================================
   import { onMount, onDestroy, tick, untrack } from 'svelte';
-  import { normChar, parseFact } from './acrostic-core.js';
+  import { normChar, parseFact, answerWords, answerPattern, wordsLabel } from './acrostic-core.js';
   import { createEngine, restoreState, mapKeys, keyBreaks, LATIN, KB_ROWS } from './engine.js';
 
   let { puzzle, dayIdx, timer, saved = null, onstart, onprogress, onfinish } = $props();
@@ -20,6 +20,14 @@
   const N = G.letters.length;
   const K = P.clues.length;
   const breaks = keyBreaks(P);
+  // Multi-word answers: word lengths from clues[].display; ends[c] maps the index of a
+  // word's last letter to the separator that follows it (' ' or '-').
+  const AW = P.clues.map(answerWords);
+  // groups[c] = [{ js: [letter indexes of one word], sep }] so a word wraps as a unit.
+  const groups = AW.map((ws) => {
+    let i = 0;
+    return ws.map((w) => ({ js: Array.from({ length: w.len }, () => i++), sep: w.sep }));
+  });
   const TIMER_CAP_MS = 99 * 60 * 1000 + 59 * 1000; // display cap 99:59
   const SETTINGS_KEY = 'acrostic-ru:settings';
 
@@ -340,7 +348,7 @@
 <div class="acro" class:free-typing={settings.freeTyping} class:helpers-on={settings.helpers} class:is-paused={paused}>
   <header class="top">
     <div class="brand">
-      <h2>{P.title || 'Акростих'}</h2>
+      <h2>{P.title || 'Акросстих'}</h2>
       <p class="muted">{[P.date, `${K} слов, ${N} букв`].filter(Boolean).join(' · ')}</p>
     </div>
     <div class="tools">
@@ -401,10 +409,18 @@
           <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions -->
           <div class="clue-head" onclick={() => onCellClick(cl.cells[0], 'clue')}>
             <span class="clue-text">{cl.clue}</span>
-            <span class="clue-len" title="букв в ответе">{cl.answer.length}</span>
+            {#if AW[c].length > 1}
+              <span class="clue-words" title="ответ из нескольких слов">{wordsLabel(AW[c].length)}</span>
+              <span class="clue-len" title="букв в каждом слове">{answerPattern(AW[c])}</span>
+            {:else}
+              <span class="clue-len" title="букв в ответе">{cl.answer.length}</span>
+            {/if}
           </div>
           <div class="row">
-            {#each cl.cells as n, j}
+            {#each groups[c] as g}
+            <span class="r-word">
+            {#each g.js as j}
+              {@const n = cl.cells[j]}
               <button
                 type="button"
                 class="cell r-cell"
@@ -418,6 +434,9 @@
                 aria-label={`Подсказка ${c + 1}, буква ${j + 1}, клетка ${n}`}
                 onclick={() => onCellClick(n, 'clue')}
               ><span class="num">{n}</span><span class="ch">{S.entries[n] || ''}</span></button>
+            {/each}
+            {#if g.sep === '-'}<span class="w-hyph" aria-hidden="true">-</span>{/if}
+            </span>
             {/each}
           </div>
         </li>
@@ -596,9 +615,13 @@
   .clue.hit { animation: clue-hit 0.9s ease-out; }
   @keyframes clue-hit { from { background: var(--accent-soft); } to { background: var(--surface); } }
   .clue-text { flex: 1; }
-  .clue-len { font-size: 12px; color: var(--muted); }
+  .clue-len { font-size: 12px; color: var(--muted); white-space: nowrap; }
+  .clue-words { font-size: 11px; font-weight: 700; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 1px 7px; white-space: nowrap; margin-left: auto; }
+  .clue-words + .clue-len { margin-left: 0; }
+  .r-word { display: flex; flex-wrap: wrap; gap: 2px; max-width: 100%; }
+  .w-hyph { width: 10px; flex: none; display: grid; place-items: center; font-weight: 700; color: var(--muted); }
   .clue.solved .clue-len::after { content: ' ✓'; color: var(--ok); }
-  .row { display: flex; flex-wrap: wrap; gap: 2px; margin-top: 6px; }
+  .row { display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 6px; }
   .r-cell { --cell: var(--rcell); }
   .r-cell.initial { border-color: var(--initial); border-width: 2px; }
   .r-cell.initial:not(.known) { background: var(--initial-soft); }

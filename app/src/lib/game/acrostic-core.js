@@ -114,3 +114,36 @@ export function labelFor(i, clue) {
   return (clue && clue.label) || LABELS[i] || String(i + 1);
 }
 
+
+/**
+ * Word structure of a clue answer, from its `display` form.
+ * Returns [{ len, sep }] where sep is the separator after the word ('' for the last,
+ * ' ' for a space, '-' for a hyphen). Falls back to one word when `display` is missing
+ * or does not normalize to `answer`.
+ */
+export function answerWords(clue) {
+  const one = [{ len: clue.answer.length, sep: '' }];
+  if (!clue.display || normalize(clue.display) !== clue.answer) return one;
+  const parts = String(clue.display).trim().split(/([\s\-‐-―]+)/);
+  const out = [];
+  for (let i = 0; i < parts.length; i += 2) {
+    const len = normalize(parts[i]).length;
+    if (!len) continue;
+    const sepRaw = parts[i + 1] || '';
+    out.push({ len, sep: /\S/.test(sepRaw) ? '-' : sepRaw ? ' ' : '' });
+  }
+  if (out.length) out[out.length - 1].sep = '';
+  return out.length > 1 ? out : one;
+}
+
+/** "3 + 7" for two words, "5-8" for a hyphenated answer, "10" for one word. */
+export function answerPattern(words) {
+  return words.map((w, i) => w.len + (i < words.length - 1 ? (w.sep === '-' ? '-' : ' + ') : '')).join('');
+}
+
+/** Russian plural for "N слов". */
+export function wordsLabel(n) {
+  const m10 = n % 10, m100 = n % 100;
+  const w = m10 === 1 && m100 !== 11 ? 'слово' : m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? 'слова' : 'слов';
+  return `${n} ${w}`;
+}
