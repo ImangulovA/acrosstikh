@@ -20,4 +20,4 @@ export const UNLOCK_PASSWORD = '';
 // header button renders and nothing is ever fetched (the game stays local-only).
 // Local dev: `node tools/acct_mock.mjs` (or `wrangler dev`) on :8787 + the vite
 // /api proxy in vite.config.js.
-export const ACCOUNTS_API = '';
+export const ACCOUNTS_API = '/api';
