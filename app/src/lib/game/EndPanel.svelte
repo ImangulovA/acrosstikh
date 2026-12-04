@@ -35,14 +35,13 @@
   .lbl { color: var(--muted); font-size: 13px; margin: 8px 0 4px; }
   .keyline { display: flex; gap: 2px; flex-wrap: wrap; justify-content: center; }
   .key-cell {
-    width: clamp(20px, calc((100vw - 70px) / 12), 28px); height: 34px; border-radius: 3px; border: 1px solid #c2410c; background: #fde8d7; color: #c2410c;
-    display: grid; place-items: center; font-weight: 700; font-size: 18px;
+    width: clamp(20px, calc((100vw - 70px) / 12), 28px); height: 34px; border-radius: 4px; border: 1.5px solid var(--accent-2); background: color-mix(in srgb, var(--accent-2) 14%, var(--surface)); color: var(--accent-2);
+    display: grid; place-items: center; font-weight: 800; font-size: 18px;
   }
-  :global([data-theme='dark']) .key-cell { border-color: #ff9a5c; background: #4a2c1a; color: #ff9a5c; }
   .key-gap { width: 10px; }
   .fact {
-    margin: 12px 0 4px; padding: 10px 12px; border-left: 3px solid var(--good); background: var(--surface-2);
-    border-radius: 4px; font-size: 17px; text-align: left;
+    margin: 12px 0 4px; padding: 10px 12px; border: var(--border); border-left: 6px solid var(--good); background: var(--surface);
+    border-radius: 8px; font-size: 17px; text-align: left;
   }
   a { color: var(--ink); font-weight: 600; }
   .tally { font-size: 20px; letter-spacing: 2px; margin: 10px 0 0; word-break: break-all; }

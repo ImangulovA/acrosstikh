@@ -210,7 +210,7 @@
 {:else}
   <div class="daybar">
     <span class="daychip" class:future={isFuture}>
-      #{dayIdx} · {fmtDate(dayIdx)}{#if isFuture} · превью{/if}
+      #{dayIdx} · {fmtDate(dayIdx)}{#if isFuture}{' · превью'}{/if}
     </span>
   </div>
 

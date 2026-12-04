@@ -73,7 +73,7 @@ export function fmtDate(idx, locale = 'ru-RU') {
     day: 'numeric',
     month: 'long',
     year: 'numeric'
-  });
+  }).replace(/\s*г\.$/, '');
 }
 
 // Milliseconds from `now` until the player's next LOCAL midnight (for the
