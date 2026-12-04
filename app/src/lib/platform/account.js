@@ -122,7 +122,7 @@ function setUser(user) {
 }
 
 async function call(path, { method = 'GET', body, keepalive = false } = {}) {
-  const opts = { method, credentials: 'same-origin', keepalive };
+  const opts = { method, credentials: 'same-origin', cache: 'no-store', keepalive };
   if (method !== 'GET') {
     opts.headers = { 'Content-Type': 'application/json', 'X-Acct': '1' };
     opts.body = JSON.stringify(body ?? {});
