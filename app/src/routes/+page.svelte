@@ -234,6 +234,9 @@
     <div class="card intro">
       <h1>{GAME.title}</h1>
       <p class="muted">{GAME.tagline}</p>
+      {#if GAME.howToPlay?.length}
+        <ol class="rules">{#each GAME.howToPlay as rule}<li>{rule}</li>{/each}</ol>
+      {/if}
       {#if isFuture}<p class="future-note">🔓 Режим автора: будущий день</p>{/if}
       <button class="primary" onclick={beginPlay}>Играть</button>
     </div>
@@ -352,6 +355,26 @@
     .card.play {
       padding: 4px;
     }
+  }
+  .rules {
+    text-align: left;
+    max-width: 460px;
+    margin: 14px auto 18px;
+    padding-left: 22px;
+    display: grid;
+    gap: 6px;
+    line-height: 1.45;
+  }
+  .rules-mini {
+    margin: 0 0 12px;
+    font-size: 14px;
+  }
+  .rules-mini summary {
+    cursor: pointer;
+    color: var(--muted);
+  }
+  .rules-mini .rules {
+    margin: 8px 0 0;
   }
   .intro,
   .end {
