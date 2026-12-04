@@ -12,6 +12,7 @@
   import { makeTimer, fmtTime } from '$lib/platform/timer.js';
   import { submitStart, submitFinish, fetchAgg, statsEnabled } from '$lib/platform/api.js';
   import { applyUnlockFromUrl, isUnlocked } from '$lib/platform/unlock.js';
+  import { computeStats } from '$lib/platform/stats.js';
 
   let dayIdx = $state(0);
   let puzzle = $state(null);
@@ -20,6 +21,21 @@
   let isFuture = $state(false);
   let agg = $state(null); // global cross-player numbers for this day
   let untilMidnight = $state('');
+  let streak = $state(null); // { current, max, counted } for the end screen
+
+  // Re-read the streak whenever the end screen shows (localStorage is the source).
+  $effect(() => {
+    if (view !== 'end') return;
+    const st = computeStats();
+    streak = st ? { current: st.currentStreak, max: st.maxStreak, counted: st.streakDays.includes(dayIdx) } : null;
+  });
+
+  const daysWord = (n) => {
+    const m10 = n % 10, m100 = n % 100;
+    if (m10 === 1 && m100 !== 11) return 'день';
+    if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return 'дня';
+    return 'дней';
+  };
 
   let timer = null;
   let tick = null;
@@ -249,6 +265,14 @@
         <GAME.endComponent {puzzle} {dayIdx} result={record.result} />
       {/if}
 
+      {#if streak}
+        <p class="streak">
+          <span class="fire">🔥</span> Серия: <b>{streak.current} {daysWord(streak.current)}</b>
+          {#if streak.max > streak.current}<span class="rec">· рекорд {streak.max}</span>{/if}
+          {#if !streak.counted}<span class="why">Этот день пройден из архива и в серию не идёт.</span>{/if}
+        </p>
+      {/if}
+
       {#if dayAgg()}
         <div class="global">
           <h2>Все игроки</h2>
@@ -272,6 +296,25 @@
 {/if}
 
 <style>
+  .streak {
+    margin: 4px 0 16px;
+    font-size: 17px;
+    text-align: center;
+  }
+  .streak .fire {
+    font-size: 22px;
+    vertical-align: -2px;
+  }
+  .streak .rec {
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .streak .why {
+    display: block;
+    margin-top: 4px;
+    color: var(--muted);
+    font-size: 13px;
+  }
   .status {
     text-align: center;
     color: var(--muted);

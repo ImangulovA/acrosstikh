@@ -57,6 +57,7 @@ export function computeStats(now = new Date()) {
     later: fin.length - liveCount,
     currentStreak,
     maxStreak,
+    streakDays: streak.counted,
     avgMs: times.length ? sum(times) / times.length : 0,
     bestMs: times.length ? Math.min(...times) : 0,
     scored: scores.length > 0,
