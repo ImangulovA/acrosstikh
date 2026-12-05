@@ -158,12 +158,12 @@
     tryMatch(v);
   }
 
-  function tryMatch(text) {
-    const r = eng.match(text);
+  function tryMatch(text, final = false) {
+    const { box, hit: r } = eng.match(text, { final });
+    if (box !== null) inputEl.value = box;
     if (!r) return false;
-    inputEl.value = '';
+    if (r.already) { if (!r.quiet) toast(r.message); save(); return true; }
     toast(r.message);
-    if (r.already) { save(); return true; }
     const f = r.first;
     if (f.kind === 'answer') showCursor = true; // a key / fact-word hit has no single clue to point at
     setCursor(f.cells[0], f.kind === 'word' ? 'grid' : 'clue');
@@ -178,7 +178,7 @@
     if (S.solved) return;
     startOnce();
     if (!inputEl.value.trim()) return;
-    if (tryMatch(inputEl.value)) return;
+    if (tryMatch(inputEl.value, true)) return;
     S.misses++;
     shake = false;
     tick().then(() => { shake = true; });
@@ -310,7 +310,7 @@
   // ---- global bindings
   function onBoxKey(e) {
     if (e.key === 'Enter') { e.preventDefault(); submit(); }
-    else if (e.key === 'Escape') { e.preventDefault(); inputEl.value = ''; eng.resetChain(); }
+    else if (e.key === 'Escape') { e.preventDefault(); inputEl.value = ''; eng.resetHeld(); }
     else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); jumpClue(e.key === 'ArrowDown' ? 1 : -1); scrollToCursor(); }
   }
   function onDocKey(e) {

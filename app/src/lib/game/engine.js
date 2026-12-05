@@ -123,12 +123,15 @@ export function createEngine(P, S) {
   const targets = buildTargets(P, G);
 
   // Matching runs per keystroke, so a short target can fire inside a longer one
-  // ("ОЗЕРО" inside the key "ОЗЕРО БАЙКАЛ", "НА" inside "НАРОД"). The box is cleared
-  // on every hit, so `chain` keeps the text of the last hit while it is still the
-  // start of some longer target, and chain + box is tried as well.
-  let chain = '';
+  // ("БОЛЬ" inside "БОЛЬШЕ", "НА" inside "НАРОД", "ОЗЕРО" inside the key "ОЗЕРО БАЙКАЛ").
+  // Such a hit is counted at once but its text stays in the box (`held`) while it is
+  // still the start of a longer target with unopened cells, so the player simply keeps
+  // typing. If the next letters lead elsewhere, the held part is dropped from the box
+  // and the rest is matched on its own.
+  let held = '';
+  const isOpen = (list) => list.some((t) => t.cells.some((n) => !S.known[n]));
   function startsLonger(s) {
-    for (const t of targets.keys()) if (t.length > s.length && t.startsWith(s)) return true;
+    for (const [t, list] of targets) if (t.length > s.length && t.startsWith(s) && isOpen(list)) return true;
     return false;
   }
 
@@ -154,32 +157,47 @@ export function createEngine(P, S) {
   }
 
   /**
-   * Try one box text against all targets.
-   * Returns null on no hit; otherwise { already, fresh, first, newly, message }.
-   * `already` = every hit was filled before (the box is still cleared by the caller).
+   * Try the box text against all targets.
+   * Returns { box, hit }:
+   *   box = the text the box must show now, or null to leave it as typed;
+   *   hit = null, or { already, fresh, first, newly, message }
+   *         (`already` = every hit was filled before).
+   * `final` (Enter): never hold, the box is cleared on a hit.
    */
-  function match(text) {
+  function match(text, { final = false } = {}) {
     const k = normalize(text);
-    if (!k) return null;
-    const tries = chain ? [chain + k, k] : [k];
-    const hits = [];
-    for (const s of tries) for (const t of targets.get(s) || []) if (!hits.includes(t)) hits.push(t);
-    const nextChain = tries.find(startsLonger) || '';
-    if (!hits.length) {
-      if (chain && !startsLonger(chain + k)) chain = '';
-      return null;
+    if (held && !k.startsWith(held)) held = ''; // erased into the held part: plain text again
+    if (!k) return { box: null, hit: null };
+    const rest = held ? k.slice(held.length) : '';
+    if (rest && !targets.has(k) && !startsLonger(k) && (targets.has(rest) || startsLonger(rest))) {
+      // the held hit is not continued but a new word is begun: drop the held part, match the rest
+      // (a letter that begins nothing stays visible as a typo, Backspace returns to the held text)
+      held = '';
+      const r = match(rest, { final });
+      return { box: r.box ?? rest, hit: r.hit };
     }
-    chain = nextChain;
+    const hits = targets.get(k) || [];
+    if (!hits.length) return { box: null, hit: null };
+    // after the hit is filled: hold the text only while a longer unopened target starts with it
+    const hold = () => {
+      const keep = !final && startsLonger(k);
+      held = keep ? k : '';
+      return keep;
+    };
     const fresh = hits.filter((t) => t.cells.some((n) => !S.known[n]));
     if (hits.some((t) => t.kind === 'key') && !S.keySolved) S.keySolved = true;
-    if (!fresh.length) return { already: true, fresh: [], first: null, newly: [], message: 'Уже открыто' };
+    if (!fresh.length) {
+      const keep = hold();
+      return { box: keep ? null : '', hit: { already: true, quiet: keep, fresh: [], first: null, newly: [], message: 'Уже открыто' } };
+    }
     S.guesses++;
     const newly = [];
     for (const t of fresh) {
       fillCells(t.cells, t.kind === 'answer' ? 'answer' : 'text', newly);
       if (t.kind === 'key') S.keySolved = true;
     }
-    return { already: false, fresh, first: fresh[0], newly, message: feedbackFor(fresh) };
+    const keep = hold();
+    return { box: keep ? null : '', hit: { already: false, fresh, first: fresh[0], newly, message: feedbackFor(fresh) } };
   }
 
   function feedbackFor(fresh) {
@@ -230,7 +248,7 @@ export function createEngine(P, S) {
   return {
     P, G, N, owner, targets, match, isComplete, knownCount, typeLetter, eraseLetter,
     revealLetter, revealWord, giveUp, acceptIfComplete,
-    resetChain() { chain = ''; },
+    resetHeld() { held = ''; },
     keyBreaks: () => keyBreaks(P)
   };
 }

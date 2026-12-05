@@ -9,14 +9,24 @@ import { normalize } from '../app/src/lib/game/acrostic-core.js';
 
 const daysDir = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'app', 'src', 'lib', 'game', 'data', 'days');
 
-/** Simulate the answer box: one keystroke at a time, the box clears on a hit. */
-function typeText(eng, text) {
-  let box = '';
+/** Simulate the answer box: one keystroke at a time; '<' = Backspace. Returns the box text. */
+function typeText(eng, text, box = '') {
   for (const ch of text) {
-    box += ch;
-    if (eng.match(box)) box = '';
+    box = ch === '<' ? box.slice(0, -1) : box + ch;
+    const r = eng.match(box);
+    if (r.box !== null) box = r.box;
   }
+  return box;
 }
+
+/** All targets (answers, fact words, key) where one is a strict prefix of another. */
+function prefixPairs(eng) {
+  const keys = [...eng.targets.keys()];
+  const out = [];
+  for (const a of keys) for (const b of keys) if (b.length > a.length && b.startsWith(a)) out.push([a, b]);
+  return out;
+}
+const opened = (S, eng, s) => eng.targets.get(s).every((t) => t.cells.every((n) => S.known[n]));
 
 let total = 0, passed = 0;
 const check = (ok, msg) => { total++; if (ok) passed++; else console.log('FAIL ' + msg); };
@@ -39,7 +49,24 @@ for (const f of fs.readdirSync(daysDir).filter((x) => /^\d+\.json$/.test(x)).sor
   const firsts = P.clues.every((cl, c) => S.entries[cl.cells[0]] === cl.answer[0] && S.known[cl.cells[0]]);
   const keyGood = S.keySolved && firsts;
   check(keyGood, `${f} key "${P.key}": keySolved=${S.keySolved}, firsts filled=${firsts}`);
-  console.log(`${f} (${P.id}): clues ${ok}/${P.clues.length}, key ${keyGood ? 'OK' : 'FAIL'}`);
+  // prefix pairs (БОЛЬ / БОЛЬШЕ): the longer one opens when typed straight through,
+  // after the short one was opened earlier, and after a typo fixed with Backspace;
+  // a held short hit followed by another word leaves only that word in the box.
+  const pairs = prefixPairs(createEngine(P, freshState(P)));
+  for (const [a, b] of pairs) {
+    for (const [how, run] of [
+      ['straight', (e) => typeText(e, b)],
+      ['short first', (e) => { typeText(e, a); return typeText(e, b, ''); }],
+      ['typo', (e) => typeText(e, a + 'Ъ<' + b.slice(a.length))],
+    ]) {
+      const S = freshState(P), e = createEngine(P, S);
+      const box = run(e);
+      // the box may keep b only while a still longer unopened target starts with it
+      const boxOk = box === '' || (box === b && pairs.some(([x, y]) => x === b && !opened(S, e, y)));
+      check(opened(S, e, a) && opened(S, e, b) && boxOk, `${f} prefix ${a}/${b} (${how}): a=${opened(S, e, a)} b=${opened(S, e, b)} box="${box}"`);
+    }
+  }
+  console.log(`${f} (${P.id}): clues ${ok}/${P.clues.length}, key ${keyGood ? 'OK' : 'FAIL'}, prefix pairs ${pairs.length}`);
 }
 console.log(`PASS ${passed}/${total}`);
 process.exit(passed === total ? 0 : 1);
