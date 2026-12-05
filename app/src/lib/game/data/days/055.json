@@ -1,0 +1,185 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-54",
+  "title": "Знаете ли вы 54",
+  "date": null,
+  "fact": "Путаница из-за фрикаделек и геев уже не раз становилась причиной скандала.",
+  "key": "фрикаделек",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Фаггот (блюдо)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B3%D0%B3%D0%BE%D1%82_%28%D0%B1%D0%BB%D1%8E%D0%B4%D0%BE%29"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-12#24%E2%80%9427_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 419,
+    "ui_lab_id": "dyk-52"
+  },
+  "clues": [
+    {
+      "clue": "Архипелаг в Океании",
+      "answer": "ФИДЖИ",
+      "display": "Фиджи",
+      "cells": [
+        13,
+        23,
+        59,
+        29,
+        6
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%84%D0%B8%D0%B4%D0%B6%D0%B8"
+    },
+    {
+      "clue": "Философское понятие",
+      "answer": "РАЗНИЦА",
+      "display": "разница",
+      "cells": [
+        48,
+        38,
+        11,
+        5,
+        9,
+        7,
+        44
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L155727"
+    },
+    {
+      "clue": "Результат такого действия",
+      "answer": "ИЗУЧЕНИЕ",
+      "display": "изучение",
+      "cells": [
+        49,
+        10,
+        2,
+        50,
+        19,
+        58,
+        51,
+        32
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5"
+    },
+    {
+      "clue": "Город в России, столица Республики Татарстан",
+      "answer": "КАЗАНЬ",
+      "display": "Казань",
+      "cells": [
+        22,
+        4,
+        35,
+        8,
+        39,
+        46
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q900"
+    },
+    {
+      "clue": "Столица штата Джорджия, США",
+      "answer": "АТЛАНТА",
+      "display": "Атланта",
+      "cells": [
+        60,
+        37,
+        61,
+        17,
+        31,
+        3,
+        62
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q23556"
+    },
+    {
+      "clue": "Тот, кто связан с кем-либо дружбой",
+      "answer": "ДРУГ",
+      "display": "друг",
+      "cells": [
+        18,
+        33,
+        28,
+        24
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1414230"
+    },
+    {
+      "clue": "Часть света, где лежат Франция и Италия",
+      "answer": "ЕВРОПА",
+      "display": "Европа",
+      "cells": [
+        26,
+        27,
+        14,
+        40,
+        47,
+        34
+      ],
+      "clue_src": "manual",
+      "clue_license": "own (Amal)",
+      "clue_url": null
+    },
+    {
+      "clue": "Государство в Юго-Восточной Азии",
+      "answer": "ЛАОС",
+      "display": "Лаос",
+      "cells": [
+        43,
+        12,
+        53,
+        36
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q819"
+    },
+    {
+      "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
+      "answer": "ЕЛКА",
+      "display": "Ёлка",
+      "cells": [
+        30,
+        20,
+        56,
+        57
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%91%D0%BB%D0%BA%D0%B0"
+    },
+    {
+      "clue": "Американский актёр, кинорежиссёр, сценарист, продюсер и крунер",
+      "answer": "КЕВИНСПЕЙСИ",
+      "display": "Кевин Спейси",
+      "cells": [
+        16,
+        21,
+        41,
+        15,
+        52,
+        45,
+        1,
+        25,
+        54,
+        55,
+        42
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q25144"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-55",
+  "title": "Знаете ли вы 55",
+  "date": null,
+  "fact": "Франсиско Франко «в честь своей победы над коммунизмом» организовал себе могилу.",
+  "key": "организовал",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Смерть и похороны Франсиско Франко",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D1%8C_%D0%B8_%D0%BF%D0%BE%D1%85%D0%BE%D1%80%D0%BE%D0%BD%D1%8B_%D0%A4%D1%80%D0%B0%D0%BD%D1%81%D0%B8%D1%81%D0%BA%D0%BE_%D0%A4%D1%80%D0%B0%D0%BD%D0%BA%D0%BE"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-12#15%E2%80%9418_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 312.5,
+    "ui_lab_id": "dyk-53"
+  },
+  "clues": [
+    {
+      "clue": "Река в России",
+      "answer": "ОБМЕН",
+      "display": "обмен",
+      "cells": [
+        28,
+        60,
+        39,
+        30,
+        4
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B1%D0%BC%D0%B5%D0%BD"
+    },
+    {
+      "clue": "Результат такого действия",
+      "answer": "РОЗЫСК",
+      "display": "розыск",
+      "cells": [
+        11,
+        63,
+        43,
+        32,
+        7,
+        8
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D0%B7%D1%8B%D1%81%D0%BA"
+    },
+    {
+      "clue": "Человекоподобное существо еврейского фольклора",
+      "answer": "ГОЛЕМ",
+      "display": "Голем",
+      "cells": [
+        64,
+        15,
+        57,
+        25,
+        62
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q215085"
+    },
+    {
+      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
+      "answer": "АВГУСТ",
+      "display": "Август",
+      "cells": [
+        56,
+        16,
+        49,
+        67,
+        19,
+        20
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q122"
+    },
+    {
+      "clue": "Тот, кто недавно поступил куда-либо, поселился где-либо и т. п",
+      "answer": "НОВИЧОК",
+      "display": "новичок",
+      "cells": [
+        51,
+        47,
+        23,
+        42,
+        17,
+        24,
+        14
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BE%D0%BA"
+    },
+    {
+      "clue": "Лекарственное средство",
+      "answer": "ИБУПРОФЕН",
+      "display": "Ибупрофен",
+      "cells": [
+        6,
+        29,
+        40,
+        27,
+        48,
+        37,
+        1,
+        18,
+        41
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q186969"
+    },
+    {
+      "clue": "Российская певица, поэт и композитор",
+      "answer": "ЗЕМФИРА",
+      "display": "Земфира",
+      "cells": [
+        53,
+        59,
+        38,
+        10,
+        65,
+        2,
+        34
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q242454"
+    },
+    {
+      "clue": "Химический элемент",
+      "answer": "ОСМИЙ",
+      "display": "Осмий",
+      "cells": [
+        54,
+        22,
+        46,
+        52,
+        26
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q751"
+    },
+    {
+      "clue": "Персонаж славянской мифологии и демонологии, колдун",
+      "answer": "ВЕДЬМАК",
+      "display": "Ведьмак",
+      "cells": [
+        55,
+        61,
+        35,
+        21,
+        44,
+        50,
+        36
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L94883"
+    },
+    {
+      "clue": "Восклицание во время кавказского танца",
+      "answer": "АССА",
+      "display": "Асса",
+      "cells": [
+        12,
+        5,
+        58,
+        3
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D1%81%D1%81%D0%B0"
+    },
+    {
+      "clue": "Столица Великобритании",
+      "answer": "ЛОНДОН",
+      "display": "Лондон",
+      "cells": [
+        66,
+        45,
+        13,
+        31,
+        9,
+        33
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%BE%D0%BD%D0%B4%D0%BE%D0%BD"
+    }
+  ]
+}

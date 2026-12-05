@@ -1,0 +1,210 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-84",
+  "title": "Знаете ли вы 84",
+  "date": null,
+  "fact": "Песня Джона Леннона сделала детский приют достопримечательностью Ливерпуля.",
+  "key": "детский приют",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Земляничная поляна (Ливерпуль)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%BB%D1%8F%D0%BD%D0%B8%D1%87%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE%D0%BB%D1%8F%D0%BD%D0%B0_%28%D0%9B%D0%B8%D0%B2%D0%B5%D1%80%D0%BF%D1%83%D0%BB%D1%8C%29"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-06#31_%D0%BC%D0%B0%D1%8F_%E2%80%94_3_%D0%B8%D1%8E%D0%BD%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 93.1,
+    "ui_lab_id": "dyk-82"
+  },
+  "clues": [
+    {
+      "clue": "Американский актёр, режиссёр, музыкант, сценарист и продюсер",
+      "answer": "ДЖОННИДЕПП",
+      "display": "Джонни Депп",
+      "cells": [
+        25,
+        7,
+        8,
+        9,
+        13,
+        44,
+        19,
+        62,
+        32,
+        64
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q37175"
+    },
+    {
+      "clue": "Часть света, где лежат Франция и Италия",
+      "answer": "ЕВРОПА",
+      "display": "Европа",
+      "cells": [
+        12,
+        61,
+        43,
+        41,
+        42,
+        17
+      ],
+      "clue_src": "manual",
+      "clue_license": "own (Amal)",
+      "clue_url": null
+    },
+    {
+      "clue": "Перемещать свои воды в каком-либо направлении",
+      "answer": "ТЕЧЬ",
+      "display": "течь",
+      "cells": [
+        49,
+        50,
+        47,
+        57
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%B5%D1%87%D1%8C"
+    },
+    {
+      "clue": "Ячейка под экипировку у персонажа; место для установки камня в экипировке",
+      "answer": "СЛОТ",
+      "display": "Слот",
+      "cells": [
+        39,
+        11,
+        54,
+        56
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BB%D0%BE%D1%82"
+    },
+    {
+      "clue": "Группа объектов с общими характеристиками",
+      "answer": "КЛАСС",
+      "display": "класс",
+      "cells": [
+        29,
+        59,
+        22,
+        55,
+        28
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L117139"
+    },
+    {
+      "clue": "Государство в Юго-Западной Азии",
+      "answer": "ИРАН",
+      "display": "Иран",
+      "cells": [
+        30,
+        33,
+        24,
+        53
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q794"
+    },
+    {
+      "clue": "Национальный парк США",
+      "answer": "ЙЕЛЛОУСТОН",
+      "display": "Йеллоустон",
+      "cells": [
+        31,
+        20,
+        23,
+        51,
+        38,
+        65,
+        3,
+        36,
+        15,
+        4
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q351"
+    },
+    {
+      "clue": "Бразильский футболист",
+      "answer": "ПЕЛЕ",
+      "display": "Пеле",
+      "cells": [
+        1,
+        2,
+        21,
+        26
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q12897"
+    },
+    {
+      "clue": "Несколько объектов, расположенных в линию или следующих один за другим",
+      "answer": "РЯД",
+      "display": "ряд",
+      "cells": [
+        63,
+        5,
+        37
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D1%8F%D0%B4"
+    },
+    {
+      "clue": "Островное государство в Северной Европе",
+      "answer": "ИСЛАНДИЯ",
+      "display": "Исландия",
+      "cells": [
+        34,
+        18,
+        66,
+        48,
+        14,
+        6,
+        60,
+        67
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q189"
+    },
+    {
+      "clue": "Штат на западе США",
+      "answer": "ЮТА",
+      "display": "Юта",
+      "cells": [
+        35,
+        40,
+        10
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%8E%D1%82%D0%B0"
+    },
+    {
+      "clue": "Город в России",
+      "answer": "ТЮМЕНЬ",
+      "display": "Тюмень",
+      "cells": [
+        27,
+        58,
+        45,
+        46,
+        16,
+        52
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D1%8E%D0%BC%D0%B5%D0%BD%D1%8C"
+    }
+  ]
+}

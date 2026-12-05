@@ -1,0 +1,190 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-37",
+  "title": "Знаете ли вы 37",
+  "date": null,
+  "fact": "Коко Шанель лишила свой костюм вытачек и воротника, зато добавила к нему цепочку.",
+  "key": "свой костюм",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Костюм Chanel",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%82%D1%8E%D0%BC_Chanel"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-04#23%E2%80%9426_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 342.5,
+    "ui_lab_id": "dyk-34"
+  },
+  "clues": [
+    {
+      "clue": "Дрянные, подлые люди; сброд, подонки",
+      "answer": "СВОЛОЧЬ",
+      "display": "сволочь",
+      "cells": [
+        17,
+        52,
+        47,
+        54,
+        38,
+        31,
+        10
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B2%D0%BE%D0%BB%D0%BE%D1%87%D1%8C"
+    },
+    {
+      "clue": "Российская социальная сеть",
+      "answer": "ВКОНТАКТЕ",
+      "display": "ВКонтакте",
+      "cells": [
+        35,
+        42,
+        2,
+        7,
+        29,
+        30,
+        21,
+        39,
+        58
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q116933"
+    },
+    {
+      "clue": "Аллотропная модификация химического элемента-кислорода",
+      "answer": "ОЗОН",
+      "display": "Озон",
+      "cells": [
+        22,
+        44,
+        19,
+        40
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q36933"
+    },
+    {
+      "clue": "Город в России, столица Республики Марий Эл",
+      "answer": "ЙОШКАРОЛА",
+      "display": "Йошкар-Ола",
+      "cells": [
+        20,
+        36,
+        5,
+        66,
+        55,
+        37,
+        64,
+        9,
+        45
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q5449"
+    },
+    {
+      "clue": "Русская фамилия",
+      "answer": "КИПЕЛОВ",
+      "display": "Кипелов",
+      "cells": [
+        1,
+        34,
+        63,
+        62,
+        11,
+        49,
+        18
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%B8%D0%BF%D0%B5%D0%BB%D0%BE%D0%B2"
+    },
+    {
+      "clue": "Непосредственный свидетель; тот, кто лично наблюдал какое-либо событие",
+      "answer": "ОЧЕВИДЕЦ",
+      "display": "очевидец",
+      "cells": [
+        4,
+        65,
+        8,
+        27,
+        41,
+        48,
+        32,
+        61
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%87%D0%B5%D0%B2%D0%B8%D0%B4%D0%B5%D1%86"
+    },
+    {
+      "clue": "Порода собак",
+      "answer": "СИБАИНУ",
+      "display": "Сиба-ину",
+      "cells": [
+        23,
+        14,
+        50,
+        6,
+        12,
+        57,
+        60
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q39315"
+    },
+    {
+      "clue": "Председатель совета директоров Apple",
+      "answer": "ТИМКУК",
+      "display": "Тим Кук",
+      "cells": [
+        46,
+        53,
+        59,
+        33,
+        67,
+        56
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q265852"
+    },
+    {
+      "clue": "Штат на западе США",
+      "answer": "ЮТА",
+      "display": "Юта",
+      "cells": [
+        25,
+        24,
+        43
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%8E%D1%82%D0%B0"
+    },
+    {
+      "clue": "Ребёнок человека или детёныш животного",
+      "answer": "МАЛЫШКА",
+      "display": "малышка",
+      "cells": [
+        26,
+        51,
+        15,
+        28,
+        13,
+        3,
+        16
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D0%B0%D0%BB%D1%8B%D1%88%D0%BA%D0%B0"
+    }
+  ]
+}

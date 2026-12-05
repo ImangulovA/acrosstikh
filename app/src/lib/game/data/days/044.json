@@ -1,0 +1,248 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-43",
+  "title": "Знаете ли вы 43",
+  "date": null,
+  "fact": "Лучший легионер нидерландского хоккея, став тренером, выиграл Лигу чемпионов со швейцарским клубом.",
+  "key": "Лучший легионер",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Симпсон, Шон",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%BF%D1%81%D0%BE%D0%BD%2C_%D0%A8%D0%BE%D0%BD"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-03#21%E2%80%9424_%D0%BC%D0%B0%D1%80%D1%82%D0%B0",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 90.5,
+    "ui_lab_id": "dyk-41"
+  },
+  "clues": [
+    {
+      "clue": "Государство на Ближнем Востоке",
+      "answer": "ЛИВАН",
+      "display": "Ливан",
+      "cells": [
+        53,
+        78,
+        38,
+        52,
+        42
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q822"
+    },
+    {
+      "clue": "Химический элемент с порядковым номером 6",
+      "answer": "УГЛЕРОД",
+      "display": "Углерод",
+      "cells": [
+        82,
+        9,
+        20,
+        18,
+        14,
+        65,
+        17
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q623"
+    },
+    {
+      "clue": "Жаргонный синоним слов «парень», «юноша», «мужчина» в молодёжном сленге",
+      "answer": "ЧУВАК",
+      "display": "чувак",
+      "cells": [
+        58,
+        57,
+        66,
+        37,
+        77
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q117560305"
+    },
+    {
+      "clue": "Головной убор, плотно облегающий голову и закрывающий уши",
+      "answer": "ШЛЕМ",
+      "display": "шлем",
+      "cells": [
+        69,
+        7,
+        13,
+        85
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q4525403"
+    },
+    {
+      "clue": "Участник игры",
+      "answer": "ИГРОК",
+      "display": "игрок",
+      "cells": [
+        62,
+        50,
+        75,
+        45,
+        25
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L111775"
+    },
+    {
+      "clue": "Государство в Юго-Западной Азии",
+      "answer": "ЙЕМЕН",
+      "display": "Йемен",
+      "cells": [
+        72,
+        43,
+        46,
+        71,
+        15
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q805"
+    },
+    {
+      "clue": "Карликовое государство в Западной Европе",
+      "answer": "ЛИХТЕНШТЕЙН",
+      "display": "Лихтенштейн",
+      "cells": [
+        1,
+        55,
+        29,
+        36,
+        59,
+        22,
+        4,
+        39,
+        33,
+        6,
+        12
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q347"
+    },
+    {
+      "clue": "Часть света, где лежат Франция и Италия",
+      "answer": "ЕВРОПА",
+      "display": "Европа",
+      "cells": [
+        8,
+        70,
+        19,
+        84,
+        61,
+        21
+      ],
+      "clue_src": "manual",
+      "clue_license": "own (Amal)",
+      "clue_url": null
+    },
+    {
+      "clue": "Блюдо стран Европы",
+      "answer": "ГОЛУБЦЫ",
+      "display": "Голубцы",
+      "cells": [
+        56,
+        63,
+        81,
+        2,
+        83,
+        73,
+        48
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q6499669"
+    },
+    {
+      "clue": "Монотеистическая авраамическая религия",
+      "answer": "ИСЛАМ",
+      "display": "Ислам",
+      "cells": [
+        5,
+        24,
+        54,
+        74,
+        60
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q432"
+    },
+    {
+      "clue": "Город в России, областной центр в Западной Сибири",
+      "answer": "ОМСК",
+      "display": "Омск",
+      "cells": [
+        26,
+        79,
+        67,
+        31
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BC%D1%81%D0%BA"
+    },
+    {
+      "clue": "Тот, кто недавно поступил куда-либо, поселился где-либо и т. п",
+      "answer": "НОВИЧОК",
+      "display": "новичок",
+      "cells": [
+        64,
+        11,
+        47,
+        49,
+        3,
+        28,
+        32
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BE%D0%BA"
+    },
+    {
+      "clue": "Российский певец, рэпер, автор песен и актёр",
+      "answer": "ЕГОРКРИД",
+      "display": "Егор Крид",
+      "cells": [
+        41,
+        27,
+        68,
+        40,
+        80,
+        51,
+        16,
+        23
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q20483301"
+    },
+    {
+      "clue": "Государство в Восточной Европе и Северной Азии, крупнейшее по площади в мире",
+      "answer": "РОССИЯ",
+      "display": "Россия",
+      "cells": [
+        44,
+        30,
+        76,
+        35,
+        10,
+        34
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q159"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-56",
+  "title": "Знаете ли вы 56",
+  "date": null,
+  "fact": "Расположение стадиона стало поводом для непринятия Гибралтара в УЕФА.",
+  "key": "стадиона",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Виктория (стадион, Гибралтар)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%28%D1%81%D1%82%D0%B0%D0%B4%D0%B8%D0%BE%D0%BD%2C_%D0%93%D0%B8%D0%B1%D1%80%D0%B0%D0%BB%D1%82%D0%B0%D1%80%29"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-11#12%E2%80%9415_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 135.5,
+    "ui_lab_id": "dyk-54"
+  },
+  "clues": [
+    {
+      "clue": "Совокупность и порядок действий, используемых для решения какой-либо задачи",
+      "answer": "СПОСОБ",
+      "display": "способ",
+      "cells": [
+        3,
+        4,
+        31,
+        21,
+        27,
+        48
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1"
+    },
+    {
+      "clue": "Фильм Карин Кусамы",
+      "answer": "ТЕЛОДЖЕННИФЕР",
+      "display": "Тело Дженнифер",
+      "cells": [
+        14,
+        12,
+        34,
+        25,
+        16,
+        8,
+        9,
+        36,
+        19,
+        44,
+        59,
+        58,
+        39
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q861640"
+    },
+    {
+      "clue": "Государство на одноимённом континенте в южном полушарии",
+      "answer": "АВСТРАЛИЯ",
+      "display": "Австралия",
+      "cells": [
+        60,
+        56,
+        13,
+        52,
+        54,
+        23,
+        24,
+        11,
+        35
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q408"
+    },
+    {
+      "clue": "Название породы гладкошёрстых собак",
+      "answer": "ДОГ",
+      "display": "дог",
+      "cells": [
+        33,
+        5,
+        46
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B3"
+    },
+    {
+      "clue": "Испанский боец смешанного стиля",
+      "answer": "ИЛИЯТОПУРИЯ",
+      "display": "Илия Топурия",
+      "cells": [
+        17,
+        51,
+        40,
+        45,
+        43,
+        18,
+        26,
+        57,
+        49,
+        47,
+        42
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q97185032"
+    },
+    {
+      "clue": "Употребляется при обозначении предмета речи",
+      "answer": "ОНО",
+      "display": "Оно",
+      "cells": [
+        7,
+        10,
+        29
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BD%D0%BE"
+    },
+    {
+      "clue": "Ложь",
+      "answer": "НЕПРАВДА",
+      "display": "неправда",
+      "cells": [
+        41,
+        37,
+        38,
+        1,
+        55,
+        28,
+        30,
+        15
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L133525"
+    },
+    {
+      "clue": "Город в Казахстане, столица страны до 1998 года",
+      "answer": "АЛМААТА",
+      "display": "Алма-Ата",
+      "cells": [
+        53,
+        6,
+        32,
+        50,
+        20,
+        22,
+        2
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BB%D0%BC%D0%B0-%D0%B0%D1%82%D0%B0"
+    }
+  ]
+}

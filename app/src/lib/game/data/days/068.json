@@ -1,0 +1,215 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-67",
+  "title": "Знаете ли вы 67",
+  "date": null,
+  "fact": "В структуре СС была зондеркоманда, занимавшаяся изучением охоты на ведьм.",
+  "key": "зондеркоманда",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Левин, Рудольф",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B2%D0%B8%D0%BD%2C_%D0%A0%D1%83%D0%B4%D0%BE%D0%BB%D1%8C%D1%84"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-09#1%E2%80%944_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 79.8,
+    "ui_lab_id": "dyk-65"
+  },
+  "clues": [
+    {
+      "clue": "Американская актриса, певица, танцовщица и модель",
+      "answer": "ЗЕНДЕЯ",
+      "display": "Зендея",
+      "cells": [
+        17,
+        21,
+        32,
+        60,
+        10,
+        39
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q189489"
+    },
+    {
+      "clue": "Государство на Аравийском полуострове",
+      "answer": "ОМАН",
+      "display": "Оман",
+      "cells": [
+        18,
+        62,
+        26,
+        56
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q842"
+    },
+    {
+      "clue": "Иранский Новый год",
+      "answer": "НАВРУЗ",
+      "display": "Навруз",
+      "cells": [
+        47,
+        38,
+        36,
+        22,
+        44,
+        43
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q483236"
+    },
+    {
+      "clue": "Этноконфессиональная группа арабов в Ливане, Сирии, Иордании и Израиле",
+      "answer": "ДРУЗЫ",
+      "display": "Друзы",
+      "cells": [
+        20,
+        9,
+        8,
+        30,
+        55
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q163943"
+    },
+    {
+      "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
+      "answer": "ЕЛКА",
+      "display": "Ёлка",
+      "cells": [
+        46,
+        15,
+        23,
+        31
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%91%D0%BB%D0%BA%D0%B0"
+    },
+    {
+      "clue": "Государство в Восточной Европе и Северной Азии, крупнейшее по площади в мире",
+      "answer": "РОССИЯ",
+      "display": "Россия",
+      "cells": [
+        4,
+        53,
+        12,
+        40,
+        33,
+        41
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q159"
+    },
+    {
+      "clue": "Славянский и балтский кислый напиток",
+      "answer": "КВАС",
+      "display": "Квас",
+      "cells": [
+        6,
+        58,
+        16,
+        2
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q173773"
+    },
+    {
+      "clue": "Реакция, вызванная на запрос",
+      "answer": "ОТВЕТ",
+      "display": "ответ",
+      "cells": [
+        24,
+        7,
+        1,
+        59,
+        54
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L138713"
+    },
+    {
+      "clue": "Насекомое отряда двукрылых",
+      "answer": "МУХА",
+      "display": "муха",
+      "cells": [
+        34,
+        5,
+        52,
+        57
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D1%83%D1%85%D0%B0"
+    },
+    {
+      "clue": "Крепкий алкогольный напиток, приготовленный с использованием полыни или мяты",
+      "answer": "АБСЕНТ",
+      "display": "Абсент",
+      "cells": [
+        35,
+        13,
+        11,
+        49,
+        19,
+        3
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q170210"
+    },
+    {
+      "clue": "Часть суток между вечером и утром",
+      "answer": "НОЧЬ",
+      "display": "ночь",
+      "cells": [
+        27,
+        51,
+        45,
+        61
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L310766"
+    },
+    {
+      "clue": "Смесь газа и мелких частиц, обычно от сгорания, ухудшающая видимость",
+      "answer": "ДЫМ",
+      "display": "дым",
+      "cells": [
+        28,
+        14,
+        50
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L108020"
+    },
+    {
+      "clue": "Религиозное движение",
+      "answer": "АМИШИ",
+      "display": "Амиши",
+      "cells": [
+        29,
+        25,
+        48,
+        37,
+        42
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q104444"
+    }
+  ]
+}

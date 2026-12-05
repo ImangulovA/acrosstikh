@@ -1,0 +1,233 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-93",
+  "title": "Знаете ли вы 93",
+  "date": null,
+  "fact": "Последние слова активиста стали одним из главных лозунгов белорусского протеста.",
+  "key": "Последние слова",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Я выхожу",
+    "url": "https://ru.wikipedia.org/wiki/%D0%AF_%D0%B2%D1%8B%D1%85%D0%BE%D0%B6%D1%83"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-04#25%E2%80%9428_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 123.1,
+    "ui_lab_id": "dyk-91"
+  },
+  "clues": [
+    {
+      "clue": "Христианское празднование воскресения Иисуса Христа",
+      "answer": "ПАСХА",
+      "display": "Пасха",
+      "cells": [
+        1,
+        26,
+        10,
+        42,
+        70
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q21196"
+    },
+    {
+      "clue": "Английский рок-музыкант",
+      "answer": "ОЗЗИОСБОРН",
+      "display": "Оззи Осборн",
+      "cells": [
+        29,
+        45,
+        35,
+        18,
+        65,
+        68,
+        51,
+        44,
+        64,
+        47
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q133151"
+    },
+    {
+      "clue": "Единица языка",
+      "answer": "СЛОВО",
+      "display": "слово",
+      "cells": [
+        57,
+        11,
+        60,
+        39,
+        54
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L448253"
+    },
+    {
+      "clue": "Государство в Юго-Восточной Азии",
+      "answer": "ЛАОС",
+      "display": "Лаос",
+      "cells": [
+        37,
+        15,
+        49,
+        21
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q819"
+    },
+    {
+      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
+      "answer": "ЕГИПЕТ",
+      "display": "Египет",
+      "cells": [
+        52,
+        36,
+        28,
+        63,
+        9,
+        69
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q79"
+    },
+    {
+      "clue": "Тот, кто связан с кем-либо дружбой",
+      "answer": "ДРУГ",
+      "display": "друг",
+      "cells": [
+        30,
+        55,
+        56,
+        48
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1414230"
+    },
+    {
+      "clue": "Ни один человек, ни одно существо",
+      "answer": "НИКТО",
+      "display": "Никто",
+      "cells": [
+        7,
+        20,
+        16,
+        66,
+        12
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B8%D0%BA%D1%82%D0%BE"
+    },
+    {
+      "clue": "Монотеистическая авраамическая религия",
+      "answer": "ИСЛАМ",
+      "display": "Ислам",
+      "cells": [
+        32,
+        58,
+        4,
+        23,
+        33
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q432"
+    },
+    {
+      "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
+      "answer": "ЕЛКА",
+      "display": "Ёлка",
+      "cells": [
+        67,
+        43,
+        59,
+        14
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%91%D0%BB%D0%BA%D0%B0"
+    },
+    {
+      "clue": "Семейство млекопитающих",
+      "answer": "СЛОНЫ",
+      "display": "Слоны",
+      "cells": [
+        3,
+        53,
+        62,
+        31,
+        41
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q2372824"
+    },
+    {
+      "clue": "В древнегреческой мифологии имя нескольких персонажей",
+      "answer": "ЛИН",
+      "display": "Лин",
+      "cells": [
+        27,
+        8,
+        40
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q30315253"
+    },
+    {
+      "clue": "Реакция, вызванная на запрос",
+      "answer": "ОТВЕТ",
+      "display": "ответ",
+      "cells": [
+        2,
+        22,
+        13,
+        5,
+        25
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L138713"
+    },
+    {
+      "clue": "Таксономический ранг",
+      "answer": "ВИД",
+      "display": "вид",
+      "cells": [
+        50,
+        34,
+        6
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L95905"
+    },
+    {
+      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
+      "answer": "АВГУСТ",
+      "display": "Август",
+      "cells": [
+        38,
+        19,
+        61,
+        46,
+        24,
+        17
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q122"
+    }
+  ]
+}

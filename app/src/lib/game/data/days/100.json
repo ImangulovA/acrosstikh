@@ -1,0 +1,200 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-99",
+  "title": "Знаете ли вы 99",
+  "date": null,
+  "fact": "Организатор первого в истории договорного матча не смог реализовать свой план.",
+  "key": "Организатор",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Хиллман, Джек",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D0%BB%D0%BB%D0%BC%D0%B0%D0%BD%2C_%D0%94%D0%B6%D0%B5%D0%BA"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-03#20%E2%80%9423_%D0%BC%D0%B0%D1%80%D1%82%D0%B0",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 11.5,
+    "ui_lab_id": "dyk-98"
+  },
+  "clues": [
+    {
+      "clue": "Закусочный салат в русской кухне",
+      "answer": "ОЛИВЬЕ",
+      "display": "Оливье",
+      "cells": [
+        28,
+        52,
+        25,
+        56,
+        59,
+        13
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137232"
+    },
+    {
+      "clue": "Однократное действие, один случай в ряду однородных случаев",
+      "answer": "РАЗ",
+      "display": "раз",
+      "cells": [
+        24,
+        57,
+        54
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7"
+    },
+    {
+      "clue": "Власть, возможность распоряжаться",
+      "answer": "ГОСПОДСТВО",
+      "display": "господство",
+      "cells": [
+        36,
+        37,
+        60,
+        64,
+        1,
+        27,
+        21,
+        9,
+        19,
+        62
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B3%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE"
+    },
+    {
+      "clue": "Российский интернет-сервис объявлений",
+      "answer": "АВИТО",
+      "display": "Авито",
+      "cells": [
+        66,
+        31,
+        20,
+        40,
+        30
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q4034642"
+    },
+    {
+      "clue": "Бразильский футболист",
+      "answer": "НЕЙМАР",
+      "display": "Неймар",
+      "cells": [
+        67,
+        44,
+        63,
+        38,
+        42,
+        2
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q142794"
+    },
+    {
+      "clue": "Борьба за власть, сопровождаемая интригами участвующих в ней людей",
+      "answer": "ИГРАПРЕСТОЛОВ",
+      "display": "Игра престолов",
+      "cells": [
+        6,
+        29,
+        14,
+        8,
+        12,
+        33,
+        50,
+        45,
+        58,
+        47,
+        65,
+        18,
+        61
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B3%D1%80%D0%B0%20%D0%BF%D1%80%D0%B5%D1%81%D1%82%D0%BE%D0%BB%D0%BE%D0%B2"
+    },
+    {
+      "clue": "Рельеф на металлическом листе",
+      "answer": "ЗИГ",
+      "display": "зиг",
+      "cells": [
+        7,
+        53,
+        17
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B8%D0%B3"
+    },
+    {
+      "clue": "Химический элемент с порядковым номером 18",
+      "answer": "АРГОН",
+      "display": "Аргон",
+      "cells": [
+        39,
+        49,
+        3,
+        16,
+        5
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q696"
+    },
+    {
+      "clue": "Игрушка, виртуальный домашний питомец",
+      "answer": "ТАМАГОЧИ",
+      "display": "Тамагочи",
+      "cells": [
+        22,
+        4,
+        46,
+        51,
+        48,
+        23,
+        41,
+        26
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q207786"
+    },
+    {
+      "clue": "Употребляется при обозначении предмета речи",
+      "answer": "ОНО",
+      "display": "Оно",
+      "cells": [
+        32,
+        43,
+        10
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BD%D0%BE"
+    },
+    {
+      "clue": "Точно, как раз",
+      "answer": "РОВНО",
+      "display": "Ровно",
+      "cells": [
+        11,
+        35,
+        15,
+        34,
+        55
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D0%B2%D0%BD%D0%BE"
+    }
+  ]
+}

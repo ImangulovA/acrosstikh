@@ -1,0 +1,233 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-47",
+  "title": "Знаете ли вы 47",
+  "date": null,
+  "fact": "Сразу два образа знаменитого режиссёра отразил на одной картине его друг-художник.",
+  "key": "на одной картине",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Портрет В. Э. Мейерхольда (картина Головина)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%92._%D0%AD._%D0%9C%D0%B5%D0%B9%D0%B5%D1%80%D1%85%D0%BE%D0%BB%D1%8C%D0%B4%D0%B0_%28%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B0_%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0%29"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-02#13%E2%80%9416_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 74,
+    "ui_lab_id": "dyk-45"
+  },
+  "clues": [
+    {
+      "clue": "Страна в Океании",
+      "answer": "НАУРУ",
+      "display": "Науру",
+      "cells": [
+        42,
+        8,
+        64,
+        33,
+        5
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q697"
+    },
+    {
+      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
+      "answer": "АВГУСТ",
+      "display": "Август",
+      "cells": [
+        43,
+        7,
+        57,
+        61,
+        30,
+        52
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q122"
+    },
+    {
+      "clue": "Английский рок-музыкант",
+      "answer": "ОЗЗИОСБОРН",
+      "display": "Оззи Осборн",
+      "cells": [
+        23,
+        4,
+        39,
+        40,
+        44,
+        31,
+        10,
+        35,
+        26,
+        68
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q133151"
+    },
+    {
+      "clue": "Женское имя",
+      "answer": "ДАРА",
+      "display": "Дара",
+      "cells": [
+        45,
+        3,
+        2,
+        38
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B0%D1%80%D0%B0"
+    },
+    {
+      "clue": "Картина Ильи Репина",
+      "answer": "НЕЖДАЛИ",
+      "display": "Не ждали",
+      "cells": [
+        54,
+        19,
+        28,
+        59,
+        12,
+        41,
+        69
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q11791202"
+    },
+    {
+      "clue": "Употребляется при обозначении предмета речи",
+      "answer": "ОНО",
+      "display": "Оно",
+      "cells": [
+        66,
+        46,
+        9
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BD%D0%BE"
+    },
+    {
+      "clue": "Государство в Юго-Западной Азии",
+      "answer": "ЙЕМЕН",
+      "display": "Йемен",
+      "cells": [
+        48,
+        55,
+        18,
+        56,
+        20
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q805"
+    },
+    {
+      "clue": "Ручной ударный инструмент",
+      "answer": "КИРКА",
+      "display": "Кирка",
+      "cells": [
+        70,
+        29,
+        51,
+        49,
+        34
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q232254"
+    },
+    {
+      "clue": "Химический элемент с порядковым номером 7",
+      "answer": "АЗОТ",
+      "display": "Азот",
+      "cells": [
+        50,
+        13,
+        47,
+        22
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q627"
+    },
+    {
+      "clue": "Однократное действие, один случай в ряду однородных случаев",
+      "answer": "РАЗ",
+      "display": "раз",
+      "cells": [
+        11,
+        14,
+        15
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7"
+    },
+    {
+      "clue": "Класс электронных устройств",
+      "answer": "ТРИГГЕР",
+      "display": "Триггер",
+      "cells": [
+        36,
+        37,
+        53,
+        62,
+        24,
+        32,
+        60
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q183406"
+    },
+    {
+      "clue": "Результат такого действия; уход, отход, отъезд",
+      "answer": "ИСХОД",
+      "display": "исход",
+      "cells": [
+        21,
+        1,
+        63,
+        25,
+        65
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D1%81%D1%85%D0%BE%D0%B4"
+    },
+    {
+      "clue": "Режущий инструмент",
+      "answer": "НОЖ",
+      "display": "нож",
+      "cells": [
+        16,
+        58,
+        67
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L134803"
+    },
+    {
+      "clue": "Пища, пропитание",
+      "answer": "ЕДА",
+      "display": "еда",
+      "cells": [
+        27,
+        6,
+        17
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L108310"
+    }
+  ]
+}

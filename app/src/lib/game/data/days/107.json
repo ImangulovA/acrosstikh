@@ -1,0 +1,215 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-106",
+  "title": "Знаете ли вы 106",
+  "date": null,
+  "fact": "Начальник внешней разведки Румынии сплагиатил докторскую работу министра обороны.",
+  "key": "Габриел Власе",
+  "key_src": "article_title",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Власе, Габриел",
+    "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D1%81%D0%B5%2C_%D0%93%D0%B0%D0%B1%D1%80%D0%B8%D0%B5%D0%BB"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-01#16%E2%80%9419_%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 21.4,
+    "ui_lab_id": "dyk-105"
+  },
+  "clues": [
+    {
+      "clue": "Блюдо греческой кухни, лепёшка с начинкой",
+      "answer": "ГИРОС",
+      "display": "Гирос",
+      "cells": [
+        36,
+        24,
+        64,
+        68,
+        62
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q681596"
+    },
+    {
+      "clue": "Женское имя",
+      "answer": "АННА",
+      "display": "Анна",
+      "cells": [
+        38,
+        29,
+        11,
+        65
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BD%D0%BD%D0%B0"
+    },
+    {
+      "clue": "Система электронной наличности и используемая ей валютная единица",
+      "answer": "БИТКОЙН",
+      "display": "Биткойн",
+      "cells": [
+        54,
+        40,
+        56,
+        49,
+        66,
+        16,
+        71
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q131723"
+    },
+    {
+      "clue": "Американский мультсериал",
+      "answer": "РИКИМОРТИ",
+      "display": "Рик и Морти",
+      "cells": [
+        47,
+        31,
+        23,
+        30,
+        58,
+        55,
+        17,
+        63,
+        61
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q15659308"
+    },
+    {
+      "clue": "Российский телесериал",
+      "answer": "ИНТЕРНЫ",
+      "display": "Интерны",
+      "cells": [
+        59,
+        1,
+        39,
+        21,
+        25,
+        14,
+        72
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1668081"
+    },
+    {
+      "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
+      "answer": "ЕЛКА",
+      "display": "Ёлка",
+      "cells": [
+        15,
+        5,
+        9,
+        18
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%91%D0%BB%D0%BA%D0%B0"
+    },
+    {
+      "clue": "Посёлок в Ванинском районе Хабаровского края России",
+      "answer": "ЛАНДЫШИ",
+      "display": "Ландыши",
+      "cells": [
+        41,
+        53,
+        7,
+        42,
+        28,
+        13,
+        37
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%D1%88%D0%B8"
+    },
+    {
+      "clue": "Обстоятельство, дело",
+      "answer": "ВОПРОС",
+      "display": "вопрос",
+      "cells": [
+        10,
+        46,
+        33,
+        52,
+        70,
+        48
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81"
+    },
+    {
+      "clue": "Глубокая привязанность к кому-нибудь",
+      "answer": "ЛЮБОВЬ",
+      "display": "любовь",
+      "cells": [
+        34,
+        51,
+        67,
+        43,
+        20,
+        6
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L643424"
+    },
+    {
+      "clue": "Общее расстройство психического развития",
+      "answer": "АУТИЗМ",
+      "display": "Аутизм",
+      "cells": [
+        2,
+        57,
+        45,
+        8,
+        19,
+        27
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q38404"
+    },
+    {
+      "clue": "Сука",
+      "answer": "СУЧКА",
+      "display": "сучка",
+      "cells": [
+        32,
+        26,
+        3,
+        44,
+        4
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L168037"
+    },
+    {
+      "clue": "Вздор, чепуха, нелепость",
+      "answer": "ЕРУНДА",
+      "display": "ерунда",
+      "cells": [
+        12,
+        69,
+        50,
+        60,
+        22,
+        35
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B5%D1%80%D1%83%D0%BD%D0%B4%D0%B0"
+    }
+  ]
+}

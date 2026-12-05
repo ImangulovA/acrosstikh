@@ -1,0 +1,220 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-60",
+  "title": "Знаете ли вы 60",
+  "date": null,
+  "fact": "Канцлер Англии пытался не пустить архиепископа Йоркского в его стольный город.",
+  "key": "Канцлер Англии",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Роберт де Гант",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B1%D0%B5%D1%80%D1%82_%D0%B4%D0%B5_%D0%93%D0%B0%D0%BD%D1%82"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-10#10%E2%80%9413_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 9.6,
+    "ui_lab_id": "dyk-58"
+  },
+  "clues": [
+    {
+      "clue": "Этноцентрированная постапокалиптическая антиутопия Т. Н. Толстой",
+      "answer": "КЫСЬ",
+      "display": "Кысь",
+      "cells": [
+        38,
+        61,
+        37,
+        29
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q4250991"
+    },
+    {
+      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
+      "answer": "АВГУСТ",
+      "display": "Август",
+      "cells": [
+        2,
+        51,
+        63,
+        24,
+        25,
+        16
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q122"
+    },
+    {
+      "clue": "Государство в Южной Азии",
+      "answer": "НЕПАЛ",
+      "display": "Непал",
+      "cells": [
+        21,
+        34,
+        14,
+        8,
+        58
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q837"
+    },
+    {
+      "clue": "В древнегреческой мифологии группы персонажей",
+      "answer": "ЦИКЛОПЫ",
+      "display": "Циклопы",
+      "cells": [
+        4,
+        36,
+        1,
+        18,
+        48,
+        40,
+        15
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q128430"
+    },
+    {
+      "clue": "Часть рукава одежды, облегающая это место",
+      "answer": "ЛОКОТЬ",
+      "display": "локоть",
+      "cells": [
+        11,
+        43,
+        45,
+        50,
+        56,
+        59
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%BE%D0%BA%D0%BE%D1%82%D1%8C"
+    },
+    {
+      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
+      "answer": "ЕГИПЕТ",
+      "display": "Египет",
+      "cells": [
+        52,
+        10,
+        33,
+        35,
+        6,
+        26
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q79"
+    },
+    {
+      "clue": "Твёрдый, заострённый на конце вырост на голове некоторых животных",
+      "answer": "РОГ",
+      "display": "рог",
+      "cells": [
+        7,
+        64,
+        49
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D0%B3"
+    },
+    {
+      "clue": "Творческое объединение",
+      "answer": "АНТИХАЙП",
+      "display": "Антихайп",
+      "cells": [
+        30,
+        9,
+        28,
+        27,
+        32,
+        17,
+        42,
+        23
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q120281557"
+    },
+    {
+      "clue": "Выступающая часть лица или морды",
+      "answer": "НОС",
+      "display": "нос",
+      "cells": [
+        60,
+        54,
+        55
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1144303"
+    },
+    {
+      "clue": "Человек, совершивший подвиги мужества, доблести, самоотверженности",
+      "answer": "ГЕРОЙ",
+      "display": "герой",
+      "cells": [
+        53,
+        22,
+        31,
+        39,
+        62
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B3%D0%B5%D1%80%D0%BE%D0%B9"
+    },
+    {
+      "clue": "Командный игровой вид спорта",
+      "answer": "ЛЯКРОСС",
+      "display": "Лякросс",
+      "cells": [
+        5,
+        20,
+        47,
+        65,
+        66,
+        19,
+        46
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q185851"
+    },
+    {
+      "clue": "Химический элемент с порядковым номером 53",
+      "answer": "ИОД",
+      "display": "Иод",
+      "cells": [
+        13,
+        57,
+        67
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1103"
+    },
+    {
+      "clue": "Государство в Юго-Западной Азии",
+      "answer": "ИРАН",
+      "display": "Иран",
+      "cells": [
+        12,
+        44,
+        41,
+        3
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q794"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-73",
+  "title": "Знаете ли вы 73",
+  "date": null,
+  "fact": "Фуникулёр к высшей точке острова Пинанг отметил недавно столетний юбилей.",
+  "key": "Фуникулёр",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Пинангский фуникулёр",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BD%D0%B0%D0%BD%D0%B3%D1%81%D0%BA%D0%B8%D0%B9_%D1%84%D1%83%D0%BD%D0%B8%D0%BA%D1%83%D0%BB%D1%91%D1%80"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-07#27%E2%80%9430_%D0%B8%D1%8E%D0%BB%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 34.3,
+    "ui_lab_id": "dyk-71"
+  },
+  "clues": [
+    {
+      "clue": "Остров в Индонезии",
+      "answer": "ФЛОРЕС",
+      "display": "Флорес",
+      "cells": [
+        1,
+        41,
+        35,
+        25,
+        62,
+        13
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%84%D0%BB%D0%BE%D1%80%D0%B5%D1%81"
+    },
+    {
+      "clue": "Большое количество чего-либо",
+      "answer": "УЙМА",
+      "display": "уйма",
+      "cells": [
+        6,
+        63,
+        37,
+        28
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B9%D0%BC%D0%B0"
+    },
+    {
+      "clue": "Российская либеральная политическая партия, основанная в 2020 году",
+      "answer": "НОВЫЕЛЮДИ",
+      "display": "Новые люди",
+      "cells": [
+        47,
+        51,
+        46,
+        12,
+        53,
+        52,
+        58,
+        44,
+        30
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%BB%D1%8E%D0%B4%D0%B8"
+    },
+    {
+      "clue": "Место, где что-либо рождается, появляется, начинает своё распространение",
+      "answer": "ИСТОЧНИК",
+      "display": "источник",
+      "cells": [
+        40,
+        23,
+        39,
+        18,
+        19,
+        55,
+        4,
+        20
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L113909"
+    },
+    {
+      "clue": "Австралийская актриса",
+      "answer": "КЕЙТБЛАНШЕТТ",
+      "display": "Кейт Бланшетт",
+      "cells": [
+        5,
+        43,
+        16,
+        50,
+        59,
+        7,
+        45,
+        3,
+        14,
+        21,
+        24,
+        17
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q80966"
+    },
+    {
+      "clue": "Настольная игра",
+      "answer": "УНО",
+      "display": "Уно",
+      "cells": [
+        2,
+        31,
+        26
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q17267"
+    },
+    {
+      "clue": "Вид кошачьих",
+      "answer": "ЛЕСНОЙКОТ",
+      "display": "Лесной кот",
+      "cells": [
+        61,
+        15,
+        49,
+        42,
+        48,
+        57,
+        10,
+        22,
+        54
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q43576"
+    },
+    {
+      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
+      "answer": "ЕГИПЕТ",
+      "display": "Египет",
+      "cells": [
+        8,
+        34,
+        56,
+        29,
+        38,
+        36
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q79"
+    },
+    {
+      "clue": "Религиозный деятель в иудаизме",
+      "answer": "РАВВИН",
+      "display": "раввин",
+      "cells": [
+        9,
+        32,
+        11,
+        27,
+        60,
+        33
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L154632"
+    }
+  ]
+}

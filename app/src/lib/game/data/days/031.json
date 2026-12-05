@@ -1,0 +1,235 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-30",
+  "title": "Знаете ли вы 30",
+  "date": null,
+  "fact": "Рукоприкладчик — не только тот, кто распускает руки, но и тот, кто расписывается за других.",
+  "key": "Рукоприкладчик",
+  "key_src": "article_title",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Рукоприкладчик",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D1%87%D0%B8%D0%BA"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-05#20%E2%80%9423_%D0%BC%D0%B0%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 172,
+    "ui_lab_id": "dyk-27"
+  },
+  "clues": [
+    {
+      "clue": "Химический элемент с атомным номером 80",
+      "answer": "РТУТЬ",
+      "display": "Ртуть",
+      "cells": [
+        68,
+        17,
+        2,
+        23,
+        20
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q925"
+    },
+    {
+      "clue": "Выделенная по времени часть учебного процесса",
+      "answer": "УРОК",
+      "display": "урок",
+      "cells": [
+        69,
+        39,
+        51,
+        35
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L173481"
+    },
+    {
+      "clue": "Непарный половой орган у самок млекопитающих",
+      "answer": "КЛИТОР",
+      "display": "Клитор",
+      "cells": [
+        14,
+        19,
+        71,
+        50,
+        47,
+        29
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q873072"
+    },
+    {
+      "clue": "Мужское имя древнегерманского происхождения",
+      "answer": "ОСКАР",
+      "display": "Оскар",
+      "cells": [
+        4,
+        34,
+        41,
+        30,
+        6
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%81%D0%BA%D0%B0%D1%80"
+    },
+    {
+      "clue": "Стиль американской графики середины XX века",
+      "answer": "ПИНАП",
+      "display": "Пинап",
+      "cells": [
+        32,
+        45,
+        15,
+        60,
+        5
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q151092"
+    },
+    {
+      "clue": "Восточнославянский народ, самый многочисленный в России и Европе",
+      "answer": "РУССКИЕ",
+      "display": "Русские",
+      "cells": [
+        1,
+        33,
+        31,
+        63,
+        21,
+        42,
+        37
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q49542"
+    },
+    {
+      "clue": "Разновидности атомов химического элемента",
+      "answer": "ИЗОТОПЫ",
+      "display": "Изотопы",
+      "cells": [
+        7,
+        65,
+        28,
+        27,
+        44,
+        55,
+        58
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q25276"
+    },
+    {
+      "clue": "Млекопитающее семейства дельфинов",
+      "answer": "КОСАТКА",
+      "display": "Косатка",
+      "cells": [
+        8,
+        22,
+        57,
+        36,
+        48,
+        3,
+        53
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L120086"
+    },
+    {
+      "clue": "Воинское подразделение в Древней Греции, содержавшее от 100 до 1000 человек",
+      "answer": "ЛОХ",
+      "display": "Лох",
+      "cells": [
+        9,
+        18,
+        72
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L184008"
+    },
+    {
+      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
+      "answer": "АВГУСТ",
+      "display": "Август",
+      "cells": [
+        10,
+        59,
+        70,
+        40,
+        54,
+        25
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q122"
+    },
+    {
+      "clue": "Одно из названий личинок и куколок пчёл; расплод",
+      "answer": "ДЕТКА",
+      "display": "детка",
+      "cells": [
+        11,
+        61,
+        46,
+        49,
+        66
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B5%D1%82%D0%BA%D0%B0"
+    },
+    {
+      "clue": "Класс мифологических персонажей",
+      "answer": "ЧЕРТ",
+      "display": "чёрт",
+      "cells": [
+        12,
+        16,
+        52,
+        62
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q2497303"
+    },
+    {
+      "clue": "Страна в Южной Азии",
+      "answer": "ИНДИЯ",
+      "display": "Индия",
+      "cells": [
+        13,
+        43,
+        67,
+        56,
+        64
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q668"
+    },
+    {
+      "clue": "Самец кошки",
+      "answer": "КОТ",
+      "display": "кот",
+      "cells": [
+        26,
+        24,
+        38
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L31687"
+    }
+  ]
+}

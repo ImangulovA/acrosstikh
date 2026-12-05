@@ -1,0 +1,218 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-22",
+  "title": "Знаете ли вы 22",
+  "date": null,
+  "fact": "«Одну из величайших ошибок бразильского правосудия» исправил автор подкаста.",
+  "key": "автор подкаста",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Мизанзук, Иван",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%B7%D0%B0%D0%BD%D0%B7%D1%83%D0%BA%2C_%D0%98%D0%B2%D0%B0%D0%BD"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-07#4%E2%80%947_%D0%B8%D1%8E%D0%BB%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 13.5,
+    "ui_lab_id": "dyk-19"
+  },
+  "clues": [
+    {
+      "clue": "Американский и израильский физик-теоретик, писатель, космолог",
+      "answer": "АВИЛОУБ",
+      "display": "Ави Лоуб",
+      "cells": [
+        12,
+        50,
+        27,
+        9,
+        1,
+        4,
+        23
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q2821842"
+    },
+    {
+      "clue": "Место, предназначенное для такого действия",
+      "answer": "ВХОД",
+      "display": "вход",
+      "cells": [
+        7,
+        16,
+        56,
+        60
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%85%D0%BE%D0%B4"
+    },
+    {
+      "clue": "Американский телесериал 1990 года",
+      "answer": "ТВИНПИКС",
+      "display": "Твин Пикс",
+      "cells": [
+        55,
+        54,
+        5,
+        3,
+        58,
+        15,
+        22,
+        46
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q2085"
+    },
+    {
+      "clue": "Древнегреческое мужское имя",
+      "answer": "ОДИССЕЙ",
+      "display": "Одиссей",
+      "cells": [
+        34,
+        42,
+        19,
+        63,
+        30,
+        8,
+        13
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B4%D0%B8%D1%81%D1%81%D0%B5%D0%B9"
+    },
+    {
+      "clue": "Однократное действие, один случай в ряду однородных случаев",
+      "answer": "РАЗ",
+      "display": "раз",
+      "cells": [
+        57,
+        53,
+        26
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7"
+    },
+    {
+      "clue": "Государство в Центральной Европе",
+      "answer": "ПОЛЬША",
+      "display": "Польша",
+      "cells": [
+        47,
+        59,
+        52,
+        29,
+        14,
+        49
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q36"
+    },
+    {
+      "clue": "Ячея сети",
+      "answer": "ОЧКО",
+      "display": "Очко",
+      "cells": [
+        17,
+        11,
+        61,
+        32
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%87%D0%BA%D0%BE"
+    },
+    {
+      "clue": "Тот, кто связан с кем-либо дружбой",
+      "answer": "ДРУГ",
+      "display": "друг",
+      "cells": [
+        2,
+        36,
+        41,
+        33
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1414230"
+    },
+    {
+      "clue": "Русская фамилия",
+      "answer": "КИРОВ",
+      "display": "Киров",
+      "cells": [
+        31,
+        43,
+        48,
+        21,
+        38
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%B8%D1%80%D0%BE%D0%B2"
+    },
+    {
+      "clue": "Обстоятельство, факт, свидетельствующие о невиновности подозреваемого",
+      "answer": "АЛИБИ",
+      "display": "алиби",
+      "cells": [
+        62,
+        28,
+        10,
+        20,
+        45
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L85392"
+    },
+    {
+      "clue": "Федеративное государство в Северной Америке",
+      "answer": "США",
+      "display": "США",
+      "cells": [
+        40,
+        18,
+        37
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q30"
+    },
+    {
+      "clue": "Минерал из группы островных силикатов алюминия",
+      "answer": "ТОПАЗ",
+      "display": "Топаз",
+      "cells": [
+        64,
+        39,
+        35,
+        65,
+        6
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q134985"
+    },
+    {
+      "clue": "Тип музыкального сочинения",
+      "answer": "АРИЯ",
+      "display": "Ария",
+      "cells": [
+        25,
+        24,
+        51,
+        44
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q178122"
+    }
+  ]
+}

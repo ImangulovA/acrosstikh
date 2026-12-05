@@ -1,0 +1,191 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-107",
+  "title": "Знаете ли вы 107",
+  "date": null,
+  "fact": "В дополнении к компьютерной игре вязать и слушать хеви-метал лучше одновременно.",
+  "key": "дополнении",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: The Sims 4: Нарядные Нитки",
+    "url": "https://ru.wikipedia.org/wiki/The_Sims_4:_%D0%9D%D0%B0%D1%80%D1%8F%D0%B4%D0%BD%D1%8B%D0%B5_%D0%9D%D0%B8%D1%82%D0%BA%D0%B8"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-01#13%E2%80%9416_%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 20.2,
+    "ui_lab_id": "dyk-106"
+  },
+  "clues": [
+    {
+      "clue": "Восточнославянское племя, жившее по реке Припять",
+      "answer": "ДРЕВЛЯНЕ",
+      "display": "Древляне",
+      "cells": [
+        2,
+        62,
+        28,
+        61,
+        52,
+        30,
+        67,
+        20
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q32739"
+    },
+    {
+      "clue": "Закусочный салат в русской кухне",
+      "answer": "ОЛИВЬЕ",
+      "display": "Оливье",
+      "cells": [
+        68,
+        51,
+        25,
+        1,
+        17,
+        65
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137232"
+    },
+    {
+      "clue": "Маленькая связка или охапка чего-либо",
+      "answer": "ПУЧОК",
+      "display": "пучок",
+      "cells": [
+        16,
+        53,
+        54,
+        14,
+        12
+      ],
+      "clue_src": "manual",
+      "clue_license": null,
+      "clue_url": null
+    },
+    {
+      "clue": "Египетский футболист",
+      "answer": "ОМАРМАРМУШ",
+      "display": "Омар Мармуш",
+      "cells": [
+        3,
+        47,
+        40,
+        27,
+        15,
+        50,
+        21,
+        64,
+        38,
+        55
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q28065104"
+    },
+    {
+      "clue": "Карликовое государство в Западной Европе",
+      "answer": "ЛИХТЕНШТЕЙН",
+      "display": "Лихтенштейн",
+      "cells": [
+        37,
+        46,
+        43,
+        41,
+        56,
+        9,
+        39,
+        19,
+        44,
+        24,
+        59
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q347"
+    },
+    {
+      "clue": "Органическое удобрение, состоящее из экскрементов сельскохозяйственных животных",
+      "answer": "НАВОЗ",
+      "display": "навоз",
+      "cells": [
+        66,
+        32,
+        29,
+        5,
+        31
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L130535"
+    },
+    {
+      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
+      "answer": "ЕГИПЕТ",
+      "display": "Египет",
+      "cells": [
+        63,
+        26,
+        11,
+        4,
+        8,
+        49
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q79"
+    },
+    {
+      "clue": "Чувство стеснительности, стыда",
+      "answer": "НЕЛОВКОСТЬ",
+      "display": "неловкость",
+      "cells": [
+        22,
+        48,
+        6,
+        23,
+        45,
+        13,
+        60,
+        36,
+        33,
+        42
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B5%D0%BB%D0%BE%D0%B2%D0%BA%D0%BE%D1%81%D1%82%D1%8C"
+    },
+    {
+      "clue": "Химический элемент с порядковым номером 53",
+      "answer": "ИОД",
+      "display": "Иод",
+      "cells": [
+        10,
+        57,
+        58
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1103"
+    },
+    {
+      "clue": "Месяц грегорианского календаря",
+      "answer": "ИЮНЬ",
+      "display": "июнь",
+      "cells": [
+        35,
+        18,
+        7,
+        34
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L8846"
+    }
+  ]
+}

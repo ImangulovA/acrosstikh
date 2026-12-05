@@ -1,0 +1,223 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-95",
+  "title": "Знаете ли вы 95",
+  "date": null,
+  "fact": "Методы реабилитации могут применяться не только к уголовникам, но и к политическим оппонентам.",
+  "key": "Реабилитация",
+  "key_src": "article_title",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Реабилитация (пенология)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B0%D0%B1%D0%B8%D0%BB%D0%B8%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%28%D0%BF%D0%B5%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%29"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-04#22%E2%80%9425_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 32.2,
+    "ui_lab_id": "dyk-93"
+  },
+  "clues": [
+    {
+      "clue": "Место рождения человека, его происхождения; родная страна, Отечество",
+      "answer": "РОДИНА",
+      "display": "Родина",
+      "cells": [
+        7,
+        74,
+        5,
+        51,
+        35,
+        53
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q12566483"
+    },
+    {
+      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
+      "answer": "ЕГИПЕТ",
+      "display": "Египет",
+      "cells": [
+        28,
+        21,
+        18,
+        59,
+        8,
+        78
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q79"
+    },
+    {
+      "clue": "Российский электронный хип-хоп-дуэт",
+      "answer": "АИГЕЛ",
+      "display": "Аигел",
+      "cells": [
+        79,
+        62,
+        45,
+        66,
+        12
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q48948631"
+    },
+    {
+      "clue": "Небольшая бочка",
+      "answer": "БОЧОНОК",
+      "display": "бочонок",
+      "cells": [
+        10,
+        48,
+        65,
+        56,
+        50,
+        4,
+        68
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D0%BE%D1%87%D0%BE%D0%BD%D0%BE%D0%BA"
+    },
+    {
+      "clue": "Самозащита организма от вредных воздействий",
+      "answer": "ИММУНИТЕТ",
+      "display": "иммунитет",
+      "cells": [
+        11,
+        54,
+        70,
+        22,
+        55,
+        57,
+        14,
+        36,
+        37
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L112603"
+    },
+    {
+      "clue": "Тяговое транспортное средство",
+      "answer": "ЛОКОМОТИВ",
+      "display": "Локомотив",
+      "cells": [
+        61,
+        71,
+        43,
+        60,
+        27,
+        20,
+        3,
+        69,
+        49
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q93301"
+    },
+    {
+      "clue": "Человек, не способный к плодотворной деятельности",
+      "answer": "ИМПОТЕНТ",
+      "display": "импотент",
+      "cells": [
+        13,
+        1,
+        72,
+        46,
+        23,
+        2,
+        75,
+        31
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L112726"
+    },
+    {
+      "clue": "Река в Тверской области России, левый приток Волги",
+      "answer": "ТЬМА",
+      "display": "Тьма",
+      "cells": [
+        63,
+        40,
+        80,
+        15
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D1%8C%D0%BC%D0%B0"
+    },
+    {
+      "clue": "Основная единица электрического тока в СИ",
+      "answer": "АМПЕР",
+      "display": "Ампер",
+      "cells": [
+        9,
+        19,
+        73,
+        76,
+        25
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q25272"
+    },
+    {
+      "clue": "Атмосферный вихрь с низким давлением в центре",
+      "answer": "ЦИКЛОН",
+      "display": "Циклон",
+      "cells": [
+        16,
+        17,
+        52,
+        39,
+        42,
+        29
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q79602"
+    },
+    {
+      "clue": "Озеро в Кыргызстане",
+      "answer": "ИССЫККУЛЬ",
+      "display": "Иссык-Куль",
+      "cells": [
+        26,
+        33,
+        67,
+        6,
+        41,
+        58,
+        44,
+        47,
+        32
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q42191"
+    },
+    {
+      "clue": "Островное государство в Восточной Азии",
+      "answer": "ЯПОНИЯ",
+      "display": "Япония",
+      "cells": [
+        34,
+        24,
+        38,
+        77,
+        64,
+        30
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q17"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-79",
+  "title": "Знаете ли вы 79",
+  "date": null,
+  "fact": "Для своих детей Диккенс пересказал не только историю Англии, но и Новый Завет.",
+  "key": "пересказал",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Жизнь Господа нашего Иисуса Христа",
+    "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D0%B7%D0%BD%D1%8C_%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%B0_%D0%BD%D0%B0%D1%88%D0%B5%D0%B3%D0%BE_%D0%98%D0%B8%D1%81%D1%83%D1%81%D0%B0_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%B0"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-06#21%E2%80%9424_%D0%B8%D1%8E%D0%BD%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 181,
+    "ui_lab_id": "dyk-77"
+  },
+  "clues": [
+    {
+      "clue": "Белорусский вокально-инструментальный ансамбль",
+      "answer": "ПЕСНЯРЫ",
+      "display": "Песняры",
+      "cells": [
+        21,
+        12,
+        4,
+        55,
+        3,
+        23,
+        58
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q48875"
+    },
+    {
+      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "answer": "ЕВАНГЕЛИОН",
+      "display": "Евангелион",
+      "cells": [
+        18,
+        62,
+        29,
+        52,
+        48,
+        32,
+        30,
+        54,
+        34,
+        47
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q662"
+    },
+    {
+      "clue": "Высота стоящего человека или животного",
+      "answer": "РОСТ",
+      "display": "рост",
+      "cells": [
+        43,
+        53,
+        20,
+        64
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D1%81%D1%82"
+    },
+    {
+      "clue": "Семейство млекопитающих из отряда однопроходных",
+      "answer": "ЕХИДНА",
+      "display": "Ехидна",
+      "cells": [
+        10,
+        8,
+        44,
+        9,
+        19,
+        46
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q21824"
+    },
+    {
+      "clue": "Современник и наблюдатель чего-либо",
+      "answer": "СВИДЕТЕЛЬ",
+      "display": "свидетель",
+      "cells": [
+        25,
+        5,
+        15,
+        14,
+        22,
+        11,
+        63,
+        2,
+        36
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B2%D0%B8%D0%B4%D0%B5%D1%82%D0%B5%D0%BB%D1%8C"
+    },
+    {
+      "clue": "Амфитеатр в Риме, Италия",
+      "answer": "КОЛИЗЕЙ",
+      "display": "Колизей",
+      "cells": [
+        16,
+        6,
+        35,
+        50,
+        28,
+        24,
+        13
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q10285"
+    },
+    {
+      "clue": "Российский интернет-сервис объявлений",
+      "answer": "АВИТО",
+      "display": "Авито",
+      "cells": [
+        61,
+        57,
+        39,
+        41,
+        56
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q4034642"
+    },
+    {
+      "clue": "Присособление для защиты от дождя и солнца",
+      "answer": "ЗОНТИК",
+      "display": "зонтик",
+      "cells": [
+        60,
+        42,
+        31,
+        33,
+        51,
+        37
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L111471"
+    },
+    {
+      "clue": "Японское боевое искусство, созданное О-сэнсэем",
+      "answer": "АЙКИДО",
+      "display": "Айкидо",
+      "cells": [
+        27,
+        59,
+        26,
+        7,
+        1,
+        38
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q43114"
+    },
+    {
+      "clue": "Единица измерения освещённости в СИ",
+      "answer": "ЛЮКС",
+      "display": "люкс",
+      "cells": [
+        49,
+        45,
+        17,
+        40
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q179836"
+    }
+  ]
+}

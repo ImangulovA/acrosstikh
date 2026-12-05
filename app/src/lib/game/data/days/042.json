@@ -1,0 +1,189 @@
+{
+  "format": "acrostic/1",
+  "id": "dyk-41",
+  "title": "Знаете ли вы 41",
+  "date": null,
+  "fact": "Автобиографию Роберта Годдарда хотели оставить на Луне, но сдали в библиотеку.",
+  "key": "библиотеку",
+  "key_src": "bold_link_text",
+  "key_note": "о ком или о чём этот факт",
+  "source": {
+    "title": "Википедия: Библиотека имени Роберта Годдарда",
+    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%A0%D0%BE%D0%B1%D0%B5%D1%80%D1%82%D0%B0_%D0%93%D0%BE%D0%B4%D0%B4%D0%B0%D1%80%D0%B4%D0%B0"
+  },
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "fact_src": {
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-04#11%E2%80%9414_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F",
+    "license": "CC BY-SA 4.0",
+    "subject_pv_monthly": 11.9,
+    "ui_lab_id": "dyk-39"
+  },
+  "clues": [
+    {
+      "clue": "Очень хорошо",
+      "answer": "БЛАГОДАТЬ",
+      "display": "благодать",
+      "cells": [
+        59,
+        60,
+        25,
+        21,
+        4,
+        24,
+        20,
+        63,
+        42
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D0%B4%D0%B0%D1%82%D1%8C"
+    },
+    {
+      "clue": "Степень больного слабоумием",
+      "answer": "ИДИОТ",
+      "display": "идиот",
+      "cells": [
+        61,
+        27,
+        6,
+        15,
+        31
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L111852"
+    },
+    {
+      "clue": "Американский сериал Apple TV",
+      "answer": "БУХТАВДОВ",
+      "display": "Бухта вдов",
+      "cells": [
+        16,
+        66,
+        29,
+        41,
+        53,
+        56,
+        52,
+        35,
+        2
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q136498700"
+    },
+    {
+      "clue": "Почётный титул для женщин",
+      "answer": "ЛЕДИ",
+      "display": "леди",
+      "cells": [
+        45,
+        17,
+        23,
+        40
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L122732"
+    },
+    {
+      "clue": "Крупное хищное млекопитающее семейства кошачьих",
+      "answer": "ИРБИС",
+      "display": "Ирбис",
+      "cells": [
+        34,
+        26,
+        57,
+        12,
+        51
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q30197"
+    },
+    {
+      "clue": "Целенаправленное отделение ряда объектов от других по критериям или по наитию",
+      "answer": "ОТБОР",
+      "display": "отбор",
+      "cells": [
+        62,
+        37,
+        5,
+        50,
+        14
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L138657"
+    },
+    {
+      "clue": "Вид спорта, объединяющий плавание, велогонки и бег",
+      "answer": "ТРИАТЛОН",
+      "display": "Триатлон",
+      "cells": [
+        3,
+        18,
+        58,
+        1,
+        19,
+        54,
+        30,
+        49
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q10980"
+    },
+    {
+      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "answer": "ЕВАНГЕЛИОН",
+      "display": "Евангелион",
+      "cells": [
+        48,
+        39,
+        10,
+        47,
+        8,
+        64,
+        33,
+        55,
+        22,
+        43
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q662"
+    },
+    {
+      "clue": "Остров в Карибском море, составная часть Королевства Нидерландов",
+      "answer": "КЮРАСАО",
+      "display": "Кюрасао",
+      "cells": [
+        65,
+        13,
+        9,
+        28,
+        36,
+        38,
+        7
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q25279"
+    },
+    {
+      "clue": "Организатор соревнований по футболу в Европе",
+      "answer": "УЕФА",
+      "display": "УЕФА",
+      "cells": [
+        46,
+        32,
+        11,
+        44
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q35572"
+    }
+  ]
+}
