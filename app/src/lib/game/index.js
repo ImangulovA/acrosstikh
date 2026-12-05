@@ -40,6 +40,16 @@ export const GAME = {
     return -(Math.round(result.ms / 1000) + LETTER_PENALTY_S * r.letters + WORD_PENALTY_S * r.words);
   },
 
+  // Results table (platform/results.js; RANK 'acrostic-ru' in games-accounts: less time with penalties).
+  // «Итог» = time + 30 s per revealed letter + 90 s per revealed word; gaveUp -> 'gave_up' (platform default).
+  scoreLabel: 'Итог',
+  fmtScore: (s) => fmtTime(-s * 1000),
+  // Revealed letters + words, e.g. «1+0».
+  resultCols: (result) => {
+    const r = result?.reveals || { letters: 0, words: 0 };
+    return { Подсказки: `${r.letters}+${r.words}` };
+  },
+
   // End-screen header and stats (platform asks the game; falls back to its defaults when absent).
   endTitle(result) {
     return result?.gaveUp ? 'Ответы открыты' : '🔤 Решено!';
