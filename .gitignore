@@ -6,3 +6,6 @@ app/package
 .env
 # scratch data files authors keep locally (raw puzzle drafts etc.)
 **/data/_*
+
+# планы и тудулисты только локально / в Drive, не в публичном репо
+docs/plans/
