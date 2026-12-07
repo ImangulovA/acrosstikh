@@ -1,248 +1,198 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-27",
-  "title": "Знаете ли вы 27",
+  "id": "dyk-28",
+  "title": "Знаете ли вы 28",
   "date": null,
-  "fact": "Избрав городского главу, жители итальянского города могли пить красное и белое вино прямо из фонтана.",
-  "key": "прямо из фонтана",
+  "fact": "Книга, найденная школьником на помойке, стала причиной доноса на композитора.",
+  "key": "композитора",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Фонтана-делле-Тетте",
-    "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD%D0%B0-%D0%B4%D0%B5%D0%BB%D0%BB%D0%B5-%D0%A2%D0%B5%D1%82%D1%82%D0%B5"
+    "title": "Википедия: Гримци, Абдулла",
+    "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B8%D0%BC%D1%86%D0%B8%2C_%D0%90%D0%B1%D0%B4%D1%83%D0%BB%D0%BB%D0%B0"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-06#7%E2%80%9410_%D0%B8%D1%8E%D0%BD%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-06#4%E2%80%947_%D0%B8%D1%8E%D0%BD%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 74.7,
-    "ui_lab_id": "dyk-24"
+    "subject_pv_monthly": 4.5,
+    "ui_lab_id": "dyk-25"
   },
   "clues": [
+    {
+      "clue": "Домашнее животное",
+      "answer": "КОШКА",
+      "display": "Кошка",
+      "cells": [
+        32,
+        50,
+        15,
+        1,
+        65
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q146"
+    },
+    {
+      "clue": "Свет, видимый в темноте",
+      "answer": "ОГОНЬ",
+      "display": "огонь",
+      "cells": [
+        48,
+        4,
+        30,
+        49,
+        19
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C"
+    },
+    {
+      "clue": "Мужское имя",
+      "answer": "МАЙКЛ",
+      "display": "Майкл",
+      "cells": [
+        57,
+        38,
+        46,
+        55,
+        37
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D0%B0%D0%B9%D0%BA%D0%BB"
+    },
     {
       "clue": "Стиль американской графики середины XX века",
       "answer": "ПИНАП",
       "display": "Пинап",
       "cells": [
-        51,
-        62,
-        84,
-        5,
-        72
+        58,
+        3,
+        2,
+        52,
+        27
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q151092"
     },
     {
-      "clue": "Физическая величина",
-      "answer": "РАБОТА",
-      "display": "работа",
+      "clue": "Американская рождественская комедия 1990 года режиссёра Криса Коламбуса",
+      "answer": "ОДИНДОМА",
+      "display": "Один дома",
       "cells": [
-        4,
-        57,
-        63,
-        66,
-        82,
-        19
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L154601"
-    },
-    {
-      "clue": "Российская транснациональная IT-компания",
-      "answer": "ЯНДЕКС",
-      "display": "Яндекс",
-      "cells": [
-        74,
-        70,
-        11,
-        64,
-        36,
-        58
+        59,
+        9,
+        61,
+        44,
+        47,
+        23,
+        24,
+        7
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q5281"
+      "clue_url": "https://www.wikidata.org/wiki/Q105031"
     },
     {
-      "clue": "Столица этого государства",
-      "answer": "МОНАКО",
-      "display": "Монако",
+      "clue": "Пятно света",
+      "answer": "ЗАЙЧИК",
+      "display": "Зайчик",
       "cells": [
-        46,
-        39,
-        81,
-        45,
-        55,
-        37
+        60,
+        36,
+        8,
+        42,
+        41,
+        16
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D0%BE%D0%BD%D0%B0%D0%BA%D0%BE"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B9%D1%87%D0%B8%D0%BA"
     },
     {
-      "clue": "Материал для облицовки стен",
-      "answer": "ОБОИ",
-      "display": "обои",
-      "cells": [
-        10,
-        3,
-        47,
-        27
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L135902"
-    },
-    {
-      "clue": "Химический элемент с порядковым номером 53",
-      "answer": "ИОД",
-      "display": "Иод",
-      "cells": [
-        23,
-        76,
-        44
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1103"
-    },
-    {
-      "clue": "Металл медали за первое место",
-      "answer": "ЗОЛОТО",
-      "display": "золото",
-      "cells": [
-        2,
-        8,
-        31,
-        80,
-        24,
-        14
-      ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
-    },
-    {
-      "clue": "Режим работы реактивных двигателей",
-      "answer": "ФОРСАЖ",
-      "display": "Форсаж",
-      "cells": [
-        79,
-        60,
-        56,
-        12,
-        30,
-        22
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q29426"
-    },
-    {
-      "clue": "Закусочный салат в русской кухне",
-      "answer": "ОЛИВЬЕ",
-      "display": "Оливье",
+      "clue": "Страна на юго-западе Европы",
+      "answer": "ИСПАНИЯ",
+      "display": "Испания",
       "cells": [
         43,
-        65,
-        77,
-        68,
-        32,
-        61
+        34,
+        39,
+        13,
+        11,
+        21,
+        14
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q29"
+    },
+    {
+      "clue": "Физический объект, предмет",
+      "answer": "ТЕЛО",
+      "display": "тело",
+      "cells": [
+        35,
+        33,
+        18,
+        45
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137232"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L169382"
     },
     {
-      "clue": "Философия, ставящая под сомнения общепринятые ценности",
-      "answer": "НИГИЛИЗМ",
-      "display": "Нигилизм",
+      "clue": "Просвет, отверстие в чём-либо",
+      "answer": "ОКНО",
+      "display": "окно",
       "cells": [
-        34,
-        52,
-        38,
-        50,
-        18,
-        69,
-        78,
-        75
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q80968"
-    },
-    {
-      "clue": "Класс электронных устройств",
-      "answer": "ТРИГГЕР",
-      "display": "Триггер",
-      "cells": [
+        56,
+        22,
         53,
-        9,
-        1,
-        7,
-        17,
-        25,
-        73
+        17
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q183406"
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BA%D0%BD%D0%BE"
     },
     {
-      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
-      "answer": "АВГУСТ",
-      "display": "Август",
+      "clue": "Литературная форма",
+      "answer": "РОМАН",
+      "display": "роман",
       "cells": [
-        83,
-        20,
-        48,
-        21,
-        35,
-        29
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q122"
-    },
-    {
-      "clue": "Государство в Северной Европе",
-      "answer": "НОРВЕГИЯ",
-      "display": "Норвегия",
-      "cells": [
-        59,
-        41,
-        42,
-        6,
-        67,
         40,
         28,
-        33
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q20"
-    },
-    {
-      "clue": "Этиловый спирт",
-      "answer": "АЛКОГОЛЬ",
-      "display": "алкоголь",
-      "cells": [
-        85,
-        49,
-        13,
-        16,
-        15,
-        71,
+        29,
         26,
-        54
+        25
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L85462"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L158832"
+    },
+    {
+      "clue": "Бразильский гонщик",
+      "answer": "АЙРТОНСЕННА",
+      "display": "Айртон Сенна",
+      "cells": [
+        54,
+        31,
+        64,
+        62,
+        63,
+        12,
+        51,
+        10,
+        6,
+        20,
+        5
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q10490"
     }
   ]
 }

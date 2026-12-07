@@ -1,218 +1,212 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-22",
-  "title": "Знаете ли вы 22",
+  "id": "dyk-23",
+  "title": "Знаете ли вы 23",
   "date": null,
-  "fact": "«Одну из величайших ошибок бразильского правосудия» исправил автор подкаста.",
-  "key": "автор подкаста",
-  "key_src": "bold_link_text",
+  "fact": "Папе римскому пришлось передвинуть обелиск из-за открытия французского учёного.",
+  "key": "Обелиск Пинчо",
+  "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Мизанзук, Иван",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%B7%D0%B0%D0%BD%D0%B7%D1%83%D0%BA%2C_%D0%98%D0%B2%D0%B0%D0%BD"
+    "title": "Википедия: Обелиск Пинчо",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D0%B5%D0%BB%D0%B8%D1%81%D0%BA_%D0%9F%D0%B8%D0%BD%D1%87%D0%BE"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-07#4%E2%80%947_%D0%B8%D1%8E%D0%BB%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-07#1%E2%80%944_%D0%B8%D1%8E%D0%BB%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 13.5,
-    "ui_lab_id": "dyk-19"
+    "subject_pv_monthly": 18.5,
+    "ui_lab_id": "dyk-20"
   },
   "clues": [
     {
-      "clue": "Американский и израильский физик-теоретик, писатель, космолог",
-      "answer": "АВИЛОУБ",
-      "display": "Ави Лоуб",
+      "clue": "Род растений",
+      "answer": "ОРЕШНИК",
+      "display": "Орешник",
       "cells": [
-        12,
-        50,
-        27,
-        9,
-        1,
-        4,
-        23
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q2821842"
-    },
-    {
-      "clue": "Место, предназначенное для такого действия",
-      "answer": "ВХОД",
-      "display": "вход",
-      "cells": [
-        7,
-        16,
-        56,
-        60
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%85%D0%BE%D0%B4"
-    },
-    {
-      "clue": "Американский телесериал 1990 года",
-      "answer": "ТВИНПИКС",
-      "display": "Твин Пикс",
-      "cells": [
-        55,
-        54,
+        67,
         5,
-        3,
-        58,
-        15,
-        22,
-        46
+        4,
+        16,
+        54,
+        39,
+        9
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q2085"
+      "clue_url": "https://www.wikidata.org/wiki/Q145889"
     },
     {
-      "clue": "Древнегреческое мужское имя",
-      "answer": "ОДИССЕЙ",
-      "display": "Одиссей",
+      "clue": "Государство в Восточной Европе",
+      "answer": "БЕЛАРУСЬ",
+      "display": "Беларусь",
       "cells": [
+        33,
         34,
+        35,
         42,
-        19,
-        63,
-        30,
-        8,
-        13
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B4%D0%B8%D1%81%D1%81%D0%B5%D0%B9"
-    },
-    {
-      "clue": "Однократное действие, один случай в ряду однородных случаев",
-      "answer": "РАЗ",
-      "display": "раз",
-      "cells": [
-        57,
-        53,
-        26
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7"
-    },
-    {
-      "clue": "Государство в Центральной Европе",
-      "answer": "ПОЛЬША",
-      "display": "Польша",
-      "cells": [
-        47,
-        59,
-        52,
-        29,
         14,
-        49
+        12,
+        37,
+        31
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q36"
+      "clue_url": "https://www.wikidata.org/wiki/Q184"
     },
     {
-      "clue": "Ячея сети",
-      "answer": "ОЧКО",
-      "display": "Очко",
+      "clue": "Российский певец, рэпер, автор песен и актёр",
+      "answer": "ЕГОРКРИД",
+      "display": "Егор Крид",
+      "cells": [
+        22,
+        61,
+        10,
+        46,
+        45,
+        23,
+        36,
+        25
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q20483301"
+    },
+    {
+      "clue": "Плод такого дерева",
+      "answer": "ЛИМОН",
+      "display": "лимон",
       "cells": [
         17,
+        49,
         11,
-        61,
-        32
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%87%D0%BA%D0%BE"
-    },
-    {
-      "clue": "Тот, кто связан с кем-либо дружбой",
-      "answer": "ДРУГ",
-      "display": "друг",
-      "cells": [
-        2,
-        36,
-        41,
-        33
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1414230"
-    },
-    {
-      "clue": "Русская фамилия",
-      "answer": "КИРОВ",
-      "display": "Киров",
-      "cells": [
-        31,
-        43,
-        48,
-        21,
-        38
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%B8%D1%80%D0%BE%D0%B2"
-    },
-    {
-      "clue": "Обстоятельство, факт, свидетельствующие о невиновности подозреваемого",
-      "answer": "АЛИБИ",
-      "display": "алиби",
-      "cells": [
-        62,
-        28,
-        10,
-        20,
-        45
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L85392"
-    },
-    {
-      "clue": "Федеративное государство в Северной Америке",
-      "answer": "США",
-      "display": "США",
-      "cells": [
-        40,
         18,
-        37
+        66
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B8%D0%BC%D0%BE%D0%BD"
+    },
+    {
+      "clue": "Разновидности атомов химического элемента",
+      "answer": "ИЗОТОПЫ",
+      "display": "Изотопы",
+      "cells": [
+        6,
+        40,
+        60,
+        30,
+        62,
+        3,
+        47
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q30"
+      "clue_url": "https://www.wikidata.org/wiki/Q25276"
     },
     {
-      "clue": "Минерал из группы островных силикатов алюминия",
-      "answer": "ТОПАЗ",
-      "display": "Топаз",
+      "clue": "Мастер своего дела",
+      "answer": "СПЕЦ",
+      "display": "спец",
       "cells": [
-        64,
-        39,
-        35,
+        19,
+        21,
         65,
-        6
+        55
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L165487"
+    },
+    {
+      "clue": "Славянский и балтский кислый напиток",
+      "answer": "КВАС",
+      "display": "Квас",
+      "cells": [
+        38,
+        26,
+        2,
+        58
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q134985"
+      "clue_url": "https://www.wikidata.org/wiki/Q173773"
     },
     {
-      "clue": "Тип музыкального сочинения",
-      "answer": "АРИЯ",
-      "display": "Ария",
+      "clue": "Повелитель демонов ветров",
+      "answer": "ПАЗУЗУ",
+      "display": "Пазузу",
       "cells": [
-        25,
+        1,
+        53,
+        41,
+        63,
+        57,
+        56
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q732551"
+    },
+    {
+      "clue": "Личное название человека",
+      "answer": "ИМЯ",
+      "display": "имя",
+      "cells": [
+        27,
+        7,
+        50
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1414238"
+    },
+    {
+      "clue": "Природная маслянистая горючая жидкость из смеси углеводородов",
+      "answer": "НЕФТЬ",
+      "display": "Нефть",
+      "cells": [
+        28,
         24,
         51,
-        44
+        48,
+        20
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q178122"
+      "clue_url": "https://www.wikidata.org/wiki/Q22656"
+    },
+    {
+      "clue": "Вторая по высоте горная вершина после Джомолунгмы в мире",
+      "answer": "ЧОГОРИ",
+      "display": "Чогори",
+      "cells": [
+        64,
+        69,
+        68,
+        32,
+        52,
+        15
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q43512"
+    },
+    {
+      "clue": "Выдача, отгрузка",
+      "answer": "ОТПУСК",
+      "display": "отпуск",
+      "cells": [
+        43,
+        44,
+        13,
+        29,
+        8,
+        59
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BF%D1%83%D1%81%D0%BA"
     }
   ]
 }

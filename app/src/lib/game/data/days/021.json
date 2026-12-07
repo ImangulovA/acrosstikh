@@ -1,180 +1,212 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-20",
-  "title": "Знаете ли вы 20",
+  "id": "dyk-21",
+  "title": "Знаете ли вы 21",
   "date": null,
-  "fact": "Трактат «О несовершенствах современной музыки» композитор посвятил кардиналу.",
-  "key": "кардиналу",
-  "key_src": "bold_link_text",
+  "fact": "Чемпионка мира по гиревому спорту научилась обращению с гирей в сельхозакадемии.",
+  "key": "Александрова",
+  "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Арригони, Помпео",
-    "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D1%80%D0%B8%D0%B3%D0%BE%D0%BD%D0%B8%2C_%D0%9F%D0%BE%D0%BC%D0%BF%D0%B5%D0%BE"
+    "title": "Википедия: Александрова, Анастасия Николаевна",
+    "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B0%2C_%D0%90%D0%BD%D0%B0%D1%81%D1%82%D0%B0%D1%81%D0%B8%D1%8F_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%BD%D0%B0"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-07#10%E2%80%9413_%D0%B8%D1%8E%D0%BB%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-07#7%E2%80%9410_%D0%B8%D1%8E%D0%BB%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 5.1,
-    "ui_lab_id": "dyk-17"
+    "subject_pv_monthly": 38.3,
+    "ui_lab_id": "dyk-18"
   },
   "clues": [
     {
-      "clue": "Вспомогательный орган палат парламента, образованный из числа его членов",
-      "answer": "КОМИТЕТ",
-      "display": "комитет",
+      "clue": "Американский актёр",
+      "answer": "АЛЬПАЧИНО",
+      "display": "Аль Пачино",
       "cells": [
-        41,
-        49,
-        29,
+        42,
+        35,
+        58,
+        4,
+        64,
+        1,
+        46,
+        7,
+        21
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q41163"
+    },
+    {
+      "clue": "Российский криминальный сериал 2024 года",
+      "answer": "ЛИХИЕ",
+      "display": "Лихие",
+      "cells": [
         57,
+        34,
+        59,
+        17,
+        2
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q123956512"
+    },
+    {
+      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
+      "answer": "ЕГИПЕТ",
+      "display": "Египет",
+      "cells": [
+        52,
+        16,
+        11,
+        14,
+        44,
+        28
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q79"
+    },
+    {
+      "clue": "Мир, вселенная",
+      "answer": "КОСМОС",
+      "display": "космос",
+      "cells": [
+        63,
+        39,
         48,
-        10,
-        20
+        67,
+        15,
+        37
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D1%82"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D1%81"
     },
     {
-      "clue": "В русской мифологии райская птица с головой и руками девы",
-      "answer": "АЛКОНОСТ",
-      "display": "Алконост",
+      "clue": "Время года",
+      "answer": "СЕЗОН",
+      "display": "сезон",
       "cells": [
+        55,
+        66,
+        61,
         6,
-        58,
-        59,
-        12,
-        64,
-        42,
-        53,
-        7
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q867336"
-    },
-    {
-      "clue": "Голландский кикбоксер",
-      "answer": "РИКОВЕРХУВЕН",
-      "display": "Рико Верхувен",
-      "cells": [
-        15,
-        40,
-        39,
-        8,
-        54,
-        17,
-        27,
-        23,
-        67,
-        26,
-        14,
-        18
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q7332289"
-    },
-    {
-      "clue": "Смесь газа и мелких частиц, обычно от сгорания, ухудшающая видимость",
-      "answer": "ДЫМ",
-      "display": "дым",
-      "cells": [
-        62,
-        38,
-        35
+        45
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L108020"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L161626"
     },
     {
-      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
-      "answer": "ИЗВНЕ",
-      "display": "Извне",
+      "clue": "Смолистое ароматическое вещество",
+      "answer": "АМБРА",
+      "display": "Амбра",
       "cells": [
-        47,
-        37,
-        21,
-        32,
-        30
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
-    },
-    {
-      "clue": "Американский актёр",
-      "answer": "НОАШНАПП",
-      "display": "Ноа Шнапп",
-      "cells": [
-        9,
-        52,
-        60,
-        16,
-        31,
+        13,
         22,
-        51,
-        44
+        40,
+        27,
+        36
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L85948"
+    },
+    {
+      "clue": "Страна в Океании",
+      "answer": "НАУРУ",
+      "display": "Науру",
+      "cells": [
+        30,
+        9,
+        32,
+        12,
+        29
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q26926633"
+      "clue_url": "https://www.wikidata.org/wiki/Q697"
     },
     {
-      "clue": "Заключение под стражу, лишение свободы",
-      "answer": "АРЕСТ",
-      "display": "арест",
+      "clue": "Часть кривой линии",
+      "answer": "ДУГА",
+      "display": "дуга",
       "cells": [
         65,
-        2,
-        28,
-        24,
-        5
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D1%80%D0%B5%D1%81%D1%82"
-    },
-    {
-      "clue": "Российская актриса",
-      "answer": "ЛИЗАМОРЯК",
-      "display": "Лиза Моряк",
-      "cells": [
-        66,
-        63,
-        46,
-        3,
-        43,
-        45,
-        50,
-        55,
-        4
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q125510080"
-    },
-    {
-      "clue": "Строение, внутренняя структура, организация чего-либо",
-      "answer": "УСТРОЙСТВО",
-      "display": "устройство",
-      "cells": [
-        36,
-        11,
-        56,
-        61,
-        25,
-        34,
-        19,
-        1,
-        13,
-        33
+        23,
+        49,
+        62
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L173650"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L107825"
+    },
+    {
+      "clue": "Правящая династия в Киевской Руси",
+      "answer": "РЮРИКОВИЧИ",
+      "display": "Рюриковичи",
+      "cells": [
+        18,
+        47,
+        51,
+        50,
+        8,
+        60,
+        54,
+        68,
+        33,
+        5
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q210398"
+    },
+    {
+      "clue": "Химический элемент",
+      "answer": "ОСМИЙ",
+      "display": "Осмий",
+      "cells": [
+        26,
+        24,
+        10,
+        69,
+        53
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q751"
+    },
+    {
+      "clue": "Любой предмет обихода",
+      "answer": "ВЕЩЬ",
+      "display": "вещь",
+      "cells": [
+        20,
+        56,
+        43,
+        38
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L95554"
+    },
+    {
+      "clue": "Основная единица электрического тока в СИ",
+      "answer": "АМПЕР",
+      "display": "Ампер",
+      "cells": [
+        31,
+        3,
+        25,
+        19,
+        41
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q25272"
     }
   ]
 }

@@ -1,224 +1,230 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-85",
-  "title": "Знаете ли вы 85",
+  "id": "dyk-86",
+  "title": "Знаете ли вы 86",
   "date": null,
-  "fact": "Немецкий аристократ-антифашист убедил своего сына совершить покушение на Гитлера.",
-  "key": "Клейст-Шменцин",
-  "key_src": "article_title",
+  "fact": "Учебное судно ВМС Испании названо в честь штурмана одного из кораблей первого кругосветного плавания.",
+  "key": "Учебное судно",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Клейст-Шменцин, Эвальд фон",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%B9%D1%81%D1%82-%D0%A8%D0%BC%D0%B5%D0%BD%D1%86%D0%B8%D0%BD%2C_%D0%AD%D0%B2%D0%B0%D0%BB%D1%8C%D0%B4_%D1%84%D0%BE%D0%BD"
+    "title": "Википедия: Juan Sebastián de Elcano",
+    "url": "https://ru.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_de_Elcano"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-05#22%E2%80%9425_%D0%BC%D0%B0%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-05#16%E2%80%9419_%D0%BC%D0%B0%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 69.8,
-    "ui_lab_id": "dyk-83"
+    "subject_pv_monthly": 97.6,
+    "ui_lab_id": "dyk-84"
   },
   "clues": [
     {
-      "clue": "Славянский и балтский кислый напиток",
-      "answer": "КВАС",
-      "display": "Квас",
+      "clue": "Взаимное соглашение",
+      "answer": "УГОВОР",
+      "display": "уговор",
       "cells": [
-        6,
-        47,
-        71,
-        45
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q173773"
-    },
-    {
-      "clue": "Недостаток, нужда, жизненное затруднение",
-      "answer": "ЛИШЕНИЕ",
-      "display": "лишение",
-      "cells": [
-        68,
-        61,
-        58,
-        62,
-        60,
-        11,
-        2
+        38,
+        48,
+        29,
+        30,
+        77,
+        54
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B8%D1%88%D0%B5%D0%BD%D0%B8%D0%B5"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B3%D0%BE%D0%B2%D0%BE%D1%80"
     },
     {
-      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
-      "answer": "ЕГИПЕТ",
-      "display": "Египет",
+      "clue": "Роман Андрея Платонова",
+      "answer": "ЧЕВЕНГУР",
+      "display": "Чевенгур",
       "cells": [
-        69,
-        39,
-        22,
-        54,
-        4,
-        28
+        2,
+        61,
+        13,
+        32,
+        20,
+        78,
+        1,
+        62
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q79"
+      "clue_url": "https://www.wikidata.org/wiki/Q3700722"
     },
     {
-      "clue": "Город в России, столица Республики Марий Эл",
-      "answer": "ЙОШКАРОЛА",
-      "display": "Йошкар-Ола",
+      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "answer": "ЕВАНГЕЛИОН",
+      "display": "Евангелион",
       "cells": [
-        8,
-        37,
-        25,
+        7,
+        83,
+        41,
+        28,
+        65,
+        58,
+        81,
+        50,
+        64,
+        76
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q662"
+    },
+    {
+      "clue": "Фильм Пола Томаса Андерсона 2025 года",
+      "answer": "БИТВАЗАБИТВОЙ",
+      "display": "Битва за битвой",
+      "cells": [
         56,
+        16,
+        37,
+        73,
         24,
-        70,
-        46,
+        25,
+        27,
+        4,
+        86,
+        75,
+        63,
+        6,
+        59
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q117085614"
+    },
+    {
+      "clue": "Американский актёр",
+      "answer": "НОАШНАПП",
+      "display": "Ноа Шнапп",
+      "cells": [
+        23,
+        66,
+        82,
+        36,
+        42,
+        55,
+        18,
+        80
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q26926633"
+    },
+    {
+      "clue": "Древнегреческая эпическая поэма",
+      "answer": "ОДИССЕЯ",
+      "display": "Одиссея",
+      "cells": [
+        12,
+        10,
+        21,
+        8,
+        15,
+        74,
+        87
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q35160"
+    },
+    {
+      "clue": "Часть света, где лежат Франция и Италия",
+      "answer": "ЕВРОПА",
+      "display": "Европа",
+      "cells": [
+        3,
+        26,
+        39,
+        71,
+        60,
+        43
+      ],
+      "clue_src": "manual",
+      "clue_license": "own (Amal)",
+      "clue_url": null
+    },
+    {
+      "clue": "Мех такого зверька",
+      "answer": "СКУНС",
+      "display": "скунс",
+      "cells": [
+        72,
+        52,
+        9,
+        85,
+        33
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BA%D1%83%D0%BD%D1%81"
+    },
+    {
+      "clue": "Вид примитивных млекопитающих",
+      "answer": "УТКОНОС",
+      "display": "Утконос",
+      "cells": [
+        69,
         34,
+        67,
+        44,
+        46,
+        79,
         17
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q5449"
+      "clue_url": "https://www.wikidata.org/wiki/Q15343"
     },
     {
-      "clue": "Электромагнитное излучение в видимом для живых существ частотном диапазоне",
-      "answer": "СВЕТ",
-      "display": "свет",
+      "clue": "Блюдо народов Ближнего Востока",
+      "answer": "ДОЛМА",
+      "display": "Долма",
       "cells": [
-        27,
-        36,
-        48,
-        67
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B2%D0%B5%D1%82"
-    },
-    {
-      "clue": "Персонажи древнегреческой мифологии",
-      "answer": "ТИТАНЫ",
-      "display": "Титаны",
-      "cells": [
-        21,
-        51,
-        18,
-        9,
-        63,
-        42
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q45713"
-    },
-    {
-      "clue": "Автомобильная дорога с твёрдым покрытием",
-      "answer": "ШОССЕ",
-      "display": "шоссе",
-      "cells": [
-        50,
-        40,
-        35,
-        41,
-        59
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%88%D0%BE%D1%81%D1%81%D0%B5"
-    },
-    {
-      "clue": "Британская актриса",
-      "answer": "МИАГОТ",
-      "display": "Миа Гот",
-      "cells": [
-        3,
-        66,
-        64,
-        65,
+        45,
+        47,
+        57,
         14,
-        13
+        84
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q20974095"
+      "clue_url": "https://www.wikidata.org/wiki/Q339193"
     },
     {
-      "clue": "Пища, пропитание",
-      "answer": "ЕДА",
-      "display": "еда",
+      "clue": "Часть суток между вечером и утром",
+      "answer": "НОЧЬ",
+      "display": "ночь",
       "cells": [
-        38,
-        32,
-        19
+        5,
+        49,
+        31,
+        35
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L108310"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L310766"
     },
     {
-      "clue": "Страна в Океании",
-      "answer": "НАУРУ",
-      "display": "Науру",
+      "clue": "Живое существо, отдельная особь",
+      "answer": "ОРГАНИЗМ",
+      "display": "организм",
       "cells": [
-        1,
-        44,
-        29,
-        16,
-        57
+        53,
+        68,
+        70,
+        19,
+        11,
+        22,
+        51,
+        40
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q697"
-    },
-    {
-      "clue": "Драгоценный камень из прозрачных разновидностей этого минерала",
-      "answer": "ЦИРКОН",
-      "display": "Циркон",
-      "cells": [
-        5,
-        26,
-        49,
-        15,
-        55,
-        43
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%86%D0%B8%D1%80%D0%BA%D0%BE%D0%BD"
-    },
-    {
-      "clue": "Крупное хищное млекопитающее семейства кошачьих",
-      "answer": "ИРБИС",
-      "display": "Ирбис",
-      "cells": [
-        7,
-        10,
-        30,
-        33,
-        12
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q30197"
-    },
-    {
-      "clue": "Природная маслянистая горючая жидкость из смеси углеводородов",
-      "answer": "НЕФТЬ",
-      "display": "Нефть",
-      "cells": [
-        20,
-        31,
-        23,
-        52,
-        53
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q22656"
+      "clue_src": "manual",
+      "clue_license": null,
+      "clue_url": null
     }
   ]
 }

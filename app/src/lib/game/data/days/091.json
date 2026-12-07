@@ -1,184 +1,217 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-90",
-  "title": "Знаете ли вы 90",
+  "id": "dyk-91",
+  "title": "Знаете ли вы 91",
   "date": null,
-  "fact": "Тевтонский орден так утомился при осаде Ковно, что год на Литву не нападал.",
-  "key": "Осада Ковно",
-  "key_src": "article_title",
+  "fact": "Младшего брата будущего Героя Труда порицали за то, что он играл женские роли.",
+  "key": "Младшего брата",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Осада Ковно (1362)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%B0%D0%B4%D0%B0_%D0%9A%D0%BE%D0%B2%D0%BD%D0%BE_%281362%29"
+    "title": "Википедия: Мурадов, Гафлан Мамедрза оглы",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%2C_%D0%93%D0%B0%D1%84%D0%BB%D0%B0%D0%BD_%D0%9C%D0%B0%D0%BC%D0%B5%D0%B4%D1%80%D0%B7%D0%B0_%D0%BE%D0%B3%D0%BB%D1%8B"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
     "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-05#28_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F_%E2%80%94_1_%D0%BC%D0%B0%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 43.7,
-    "ui_lab_id": "dyk-88"
+    "subject_pv_monthly": 19.6,
+    "ui_lab_id": "dyk-89"
   },
   "clues": [
     {
-      "clue": "Демон-людоед в японской мифологии",
-      "answer": "ОНИ",
-      "display": "Они",
+      "clue": "Музыкальное качество",
+      "answer": "МАЖОР",
+      "display": "Мажор",
       "cells": [
+        1,
         11,
-        38,
-        23
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137403"
-    },
-    {
-      "clue": "Явление или проявление чего-либо",
-      "answer": "СЛУЧАЙ",
-      "display": "случай",
-      "cells": [
-        7,
-        61,
-        52,
-        40,
-        32,
+        54,
+        33,
         10
       ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q58795659"
+    },
+    {
+      "clue": "Передняя часть головы человека",
+      "answer": "ЛИЦО",
+      "display": "лицо",
+      "cells": [
+        2,
+        35,
+        36,
+        21
+      ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B9"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B8%D1%86%D0%BE"
     },
     {
-      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
-      "answer": "АВГУСТ",
-      "display": "Август",
+      "clue": "Химический элемент с порядковым номером 7",
+      "answer": "АЗОТ",
+      "display": "Азот",
       "cells": [
-        58,
-        3,
-        43,
-        19,
-        25,
-        20
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q122"
-    },
-    {
-      "clue": "Специалист, занимающийся медициной",
-      "answer": "ДОКТОР",
-      "display": "доктор",
-      "cells": [
-        33,
-        39,
-        18,
-        4,
-        44,
-        12
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q39631"
-    },
-    {
-      "clue": "Российский интернет-сервис объявлений",
-      "answer": "АВИТО",
-      "display": "Авито",
-      "cells": [
-        56,
-        51,
-        9,
-        16,
-        36
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4034642"
-    },
-    {
-      "clue": "Химический элемент с порядковым номером 54",
-      "answer": "КСЕНОН",
-      "display": "Ксенон",
-      "cells": [
-        8,
-        31,
-        2,
-        46,
-        42,
-        15
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1106"
-    },
-    {
-      "clue": "Таксономический ранг в ботанике, аналог типа в зоологии",
-      "answer": "ОТДЕЛ",
-      "display": "отдел",
-      "cells": [
-        30,
-        1,
         13,
-        14,
-        48
+        40,
+        43,
+        42
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q627"
+    },
+    {
+      "clue": "Тот, кто связан с кем-либо дружбой",
+      "answer": "ДРУГ",
+      "display": "друг",
+      "cells": [
+        4,
+        34,
+        15,
+        50
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L138817"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1414230"
     },
     {
-      "clue": "Российский певец, актёр кино",
-      "answer": "ВАНЯДМИТРИЕНКО",
-      "display": "Ваня Дмитриенко",
-      "cells": [
-        37,
-        47,
-        53,
-        26,
-        45,
-        22,
-        49,
-        50,
-        28,
-        29,
-        34,
-        6,
-        35,
-        21
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q113331799"
-    },
-    {
-      "clue": "Государство в Южной Азии",
-      "answer": "НЕПАЛ",
-      "display": "Непал",
-      "cells": [
-        55,
-        54,
-        57,
-        17,
-        24
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q837"
-    },
-    {
-      "clue": "Оценочная характеристика чего-либо как потрясающего",
-      "answer": "ОТПАД",
-      "display": "отпад",
+      "clue": "Английское мужское имя",
+      "answer": "ШЕРЛОК",
+      "display": "Шерлок",
       "cells": [
         5,
-        41,
-        27,
-        60,
-        59
+        23,
+        51,
+        53,
+        62,
+        58
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BF%D0%B0%D0%B4"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%88%D0%B5%D1%80%D0%BB%D0%BE%D0%BA"
+    },
+    {
+      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
+      "answer": "ЕГИПЕТ",
+      "display": "Египет",
+      "cells": [
+        6,
+        22,
+        39,
+        32,
+        60,
+        45
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q79"
+    },
+    {
+      "clue": "Женщина, выполняющая работу по хозяйству в доме работодателя",
+      "answer": "ГОРНИЧНАЯ",
+      "display": "Горничная",
+      "cells": [
+        7,
+        8,
+        61,
+        48,
+        49,
+        44,
+        56,
+        3,
+        26
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q833860"
+    },
+    {
+      "clue": "Основной, обычно дневной, приём пищи",
+      "answer": "ОБЕД",
+      "display": "обед",
+      "cells": [
+        25,
+        9,
+        55,
+        16
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L135334"
+    },
+    {
+      "clue": "Восточноевропейский суп на основе свёклы",
+      "answer": "БОРЩ",
+      "display": "Борщ",
+      "cells": [
+        14,
+        47,
+        24,
+        18
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q4551"
+    },
+    {
+      "clue": "Передача электромагнитных сигналов на расстоянии",
+      "answer": "РАДИО",
+      "display": "радио",
+      "cells": [
+        28,
+        52,
+        30,
+        64,
+        46
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B4%D0%B8%D0%BE"
+    },
+    {
+      "clue": "Российский электронный хип-хоп-дуэт",
+      "answer": "АИГЕЛ",
+      "display": "Аигел",
+      "cells": [
+        31,
+        59,
+        20,
+        19,
+        38
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q48948631"
+    },
+    {
+      "clue": "Мужское и женское имя",
+      "answer": "ТАТУ",
+      "display": "Тату",
+      "cells": [
+        27,
+        41,
+        12,
+        29
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%B0%D1%82%D1%83"
+    },
+    {
+      "clue": "Российская певица",
+      "answer": "АЛСУ",
+      "display": "Алсу",
+      "cells": [
+        37,
+        63,
+        57,
+        17
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q270951"
     }
   ]
 }

@@ -1,209 +1,200 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-98",
-  "title": "Знаете ли вы 98",
+  "id": "dyk-99",
+  "title": "Знаете ли вы 99",
   "date": null,
-  "fact": "Полное собрание сочинений Достоевского на арабский перевёл сириец, не владевший русским.",
-  "key": "Сами Ад-Друби",
-  "key_src": "article_title",
+  "fact": "Организатор первого в истории договорного матча не смог реализовать свой план.",
+  "key": "Организатор",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Ад-Друби, Сами",
-    "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B4-%D0%94%D1%80%D1%83%D0%B1%D0%B8%2C_%D0%A1%D0%B0%D0%BC%D0%B8"
+    "title": "Википедия: Хиллман, Джек",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D0%BB%D0%BB%D0%BC%D0%B0%D0%BD%2C_%D0%94%D0%B6%D0%B5%D0%BA"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-04#1%E2%80%944_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-03#20%E2%80%9423_%D0%BC%D0%B0%D1%80%D1%82%D0%B0",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 17.1,
-    "ui_lab_id": "dyk-97"
+    "subject_pv_monthly": 11.5,
+    "ui_lab_id": "dyk-98"
   },
   "clues": [
     {
-      "clue": "Город в России",
-      "answer": "СЕВЕРСК",
-      "display": "Северск",
+      "clue": "Закусочный салат в русской кухне",
+      "answer": "ОЛИВЬЕ",
+      "display": "Оливье",
       "cells": [
-        26,
-        57,
-        50,
-        14,
-        10,
-        72,
-        32
+        28,
+        52,
+        25,
+        56,
+        59,
+        13
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q193909"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137232"
+    },
+    {
+      "clue": "Однократное действие, один случай в ряду однородных случаев",
+      "answer": "РАЗ",
+      "display": "раз",
+      "cells": [
+        24,
+        57,
+        54
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7"
+    },
+    {
+      "clue": "Власть, возможность распоряжаться",
+      "answer": "ГОСПОДСТВО",
+      "display": "господство",
+      "cells": [
+        36,
+        37,
+        60,
+        64,
+        1,
+        27,
+        21,
+        9,
+        19,
+        62
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B3%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE"
     },
     {
       "clue": "Российский интернет-сервис объявлений",
       "answer": "АВИТО",
       "display": "Авито",
       "cells": [
-        11,
-        61,
-        22,
-        27,
-        33
+        66,
+        31,
+        20,
+        40,
+        30
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q4034642"
     },
     {
-      "clue": "Порода декоративных собак",
-      "answer": "МОПС",
-      "display": "Мопс",
+      "clue": "Бразильский футболист",
+      "answer": "НЕЙМАР",
+      "display": "Неймар",
       "cells": [
-        76,
-        35,
-        1,
-        7
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q38698"
-    },
-    {
-      "clue": "Российская супермодель",
-      "answer": "ИРИНАШЕЙК",
-      "display": "Ирина Шейк",
-      "cells": [
-        13,
-        48,
-        54,
-        19,
-        40,
         67,
-        49,
-        69,
-        43
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q234458"
-    },
-    {
-      "clue": "Чилийский футолист",
-      "answer": "АЛЕКСИССАНЧЕС",
-      "display": "Алексис Санчес",
-      "cells": [
+        44,
         63,
-        3,
-        60,
-        74,
-        15,
-        18,
-        42,
-        53,
         38,
-        4,
-        17,
-        20,
-        73
+        42,
+        2
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q180553"
+      "clue_url": "https://www.wikidata.org/wiki/Q142794"
     },
     {
-      "clue": "Логарифмическая единица, выражающая отношение физических величин",
-      "answer": "ДЕЦИБЕЛ",
-      "display": "Децибел",
+      "clue": "Борьба за власть, сопровождаемая интригами участвующих в ней людей",
+      "answer": "ИГРАПРЕСТОЛОВ",
+      "display": "Игра престолов",
       "cells": [
-        24,
-        51,
-        58,
-        56,
-        9,
-        65,
-        52
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q5329"
-    },
-    {
-      "clue": "Обмен обязательствами в гражданском праве",
-      "answer": "ДОГОВОР",
-      "display": "договор",
-      "cells": [
-        64,
+        6,
+        29,
+        14,
         8,
+        12,
+        33,
+        50,
+        45,
+        58,
+        47,
+        65,
+        18,
+        61
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B3%D1%80%D0%B0%20%D0%BF%D1%80%D0%B5%D1%81%D1%82%D0%BE%D0%BB%D0%BE%D0%B2"
+    },
+    {
+      "clue": "Рельеф на металлическом листе",
+      "answer": "ЗИГ",
+      "display": "зиг",
+      "cells": [
+        7,
+        53,
+        17
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B8%D0%B3"
+    },
+    {
+      "clue": "Химический элемент с порядковым номером 18",
+      "answer": "АРГОН",
+      "display": "Аргон",
+      "cells": [
+        39,
+        49,
+        3,
+        16,
+        5
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q696"
+    },
+    {
+      "clue": "Игрушка, виртуальный домашний питомец",
+      "answer": "ТАМАГОЧИ",
+      "display": "Тамагочи",
+      "cells": [
+        22,
+        4,
+        46,
+        51,
+        48,
+        23,
+        41,
+        26
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q207786"
+    },
+    {
+      "clue": "Употребляется при обозначении предмета речи",
+      "answer": "ОНО",
+      "display": "Оно",
+      "cells": [
+        32,
+        43,
+        10
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BD%D0%BE"
+    },
+    {
+      "clue": "Точно, как раз",
+      "answer": "РОВНО",
+      "display": "Ровно",
+      "cells": [
+        11,
+        35,
+        15,
         34,
-        2,
-        30,
-        25,
         55
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L106797"
-    },
-    {
-      "clue": "Административно-территориальная единица в некоторых странах",
-      "answer": "РАЙОН",
-      "display": "район",
-      "cells": [
-        70,
-        37,
-        23,
-        28,
-        36
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L156017"
-    },
-    {
-      "clue": "Российский сериал-ситком",
-      "answer": "УНИВЕР",
-      "display": "Универ",
-      "cells": [
-        71,
-        59,
-        44,
-        66,
-        47,
-        39
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q3315304"
-    },
-    {
-      "clue": "Ч. результат такого действия; осколки стекла, посуды, битые яйца и др. продукты",
-      "answer": "БОЙ",
-      "display": "бой",
-      "cells": [
-        41,
-        16,
-        45
-      ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D0%BE%D0%B9"
-    },
-    {
-      "clue": "Способ, характер, качество и т. п. изготовления чего-либо",
-      "answer": "ИСПОЛНЕНИЕ",
-      "display": "исполнение",
-      "cells": [
-        68,
-        31,
-        46,
-        5,
-        62,
-        12,
-        6,
-        21,
-        75,
-        29
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D0%B2%D0%BD%D0%BE"
     }
   ]
 }

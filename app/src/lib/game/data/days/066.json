@@ -1,232 +1,202 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-65",
-  "title": "Знаете ли вы 65",
+  "id": "dyk-66",
+  "title": "Знаете ли вы 66",
   "date": null,
-  "fact": "Несмотря на просьбы читательниц, Фенимор Купер не поженил героев морского романа.",
-  "key": "морского романа",
-  "key_src": "bold_link_text",
+  "fact": "Есть разные мнения о том, зачем шотландский король написал трактат по демонологии.",
+  "key": "Демонология",
+  "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Блуждающий огонь",
-    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BB%D1%83%D0%B6%D0%B4%D0%B0%D1%8E%D1%89%D0%B8%D0%B9_%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C"
+    "title": "Википедия: Демонология (Яков VI)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BC%D0%BE%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F_%28%D0%AF%D0%BA%D0%BE%D0%B2_VI%29"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-09#13%E2%80%9416_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-09#7%E2%80%9410_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 51.7,
-    "ui_lab_id": "dyk-63"
+    "subject_pv_monthly": 157.5,
+    "ui_lab_id": "dyk-64"
   },
   "clues": [
     {
-      "clue": "Порода декоративных собак",
-      "answer": "МОПС",
-      "display": "Мопс",
+      "clue": "Школа буддизма Махаяны",
+      "answer": "ДЗЕН",
+      "display": "Дзен",
       "cells": [
-        4,
-        57,
-        38,
-        59
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q38698"
-    },
-    {
-      "clue": "Закусочный салат в русской кухне",
-      "answer": "ОЛИВЬЕ",
-      "display": "Оливье",
-      "cells": [
-        44,
-        24,
-        19,
-        55,
-        15,
-        51
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137232"
-    },
-    {
-      "clue": "Государственный строй, образ правления",
-      "answer": "РЕЖИМ",
-      "display": "режим",
-      "cells": [
-        40,
-        46,
-        45,
         32,
-        66
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L157457"
-    },
-    {
-      "clue": "Персонаж комиксов DC Comics",
-      "answer": "СУПЕРМЕН",
-      "display": "Супермен",
-      "cells": [
-        14,
-        37,
-        43,
-        2,
-        58,
-        56,
-        54,
-        31
+        7,
+        24,
+        12
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q79015"
+      "clue_url": "https://www.wikidata.org/wiki/Q7953"
     },
     {
-      "clue": "Точная копия какого-либо объекта, продукта и т. п",
-      "answer": "КЛОН",
-      "display": "Клон",
+      "clue": "Сознательное отклонение от общепринятого вероучения",
+      "answer": "ЕРЕСЬ",
+      "display": "ересь",
       "cells": [
-        60,
-        49,
-        34,
-        68
+        1,
+        39,
+        13,
+        47,
+        4
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BB%D0%BE%D0%BD"
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L108442"
+    },
+    {
+      "clue": "Ребёнок мужского пола",
+      "answer": "МАЛЬЧИК",
+      "display": "мальчик",
+      "cells": [
+        20,
+        22,
+        49,
+        42,
+        23,
+        15,
+        34
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L125301"
     },
     {
       "clue": "Употребляется при обозначении предмета речи",
       "answer": "ОНО",
       "display": "Оно",
       "cells": [
-        53,
-        26,
-        5
+        38,
+        8,
+        40
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BD%D0%BE"
     },
     {
-      "clue": "Царство живой природы",
-      "answer": "ГРИБЫ",
-      "display": "Грибы",
+      "clue": "Израильско-американская актриса",
+      "answer": "НАТАЛИПОРТМАН",
+      "display": "Натали Портман",
       "cells": [
-        62,
-        35,
-        48,
-        16,
-        17
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q764"
-    },
-    {
-      "clue": "Экваториальное созвездие",
-      "answer": "ОРИОН",
-      "display": "Орион",
-      "cells": [
-        65,
-        64,
-        27,
-        61,
-        41
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%80%D0%B8%D0%BE%D0%BD"
-    },
-    {
-      "clue": "Предписание врача",
-      "answer": "РЕЦЕПТ",
-      "display": "рецепт",
-      "cells": [
+        43,
         52,
-        23,
-        28,
-        39,
-        11,
-        6
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L158244"
-    },
-    {
-      "clue": "Мужское имя древнегерманского происхождения",
-      "answer": "ОСКАР",
-      "display": "Оскар",
-      "cells": [
-        63,
-        3,
-        36,
-        10,
-        7
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%81%D0%BA%D0%B0%D1%80"
-    },
-    {
-      "clue": "Шарообразный предмет для подвижной игры",
-      "answer": "МЯЧ",
-      "display": "мяч",
-      "cells": [
-        33,
-        8,
-        18
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L130405"
-    },
-    {
-      "clue": "Сущность, которая может производить действия",
-      "answer": "АГЕНТ",
-      "display": "агент",
-      "cells": [
+        18,
+        6,
+        65,
         69,
-        50,
-        42,
-        9,
-        20
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L104456"
-    },
-    {
-      "clue": "Природная маслянистая горючая жидкость из смеси углеводородов",
-      "answer": "НЕФТЬ",
-      "display": "Нефть",
-      "cells": [
-        1,
-        30,
-        29,
-        22,
-        25
+        45,
+        58,
+        51,
+        28,
+        25,
+        48,
+        14
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q22656"
+      "clue_url": "https://www.wikidata.org/wiki/Q37876"
     },
     {
-      "clue": "Комедийная драма Шона Бейкера 2024 года",
-      "answer": "АНОРА",
-      "display": "Анора",
+      "clue": "Род растений",
+      "answer": "ОРЕШНИК",
+      "display": "Орешник",
+      "cells": [
+        19,
+        5,
+        10,
+        26,
+        63,
+        35,
+        53
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q145889"
+    },
+    {
+      "clue": "Женское имя",
+      "answer": "ЛОЛИТА",
+      "display": "Лолита",
+      "cells": [
+        41,
+        64,
+        29,
+        46,
+        56,
+        55
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%BE%D0%BB%D0%B8%D1%82%D0%B0"
+    },
+    {
+      "clue": "Сленг нечто плохое, низкокачественное",
+      "answer": "ОТСТОЙ",
+      "display": "отстой",
+      "cells": [
+        66,
+        54,
+        2,
+        3,
+        62,
+        36
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D1%81%D1%82%D0%BE%D0%B9"
+    },
+    {
+      "clue": "Внесистемная единица измерения напряжённости магнитного поля",
+      "answer": "ГАММА",
+      "display": "гамма",
       "cells": [
         67,
-        47,
-        13,
-        12,
-        21
+        44,
+        11,
+        61,
+        30
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L99450"
+    },
+    {
+      "clue": "Разновидности атомов химического элемента",
+      "answer": "ИЗОТОПЫ",
+      "display": "Изотопы",
+      "cells": [
+        68,
+        21,
+        27,
+        50,
+        17,
+        57,
+        9
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q123185887"
+      "clue_url": "https://www.wikidata.org/wiki/Q25276"
+    },
+    {
+      "clue": "Российская транснациональная IT-компания",
+      "answer": "ЯНДЕКС",
+      "display": "Яндекс",
+      "cells": [
+        16,
+        31,
+        59,
+        60,
+        37,
+        33
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q5281"
     }
   ]
 }

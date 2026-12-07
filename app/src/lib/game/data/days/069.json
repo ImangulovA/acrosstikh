@@ -1,246 +1,242 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-68",
-  "title": "Знаете ли вы 68",
+  "id": "dyk-69",
+  "title": "Знаете ли вы 69",
   "date": null,
-  "fact": "Метка дьявола и отсутствие слёз считались одними из главных доказательств в период охоты на ведьм.",
-  "key": "отсутствие слёз",
-  "key_src": "bold_link_text",
+  "fact": "В знаменитой сцене из «Великого диктатора» вместо танца с глобусом могла быть перекройка карты.",
+  "key": "Сцена с глобусом",
+  "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Метка дьявола",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%BA%D0%B0_%D0%B4%D1%8C%D1%8F%D0%B2%D0%BE%D0%BB%D0%B0"
+    "title": "Википедия: Сцена с глобусом",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%86%D0%B5%D0%BD%D0%B0_%D1%81_%D0%B3%D0%BB%D0%BE%D0%B1%D1%83%D1%81%D0%BE%D0%BC"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-09#29_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_%E2%80%94_1_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-08#26%E2%80%9429_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 693,
-    "ui_lab_id": "dyk-66"
+    "subject_pv_monthly": 95.6,
+    "ui_lab_id": "dyk-67"
   },
   "clues": [
     {
-      "clue": "Закусочный салат в русской кухне",
-      "answer": "ОЛИВЬЕ",
-      "display": "Оливье",
+      "clue": "Вид борьбы, самозащита без оружия",
+      "answer": "САМБО",
+      "display": "Самбо",
       "cells": [
-        70,
-        33,
-        42,
-        9,
-        82,
-        59
+        47,
+        74,
+        37,
+        61,
+        26
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B0%D0%BC%D0%B1%D0%BE"
+    },
+    {
+      "clue": "Химический элемент с атомным номером 55",
+      "answer": "ЦЕЗИЙ",
+      "display": "Цезий",
+      "cells": [
+        13,
+        14,
+        18,
+        28,
+        11
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1108"
+    },
+    {
+      "clue": "Часть света, где лежат Франция и Италия",
+      "answer": "ЕВРОПА",
+      "display": "Европа",
+      "cells": [
+        20,
+        1,
+        67,
+        50,
+        65,
+        43
+      ],
+      "clue_src": "manual",
+      "clue_license": "own (Amal)",
+      "clue_url": null
+    },
+    {
+      "clue": "Бразильский футболист",
+      "answer": "НЕЙМАР",
+      "display": "Неймар",
+      "cells": [
+        44,
+        68,
+        72,
+        56,
+        46,
+        70
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q142794"
+    },
+    {
+      "clue": "Сущность, которая может производить действия",
+      "answer": "АГЕНТ",
+      "display": "агент",
+      "cells": [
+        35,
+        58,
+        6,
+        7,
+        40
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137232"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L104456"
     },
     {
-      "clue": "Персонажи древнегреческой мифологии",
-      "answer": "ТИТАНЫ",
-      "display": "Титаны",
+      "clue": "Российско-украинский сериал",
+      "answer": "СВАТЫ",
+      "display": "Сваты",
       "cells": [
-        15,
-        43,
-        58,
-        57,
-        39,
-        50
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q45713"
-    },
-    {
-      "clue": "Взаимная зависимость или механическая соединённость каких-либо объектов",
-      "answer": "СВЯЗЬ",
-      "display": "связь",
-      "cells": [
-        24,
-        79,
-        8,
-        56,
-        7
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B2%D1%8F%D0%B7%D1%8C"
-    },
-    {
-      "clue": "Американский актёр, продюсер и рэпер",
-      "answer": "УИЛЛСМИТ",
-      "display": "Уилл Смит",
-      "cells": [
-        17,
-        34,
-        11,
-        46,
-        16,
-        1,
-        13,
-        20
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q40096"
-    },
-    {
-      "clue": "Религиозно-этическое общественное течение в России",
-      "answer": "ТОЛСТОВСТВО",
-      "display": "Толстовство",
-      "cells": [
-        75,
-        14,
-        25,
-        35,
-        63,
-        37,
-        21,
-        19,
-        18,
-        48,
-        53
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q657907"
-    },
-    {
-      "clue": "Город в Краснодарском крае России",
-      "answer": "СОЧИ",
-      "display": "Сочи",
-      "cells": [
-        62,
-        72,
-        29,
-        30
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q39420"
-    },
-    {
-      "clue": "Река в Тверской области России, левый приток Волги",
-      "answer": "ТЬМА",
-      "display": "Тьма",
-      "cells": [
-        3,
-        36,
-        41,
-        32
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D1%8C%D0%BC%D0%B0"
-    },
-    {
-      "clue": "Персонаж славянской мифологии и демонологии, колдун",
-      "answer": "ВЕДЬМАК",
-      "display": "Ведьмак",
-      "cells": [
-        64,
-        23,
-        81,
-        61,
-        83,
         12,
+        36,
+        31,
+        63,
+        62
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q4410005"
+    },
+    {
+      "clue": "Специальный административный район КНР",
+      "answer": "ГОНКОНГ",
+      "display": "Гонконг",
+      "cells": [
+        25,
+        41,
+        15,
+        69,
+        10,
+        3,
+        48
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q8646"
+    },
+    {
+      "clue": "Тяговое транспортное средство",
+      "answer": "ЛОКОМОТИВ",
+      "display": "Локомотив",
+      "cells": [
+        59,
+        33,
+        29,
+        24,
+        5,
+        71,
+        42,
+        17,
+        19
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q93301"
+    },
+    {
+      "clue": "Мужское имя древнегерманского происхождения",
+      "answer": "ОСКАР",
+      "display": "Оскар",
+      "cells": [
+        54,
+        39,
+        23,
+        60,
+        34
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%81%D0%BA%D0%B0%D1%80"
+    },
+    {
+      "clue": "Британская рок-группа",
+      "answer": "БИТЛЗ",
+      "display": "Битлз",
+      "cells": [
+        51,
+        8,
+        9,
+        49,
+        2
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1299"
+    },
+    {
+      "clue": "Здание или сооружение, защищающее от неприятных или опасных внешних явлений",
+      "answer": "УКРЫТИЕ",
+      "display": "Укрытие",
+      "cells": [
+        52,
+        75,
+        77,
+        79,
+        30,
+        22,
+        16
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L172922"
+    },
+    {
+      "clue": "Соглашение между субъектами права",
+      "answer": "СДЕЛКА",
+      "display": "сделка",
+      "cells": [
+        53,
+        27,
+        66,
+        21,
+        73,
         4
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L94883"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L161515"
     },
     {
-      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
-      "answer": "ИЗВНЕ",
-      "display": "Извне",
+      "clue": "Родитель мужского рода",
+      "answer": "ОТЕЦ",
+      "display": "отец",
       "cells": [
-        40,
-        44,
-        65,
-        49,
-        80
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
-    },
-    {
-      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
-      "answer": "ЕГИПЕТ",
-      "display": "Египет",
-      "cells": [
-        67,
-        45,
-        22,
-        66,
-        26,
-        31
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q79"
-    },
-    {
-      "clue": "Отпрыск мужского пола",
-      "answer": "СЫНОК",
-      "display": "сынок",
-      "cells": [
-        28,
-        76,
-        77,
-        10,
-        54
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L168238"
-    },
-    {
-      "clue": "Дворянский титул",
-      "answer": "ЛОРД",
-      "display": "лорд",
-      "cells": [
-        60,
-        74,
-        68,
-        6
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L124105"
-    },
-    {
-      "clue": "Пища, пропитание",
-      "answer": "ЕДА",
-      "display": "еда",
-      "cells": [
-        2,
-        52,
-        47
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L108310"
-    },
-    {
-      "clue": "Ирако-британская архитектор и дизайнер",
-      "answer": "ЗАХАХАДИД",
-      "display": "Заха Хадид",
-      "cells": [
-        27,
+        57,
         78,
-        73,
-        55,
-        51,
-        5,
-        71,
-        69,
-        38
+        38,
+        45
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q47780"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L57779"
+    },
+    {
+      "clue": "Родитель женского пола",
+      "answer": "МАТЬ",
+      "display": "мать",
+      "cells": [
+        55,
+        76,
+        32,
+        64
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L57777"
     }
   ]
 }

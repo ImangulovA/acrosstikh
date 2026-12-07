@@ -1,183 +1,232 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-24",
-  "title": "Знаете ли вы 24",
+  "id": "dyk-25",
+  "title": "Знаете ли вы 25",
   "date": null,
-  "fact": "Отказ продавать футболиста привёл к отставке всего руководства клуба.",
-  "key": "футболиста",
-  "key_src": "bold_link_text",
+  "fact": "Художник стал вице-президентом после того, как продал имение родителей, где занимался греблей.",
+  "key": "Имение Кайботт",
+  "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Пас, Анхель (испанский футболист)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%81%2C_%D0%90%D0%BD%D1%85%D0%B5%D0%BB%D1%8C_%28%D0%B8%D1%81%D0%BF%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D0%B8%D1%81%D1%82%29"
+    "title": "Википедия: Имение Кайботт",
+    "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9A%D0%B0%D0%B9%D0%B1%D0%BE%D1%82%D1%82"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-06#16%E2%80%9419_%D0%B8%D1%8E%D0%BD%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-06#13%E2%80%9416_%D0%B8%D1%8E%D0%BD%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 9.2,
-    "ui_lab_id": "dyk-21"
+    "subject_pv_monthly": 23.1,
+    "ui_lab_id": "dyk-22"
   },
   "clues": [
     {
-      "clue": "Истинное событие, происшествие, явление, то, что действительно было, имело место",
-      "answer": "ФАКТ",
-      "display": "факт",
+      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
+      "answer": "ИЗВНЕ",
+      "display": "Извне",
       "cells": [
-        15,
-        4,
+        50,
+        64,
+        13,
+        49,
+        57
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
+    },
+    {
+      "clue": "Путевая мера для измерения расстояния",
+      "answer": "МИЛЯ",
+      "display": "Миля",
+      "cells": [
+        47,
+        14,
+        77,
+        72
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D0%B8%D0%BB%D1%8F"
+    },
+    {
+      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
+      "answer": "ЕГИПЕТ",
+      "display": "Египет",
+      "cells": [
+        48,
+        61,
+        67,
+        40,
+        63,
+        33
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q79"
+    },
+    {
+      "clue": "Государство в Южной Азии",
+      "answer": "НЕПАЛ",
+      "display": "Непал",
+      "cells": [
+        6,
+        23,
+        17,
+        38,
+        45
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q837"
+    },
+    {
+      "clue": "Представитель коренного населения Америки",
+      "answer": "ИНДЕЕЦ",
+      "display": "индеец",
+      "cells": [
+        46,
+        24,
+        22,
+        59,
+        78,
+        15
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%BD%D0%B4%D0%B5%D0%B5%D1%86"
+    },
+    {
+      "clue": "Российский певец, рэпер, автор песен и актёр",
+      "answer": "ЕГОРКРИД",
+      "display": "Егор Крид",
+      "cells": [
+        19,
+        73,
+        26,
+        74,
+        39,
+        41,
+        21,
+        62
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q20483301"
+    },
+    {
+      "clue": "Амфитеатр в Риме, Италия",
+      "answer": "КОЛИЗЕЙ",
+      "display": "Колизей",
+      "cells": [
+        8,
+        42,
+        70,
+        7,
+        20,
+        32,
+        79
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q10285"
+    },
+    {
+      "clue": "Указание местожительства или местонахождения кого-либо, чего-либо",
+      "answer": "АДРЕС",
+      "display": "адрес",
+      "cells": [
+        11,
         3,
+        52,
+        16,
+        71
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1414171"
+    },
+    {
+      "clue": "Национальный парк США",
+      "answer": "ЙЕЛЛОУСТОН",
+      "display": "Йеллоустон",
+      "cells": [
+        60,
+        75,
+        31,
+        12,
+        4,
+        2,
+        30,
+        25,
+        29,
+        66
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q351"
+    },
+    {
+      "clue": "Линия сгиба на картоне или обложечной бумаге",
+      "answer": "БИГ",
+      "display": "биг",
+      "cells": [
+        76,
+        55,
+        35
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D0%B8%D0%B3"
+    },
+    {
+      "clue": "Город в России, областной центр в Западной Сибири",
+      "answer": "ОМСК",
+      "display": "Омск",
+      "cells": [
+        36,
+        27,
+        9,
+        37
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BC%D1%81%D0%BA"
+    },
+    {
+      "clue": "Архитектурный ансамбль в Агре, Индия",
+      "answer": "ТАДЖМАХАЛ",
+      "display": "Тадж-Махал",
+      "cells": [
+        10,
+        44,
+        54,
+        5,
+        68,
+        65,
+        1,
+        69,
+        58
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q9141"
+    },
+    {
+      "clue": "Тип спортивного автомобиля со складной крышей первой трети XX века",
+      "answer": "ТОРПЕДО",
+      "display": "Торпедо",
+      "cells": [
+        56,
+        34,
+        18,
+        28,
+        51,
+        43,
         53
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%84%D0%B0%D0%BA%D1%82"
-    },
-    {
-      "clue": "Материал/предмет для хранения или перемещения вещей и товаров",
-      "answer": "УПАКОВКА",
-      "display": "упаковка",
-      "cells": [
-        58,
-        25,
-        10,
-        56,
-        8,
-        11,
-        31,
-        55
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L173277"
-    },
-    {
-      "clue": "Устройство, объединяющее тюнер, дисплей и динамики для просмотра телевидения",
-      "answer": "ТЕЛИК",
-      "display": "телик",
-      "cells": [
-        23,
-        42,
-        20,
-        21,
-        38
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q8075"
-    },
-    {
-      "clue": "Река в России",
-      "answer": "БЕРЕЗКА",
-      "display": "Берёзка",
-      "cells": [
-        18,
-        39,
-        45,
-        29,
-        5,
-        47,
-        36
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D0%B5%D1%80%D1%91%D0%B7%D0%BA%D0%B0"
-    },
-    {
-      "clue": "Элемент одежды, надевается на ноги",
-      "answer": "ОБУВЬ",
-      "display": "обувь",
-      "cells": [
-        32,
-        59,
-        46,
-        37,
-        14
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L136191"
-    },
-    {
-      "clue": "Политическая партия в Российской Федерации",
-      "answer": "ЛДПР",
-      "display": "ЛДПР",
-      "cells": [
-        57,
-        51,
-        6,
-        26
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q212115"
-    },
-    {
-      "clue": "Химический элемент с порядковым номером 53",
-      "answer": "ИОД",
-      "display": "Иод",
-      "cells": [
-        27,
-        48,
-        9
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1103"
-    },
-    {
-      "clue": "Город, областной центр в России",
-      "answer": "САРАТОВ",
-      "display": "Саратов",
-      "cells": [
-        22,
-        12,
-        7,
-        60,
-        33,
-        19,
-        40
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2"
-    },
-    {
-      "clue": "Религиозно-этическое общественное течение в России",
-      "answer": "ТОЛСТОВСТВО",
-      "display": "Толстовство",
-      "cells": [
-        13,
-        50,
-        30,
-        34,
-        17,
-        1,
-        49,
-        52,
-        2,
-        54,
-        44
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q657907"
-    },
-    {
-      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
-      "answer": "АВГУСТ",
-      "display": "Август",
-      "cells": [
-        24,
-        28,
-        43,
-        16,
-        41,
-        35
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q122"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%BE%D1%80%D0%BF%D0%B5%D0%B4%D0%BE"
     }
   ]
 }

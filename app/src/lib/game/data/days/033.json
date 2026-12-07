@@ -1,228 +1,240 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-32",
-  "title": "Знаете ли вы 32",
+  "id": "dyk-33",
+  "title": "Знаете ли вы 33",
   "date": null,
-  "fact": "Репейник, увиденный на прогулке по усадьбе сестры, подарил Льву Толстому идею для повести.",
-  "key": "Малое Пирогово",
-  "key_src": "article_title",
+  "fact": "Американские морские пехотинцы предлагали наградить «Пурпурным сердцем» утку-алкоголика.",
+  "key": "утку-алкоголика",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Малое Пирогово (усадьба)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D0%BE%D0%B5_%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE_%28%D1%83%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%29"
+    "title": "Википедия: Сержант Сиваш",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D1%82_%D0%A1%D0%B8%D0%B2%D0%B0%D1%88"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-05#11%E2%80%9414_%D0%BC%D0%B0%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-05#8%E2%80%9411_%D0%BC%D0%B0%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 90.5,
-    "ui_lab_id": "dyk-29"
+    "subject_pv_monthly": 154,
+    "ui_lab_id": "dyk-30"
   },
   "clues": [
     {
-      "clue": "Порода кошек",
-      "answer": "МЕЙНКУН",
-      "display": "Мейн-кун",
+      "clue": "Химический элемент с порядковым номером 6",
+      "answer": "УГЛЕРОД",
+      "display": "Углерод",
       "cells": [
-        60,
-        4,
-        17,
-        6,
-        26,
-        24,
-        14
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q42659"
-    },
-    {
-      "clue": "Злые духи в индуизме",
-      "answer": "АСУРЫ",
-      "display": "Асуры",
-      "cells": [
-        32,
+        67,
+        41,
         37,
-        61,
-        1,
-        16
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q624083"
-    },
-    {
-      "clue": "Французский кинорежиссёр, сценарист, продюсер и писатель",
-      "answer": "ЛЮКБЕССОН",
-      "display": "Люк Бессон",
-      "cells": [
-        56,
-        65,
-        8,
-        35,
-        36,
-        39,
-        31,
-        59,
-        15
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q484779"
-    },
-    {
-      "clue": "Древнегреческое мужское имя",
-      "answer": "ОДИССЕЙ",
-      "display": "Одиссей",
-      "cells": [
-        29,
-        66,
-        75,
-        73,
-        57,
-        13,
-        5
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B4%D0%B8%D1%81%D1%81%D0%B5%D0%B9"
-    },
-    {
-      "clue": "Часть света, где лежат Франция и Италия",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
-      "cells": [
-        27,
-        71,
-        21,
-        44,
         3,
-        46
-      ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
-    },
-    {
-      "clue": "Устаревшая единица измерения массы русской системы мер",
-      "answer": "ПУД",
-      "display": "Пуд",
-      "cells": [
-        43,
-        53,
-        63
+        15,
+        71,
+        44
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q923539"
+      "clue_url": "https://www.wikidata.org/wiki/Q623"
     },
     {
-      "clue": "Мысль, понятие",
-      "answer": "ИДЕЯ",
-      "display": "идея",
+      "clue": "Председатель совета директоров Apple",
+      "answer": "ТИМКУК",
+      "display": "Тим Кук",
       "cells": [
-        62,
-        33,
+        65,
+        38,
+        63,
+        66,
         64,
-        68
+        70
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q265852"
+    },
+    {
+      "clue": "Когда или где что-нибудь кончается",
+      "answer": "КОНЕЦ",
+      "display": "конец",
+      "cells": [
+        6,
+        23,
+        8,
+        21,
+        27
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L111832"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L119087"
     },
     {
-      "clue": "Химический элемент с атомным номером 80",
-      "answer": "РТУТЬ",
-      "display": "Ртуть",
+      "clue": "Удача в достижении какой-либо цели",
+      "answer": "УСПЕХ",
+      "display": "успех",
       "cells": [
-        41,
-        74,
-        30,
+        52,
+        16,
+        20,
+        62,
+        22
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D1%81%D0%BF%D0%B5%D1%85"
+    },
+    {
+      "clue": "Российский электронный хип-хоп-дуэт",
+      "answer": "АИГЕЛ",
+      "display": "Аигел",
+      "cells": [
         40,
+        5,
+        72,
+        12,
+        69
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q48948631"
+    },
+    {
+      "clue": "Инфекционное заболевание",
+      "answer": "ЛЕПРА",
+      "display": "Лепра",
+      "cells": [
+        33,
+        31,
+        51,
+        50,
+        77
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q36956"
+    },
+    {
+      "clue": "Полуостров в бассейне Чёрного и Азовского морей",
+      "answer": "КРЫМ",
+      "display": "Крым",
+      "cells": [
+        17,
+        53,
+        28,
+        13
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q7835"
+    },
+    {
+      "clue": "Город в России, областной центр в Западной Сибири",
+      "answer": "ОМСК",
+      "display": "Омск",
+      "cells": [
+        73,
+        2,
+        9,
+        10
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BC%D1%81%D0%BA"
+    },
+    {
+      "clue": "Объединение людей в социальных сетях",
+      "answer": "ГРУППА",
+      "display": "группа",
+      "cells": [
+        35,
+        42,
+        49,
+        48,
+        29,
+        1
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L102992"
+    },
+    {
+      "clue": "Лингвистическое понятие",
+      "answer": "ОТРИЦАНИЕ",
+      "display": "отрицание",
+      "cells": [
+        14,
+        46,
+        30,
+        25,
+        61,
+        68,
+        39,
+        45,
+        19
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L139251"
+    },
+    {
+      "clue": "Женское имя",
+      "answer": "ЛИНДА",
+      "display": "Линда",
+      "cells": [
+        74,
+        75,
+        26,
+        60,
+        7
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B8%D0%BD%D0%B4%D0%B0"
+    },
+    {
+      "clue": "Государство в Юго-Западной Азии",
+      "answer": "ИРАН",
+      "display": "Иран",
+      "cells": [
+        11,
+        59,
+        36,
+        54
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q794"
+    },
+    {
+      "clue": "Этноцентрированная постапокалиптическая антиутопия Т. Н. Толстой",
+      "answer": "КЫСЬ",
+      "display": "Кысь",
+      "cells": [
+        76,
+        55,
+        57,
+        47
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q4250991"
+    },
+    {
+      "clue": "В древнегреческой мифологии богиня охоты, плодородия и женского целомудрия",
+      "answer": "АРТЕМИДА",
+      "display": "Артемида",
+      "cells": [
+        43,
+        4,
+        24,
+        58,
+        56,
+        18,
+        32,
         34
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q925"
-    },
-    {
-      "clue": "Закусочный салат в русской кухне",
-      "answer": "ОЛИВЬЕ",
-      "display": "Оливье",
-      "cells": [
-        70,
-        25,
-        48,
-        10,
-        51,
-        2
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137232"
-    },
-    {
-      "clue": "Инфекционное заболевание дыхательных путей",
-      "answer": "ГРИПП",
-      "display": "грипп",
-      "cells": [
-        23,
-        47,
-        7,
-        28,
-        69
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L102865"
-    },
-    {
-      "clue": "Практическое приобретение знаний",
-      "answer": "ОПЫТ",
-      "display": "опыт",
-      "cells": [
-        55,
-        20,
-        42,
-        54
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137812"
-    },
-    {
-      "clue": "Американский кинорежиссёр, актёр-комик, продюсер",
-      "answer": "ВУДИАЛЛЕН",
-      "display": "Вуди Аллен",
-      "cells": [
-        52,
-        9,
-        45,
-        11,
-        19,
-        50,
-        49,
-        38,
-        18
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q25089"
-    },
-    {
-      "clue": "Таксономический ранг в ботанике, аналог типа в зоологии",
-      "answer": "ОТДЕЛ",
-      "display": "отдел",
-      "cells": [
-        22,
-        58,
-        12,
-        72,
-        67
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L138817"
+      "clue_url": "https://www.wikidata.org/wiki/Q39503"
     }
   ]
 }

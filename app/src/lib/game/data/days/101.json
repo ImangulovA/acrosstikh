@@ -1,216 +1,205 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-100",
-  "title": "Знаете ли вы 100",
+  "id": "dyk-101",
+  "title": "Знаете ли вы 101",
   "date": null,
-  "fact": "Американский проповедник был обладателем рекорда по самому длинному паломничеству.",
-  "key": "Артур Блессит",
-  "key_src": "article_title",
+  "fact": "Самое короткое название рода длинношеих динозавров состоит из трёх букв.",
+  "key": "название рода",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Блессит, Артур",
-    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BB%D0%B5%D1%81%D1%81%D0%B8%D1%82%2C_%D0%90%D1%80%D1%82%D1%83%D1%80"
+    "title": "Википедия: Zby",
+    "url": "https://ru.wikipedia.org/wiki/Zby"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-03#14%E2%80%9417_%D0%BC%D0%B0%D1%80%D1%82%D0%B0",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-03#27_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F_%E2%80%94_2_%D0%BC%D0%B0%D1%80%D1%82%D0%B0",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 31.2,
-    "ui_lab_id": "dyk-99"
+    "subject_pv_monthly": 33.3,
+    "ui_lab_id": "dyk-100"
   },
   "clues": [
     {
-      "clue": "Бог из древнегреческой мифологии",
-      "answer": "АПОЛЛОН",
-      "display": "Аполлон",
+      "clue": "Ни один человек, ни одно существо",
+      "answer": "НИКТО",
+      "display": "Никто",
       "cells": [
-        32,
-        61,
-        15,
-        29,
-        54,
-        41,
-        66
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q37340"
-    },
-    {
-      "clue": "Мусульманский месяц поста",
-      "answer": "РАМАДАН",
-      "display": "Рамадан",
-      "cells": [
-        14,
-        62,
-        37,
-        7,
-        20,
-        44,
-        56
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q41662"
-    },
-    {
-      "clue": "Председатель совета директоров Apple",
-      "answer": "ТИМКУК",
-      "display": "Тим Кук",
-      "cells": [
-        33,
-        22,
-        2,
-        10,
+        19,
+        51,
+        6,
         52,
-        40
+        31
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q265852"
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B8%D0%BA%D1%82%D0%BE"
     },
     {
-      "clue": "Учащийся в школе, или просто пользующийся уроками и наставлениями другого",
-      "answer": "УЧЕНИК",
-      "display": "ученик",
+      "clue": "Российский интернет-сервис объявлений",
+      "answer": "АВИТО",
+      "display": "Авито",
       "cells": [
-        73,
-        68,
-        39,
-        8,
-        55,
-        6
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L173875"
-    },
-    {
-      "clue": "Крепкий спиртной напиток из сахарного тростника",
-      "answer": "РОМ",
-      "display": "Ром",
-      "cells": [
-        42,
-        17,
-        49
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q83376"
-    },
-    {
-      "clue": "Официальная резиденция президента США, расположенная в Вашингтоне",
-      "answer": "БЕЛЫЙДОМ",
-      "display": "Белый дом",
-      "cells": [
-        24,
-        69,
-        35,
         25,
-        12,
-        31,
-        27,
-        51
+        17,
+        37,
+        55,
+        39
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q35525"
+      "clue_url": "https://www.wikidata.org/wiki/Q4034642"
     },
     {
-      "clue": "Почётный титул для женщин",
-      "answer": "ЛЕДИ",
-      "display": "леди",
+      "clue": "Надкогорта млекопитающих животных",
+      "answer": "ЗВЕРИ",
+      "display": "Звери",
       "cells": [
-        26,
-        3,
-        53,
-        67
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L122732"
-    },
-    {
-      "clue": "Часть света, где лежат Франция и Италия",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
-      "cells": [
-        34,
-        72,
-        4,
-        64,
+        40,
+        62,
         13,
+        22,
+        28
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q130942"
+    },
+    {
+      "clue": "Усиленный вдох и выдох",
+      "answer": "ВЗДОХ",
+      "display": "вздох",
+      "cells": [
+        45,
+        16,
+        24,
+        7,
+        35
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B7%D0%B4%D0%BE%D1%85"
+    },
+    {
+      "clue": "Мультипликационная культура Японии",
+      "answer": "АНИМЕ",
+      "display": "Аниме",
+      "cells": [
+        15,
+        30,
+        34,
+        3,
+        21
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1107"
+    },
+    {
+      "clue": "Выступающая часть лица или морды",
+      "answer": "НОС",
+      "display": "нос",
+      "cells": [
+        38,
+        23,
         1
       ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1144303"
     },
     {
-      "clue": "Способность и возможность действовать по своей воле",
-      "answer": "СВОБОДА",
-      "display": "свобода",
+      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
+      "answer": "ИЗВНЕ",
+      "display": "Извне",
       "cells": [
-        47,
-        18,
-        50,
-        28,
+        20,
+        54,
+        42,
+        29,
+        5
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
+    },
+    {
+      "clue": "Семейство млекопитающих из отряда однопроходных",
+      "answer": "ЕХИДНА",
+      "display": "Ехидна",
+      "cells": [
+        57,
         58,
-        43,
-        30
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L161353"
-    },
-    {
-      "clue": "Персонаж комиксов DC Comics",
-      "answer": "СУПЕРМЕН",
-      "display": "Супермен",
-      "cells": [
-        70,
-        60,
-        16,
-        19,
-        38,
-        65,
+        53,
         36,
-        57
+        14,
+        18
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q79015"
+      "clue_url": "https://www.wikidata.org/wiki/Q21824"
     },
     {
-      "clue": "Американский предприниматель и политик",
-      "answer": "ИЛОНМАСК",
-      "display": "Илон Маск",
+      "clue": "Автоматическое устройство",
+      "answer": "РОБОТ",
+      "display": "робот",
       "cells": [
-        5,
-        63,
-        46,
-        21,
+        8,
+        4,
         59,
-        48,
-        9,
-        23
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q317521"
-    },
-    {
-      "clue": "Разновидность объекта",
-      "answer": "ТИП",
-      "display": "тип",
-      "cells": [
-        71,
-        11,
-        45
+        50,
+        49
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L170215"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L158582"
+    },
+    {
+      "clue": "Холодный суп на основе кваса или кефира",
+      "answer": "ОКРОШКА",
+      "display": "Окрошка",
+      "cells": [
+        12,
+        61,
+        56,
+        44,
+        32,
+        11,
+        41
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q611164"
+    },
+    {
+      "clue": "Фамилия",
+      "answer": "ДЕЛО",
+      "display": "дело",
+      "cells": [
+        26,
+        33,
+        27,
+        47
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B5%D0%BB%D0%BE"
+    },
+    {
+      "clue": "Российский драматический сериал Душана Глигорова 2025 года",
+      "answer": "АУТСОРС",
+      "display": "Аутсорс",
+      "cells": [
+        2,
+        60,
+        10,
+        46,
+        9,
+        43,
+        48
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q132769188"
     }
   ]
 }

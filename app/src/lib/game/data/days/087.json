@@ -1,230 +1,225 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-86",
-  "title": "Знаете ли вы 86",
+  "id": "dyk-87",
+  "title": "Знаете ли вы 87",
   "date": null,
-  "fact": "Учебное судно ВМС Испании названо в честь штурмана одного из кораблей первого кругосветного плавания.",
-  "key": "Учебное судно",
+  "fact": "В ключевой главе «Властелина колец» Толкин предстаёт экологом и антииндустриалистом.",
+  "key": "ключевой главе",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Juan Sebastián de Elcano",
-    "url": "https://ru.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_de_Elcano"
+    "title": "Википедия: Очищение Шира",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%87%D0%B8%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D0%A8%D0%B8%D1%80%D0%B0"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-05#16%E2%80%9419_%D0%BC%D0%B0%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-05#13%E2%80%9416_%D0%BC%D0%B0%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 97.6,
-    "ui_lab_id": "dyk-84"
+    "subject_pv_monthly": 243.5,
+    "ui_lab_id": "dyk-85"
   },
   "clues": [
     {
-      "clue": "Взаимное соглашение",
-      "answer": "УГОВОР",
-      "display": "уговор",
+      "clue": "Мужское имя",
+      "answer": "КИРИЛЛ",
+      "display": "Кирилл",
       "cells": [
-        38,
-        48,
-        29,
-        30,
-        77,
-        54
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B3%D0%BE%D0%B2%D0%BE%D1%80"
-    },
-    {
-      "clue": "Роман Андрея Платонова",
-      "answer": "ЧЕВЕНГУР",
-      "display": "Чевенгур",
-      "cells": [
-        2,
-        61,
-        13,
-        32,
-        20,
-        78,
-        1,
-        62
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q3700722"
-    },
-    {
-      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
-      "answer": "ЕВАНГЕЛИОН",
-      "display": "Евангелион",
-      "cells": [
-        7,
-        83,
-        41,
-        28,
-        65,
+        33,
         58,
-        81,
-        50,
         64,
-        76
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q662"
-    },
-    {
-      "clue": "Фильм Пола Томаса Андерсона 2025 года",
-      "answer": "БИТВАЗАБИТВОЙ",
-      "display": "Битва за битвой",
-      "cells": [
-        56,
-        16,
-        37,
-        73,
-        24,
-        25,
-        27,
-        4,
-        86,
-        75,
-        63,
-        6,
-        59
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q117085614"
-    },
-    {
-      "clue": "Американский актёр",
-      "answer": "НОАШНАПП",
-      "display": "Ноа Шнапп",
-      "cells": [
-        23,
-        66,
-        82,
-        36,
-        42,
-        55,
-        18,
-        80
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q26926633"
-    },
-    {
-      "clue": "Древнегреческая эпическая поэма",
-      "answer": "ОДИССЕЯ",
-      "display": "Одиссея",
-      "cells": [
-        12,
-        10,
-        21,
-        8,
-        15,
-        74,
-        87
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q35160"
-    },
-    {
-      "clue": "Часть света, где лежат Франция и Италия",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
-      "cells": [
-        3,
-        26,
-        39,
-        71,
-        60,
-        43
-      ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
-    },
-    {
-      "clue": "Мех такого зверька",
-      "answer": "СКУНС",
-      "display": "скунс",
-      "cells": [
-        72,
-        52,
-        9,
-        85,
-        33
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BA%D1%83%D0%BD%D1%81"
-    },
-    {
-      "clue": "Вид примитивных млекопитающих",
-      "answer": "УТКОНОС",
-      "display": "Утконос",
-      "cells": [
-        69,
         34,
         67,
-        44,
-        46,
-        79,
-        17
+        48
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q15343"
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BB"
     },
     {
-      "clue": "Блюдо народов Ближнего Востока",
-      "answer": "ДОЛМА",
-      "display": "Долма",
+      "clue": "Тяговое транспортное средство",
+      "answer": "ЛОКОМОТИВ",
+      "display": "Локомотив",
       "cells": [
-        45,
-        47,
-        57,
-        14,
-        84
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q339193"
-    },
-    {
-      "clue": "Часть суток между вечером и утром",
-      "answer": "НОЧЬ",
-      "display": "ночь",
-      "cells": [
-        5,
+        16,
         49,
-        31,
-        35
+        2,
+        47,
+        72,
+        8,
+        63,
+        68,
+        7
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q93301"
+    },
+    {
+      "clue": "Специалист в области права",
+      "answer": "ЮРИСТ",
+      "display": "юрист",
+      "cells": [
+        4,
+        37,
+        65,
+        40,
+        19
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L310766"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L183377"
     },
     {
-      "clue": "Живое существо, отдельная особь",
-      "answer": "ОРГАНИЗМ",
-      "display": "организм",
+      "clue": "Микросхема с большим кол-вом компонентов",
+      "answer": "ЧИП",
+      "display": "чип",
       "cells": [
-        53,
-        68,
-        70,
-        19,
-        11,
+        5,
         22,
-        51,
-        40
+        36
       ],
-      "clue_src": "manual",
-      "clue_license": null,
-      "clue_url": null
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L179248"
+    },
+    {
+      "clue": "Пища, пропитание",
+      "answer": "ЕДА",
+      "display": "еда",
+      "cells": [
+        38,
+        39,
+        42
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L108310"
+    },
+    {
+      "clue": "Веб-сайт, содержимое которого могут редактировать сами пользователи",
+      "answer": "ВИКИ",
+      "display": "Вики",
+      "cells": [
+        13,
+        57,
+        46,
+        53
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q171"
+    },
+    {
+      "clue": "Родитель мужского рода",
+      "answer": "ОТЕЦ",
+      "display": "отец",
+      "cells": [
+        71,
+        41,
+        43,
+        29
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L57779"
+    },
+    {
+      "clue": "Национальный парк США",
+      "answer": "ЙЕЛЛОУСТОН",
+      "display": "Йеллоустон",
+      "cells": [
+        9,
+        14,
+        27,
+        11,
+        31,
+        61,
+        18,
+        30,
+        51,
+        55
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q351"
+    },
+    {
+      "clue": "Казахстанский и российский рэп-исполнитель",
+      "answer": "ГАНВЕСТ",
+      "display": "Ганвест",
+      "cells": [
+        50,
+        54,
+        23,
+        1,
+        20,
+        69,
+        70
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q62713414"
+    },
+    {
+      "clue": "Американский телесериал",
+      "answer": "ЛЭНДМЕН",
+      "display": "Лэндмен",
+      "cells": [
+        32,
+        45,
+        59,
+        60,
+        52,
+        28,
+        35
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q124447212"
+    },
+    {
+      "clue": "Химический элемент",
+      "answer": "АСТАТ",
+      "display": "Астат",
+      "cells": [
+        66,
+        62,
+        44,
+        17,
+        56
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q999"
+    },
+    {
+      "clue": "Река в России, самая длинная река в Европе",
+      "answer": "ВОЛГА",
+      "display": "Волга",
+      "cells": [
+        15,
+        26,
+        21,
+        10,
+        12
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q626"
+    },
+    {
+      "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
+      "answer": "ЕЛКА",
+      "display": "Ёлка",
+      "cells": [
+        6,
+        3,
+        25,
+        24
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%91%D0%BB%D0%BA%D0%B0"
     }
   ]
 }

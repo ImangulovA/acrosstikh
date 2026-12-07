@@ -1,212 +1,227 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-08",
-  "title": "Знаете ли вы 8",
+  "id": "dyk-9",
+  "title": "Знаете ли вы 9",
   "date": null,
-  "fact": "Цыганскую певицу называли королевой лэутарской музыки и восточной Билли Холидей.",
-  "key": "Ромика Пучану",
+  "fact": "Дугу, растянувшуюся на гигапарсек, разглядели благодаря красному смещению.",
+  "key": "Гигантская арка",
   "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Пучану, Ромика",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D1%87%D0%B0%D0%BD%D1%83%2C_%D0%A0%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0"
+    "title": "Википедия: Гигантская арка",
+    "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B3%D0%B0%D0%BD%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D1%80%D0%BA%D0%B0"
   },
-  "author": "Факт: русская Википедия, рубрика «Знаете ли вы», CC BY-SA 4.0",
+  "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-09#5%E2%80%948_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-09#30_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_%E2%80%94_2_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 36.7
+    "subject_pv_monthly": 122.5,
+    "ui_lab_id": "dyk-06"
   },
   "clues": [
     {
-      "clue": "К рол -- свёрток цилиндрической формы",
-      "answer": "РОЛИК",
-      "display": "ролик",
+      "clue": "Промежуток времени в 12 месяцев, отсчитываемый от определённого момента, дня",
+      "answer": "ГОД",
+      "display": "год",
       "cells": [
-        26,
-        57,
-        61,
-        49,
-        47
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D0%BB%D0%B8%D0%BA"
-    },
-    {
-      "clue": "Часть стратосферы",
-      "answer": "ОЗОНОВЫЙСЛОЙ",
-      "display": "Озоновый слой",
-      "cells": [
-        51,
-        45,
-        41,
-        5,
-        25,
         20,
-        19,
-        70,
-        6,
-        22,
-        65,
-        58
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q79995"
-    },
-    {
-      "clue": "Послушник в грузинском монастыре",
-      "answer": "МЦЫРИ",
-      "display": "Мцыри",
-      "cells": [
-        43,
-        1,
-        46,
-        38,
-        23
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D1%86%D1%8B%D1%80%D0%B8"
-    },
-    {
-      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
-      "answer": "ИЗВНЕ",
-      "display": "Извне",
-      "cells": [
-        13,
-        18,
-        50,
-        56,
-        29
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
-    },
-    {
-      "clue": "Объединение людей по интересам",
-      "answer": "КЛУБ",
-      "display": "клуб",
-      "cells": [
-        40,
-        33,
         44,
-        59
+        45
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1414227"
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B3%D0%BE%D0%B4"
     },
     {
-      "clue": "Российский интернет-сервис объявлений",
-      "answer": "АВИТО",
-      "display": "Авито",
+      "clue": "Страна в Южной Азии",
+      "answer": "ИНДИЯ",
+      "display": "Индия",
       "cells": [
-        17,
-        12,
-        48,
-        36,
-        27
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4034642"
-    },
-    {
-      "clue": "Фильм Альфреда Хичкока",
-      "answer": "ПСИХО",
-      "display": "Психо",
-      "cells": [
-        10,
-        52,
-        67,
-        64,
-        54
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q163038"
-    },
-    {
-      "clue": "Тунгусо-маньчжурский народ, коренной народ Дальнего Востока",
-      "answer": "УДЭГЕЙЦЫ",
-      "display": "Удэгейцы",
-      "cells": [
-        15,
-        68,
-        34,
-        3,
-        69,
-        32,
-        14,
-        2
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1420414"
-    },
-    {
-      "clue": "Жаргонный синоним слов «парень», «юноша», «мужчина» в молодёжном сленге",
-      "answer": "ЧУВАК",
-      "display": "чувак",
-      "cells": [
-        55,
-        35,
-        30,
-        4,
-        7
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q117560305"
-    },
-    {
-      "clue": "Американская фигуристка",
-      "answer": "АЛИСАЛЮ",
-      "display": "Алиса Лю",
-      "cells": [
-        21,
-        62,
         63,
+        53,
+        1,
         39,
-        37,
-        66,
         9
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q55356854"
+      "clue_url": "https://www.wikidata.org/wiki/Q668"
     },
     {
-      "clue": "Ни один человек, ни одно существо",
-      "answer": "НИКТО",
-      "display": "Никто",
+      "clue": "Венгерское национальное блюдо",
+      "answer": "ГУЛЯШ",
+      "display": "Гуляш",
       "cells": [
-        16,
-        60,
-        24,
-        53,
-        31
+        33,
+        14,
+        38,
+        17,
+        13
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B8%D0%BA%D1%82%D0%BE"
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q205762"
     },
     {
-      "clue": "Сооружение для разведения пчёл",
-      "answer": "УЛЕЙ",
-      "display": "улей",
+      "clue": "Российская певица",
+      "answer": "АЛСУ",
+      "display": "Алсу",
       "cells": [
-        8,
+        25,
+        34,
+        57,
+        11
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q270951"
+    },
+    {
+      "clue": "Сильное недомогание, болезнь",
+      "answer": "НЕДУГ",
+      "display": "недуг",
+      "cells": [
+        18,
         28,
-        11,
-        42
+        36,
+        2,
+        22
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L172948"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L132614"
+    },
+    {
+      "clue": "Простое кушанье из хлеба, накрошенного в квас, молоко или воду",
+      "answer": "ТЮРЯ",
+      "display": "Тюря",
+      "cells": [
+        8,
+        15,
+        30,
+        35
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D1%8E%D1%80%D1%8F"
+    },
+    {
+      "clue": "Любой физический процесс, передающий информацию",
+      "answer": "СИГНАЛ",
+      "display": "сигнал",
+      "cells": [
+        7,
+        21,
+        43,
+        10,
+        42,
+        41
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L162476"
+    },
+    {
+      "clue": "Славянский и балтский кислый напиток",
+      "answer": "КВАС",
+      "display": "Квас",
+      "cells": [
+        49,
+        12,
+        51,
+        16
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q173773"
+    },
+    {
+      "clue": "Основная единица электрического тока в СИ",
+      "answer": "АМПЕР",
+      "display": "Ампер",
+      "cells": [
+        31,
+        58,
+        24,
+        61,
+        5
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q25272"
+    },
+    {
+      "clue": "Острое вирусное заболевание из группы зоонозов",
+      "answer": "ЯЩУР",
+      "display": "Ящур",
+      "cells": [
+        48,
+        60,
+        56,
+        26
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q152401"
+    },
+    {
+      "clue": "Химический элемент с порядковым номером 18",
+      "answer": "АРГОН",
+      "display": "Аргон",
+      "cells": [
+        6,
+        50,
+        3,
+        54,
+        62
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q696"
+    },
+    {
+      "clue": "Описание жизни и навыков для устройства на работу",
+      "answer": "РЕЗЮМЕ",
+      "display": "резюме",
+      "cells": [
+        47,
+        59,
+        32,
+        64,
+        55,
+        37
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L157552"
+    },
+    {
+      "clue": "Страна в Северной Америке",
+      "answer": "КУБА",
+      "display": "Куба",
+      "cells": [
+        29,
+        4,
+        40,
+        46
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q241"
+    },
+    {
+      "clue": "Восклицание во время кавказского танца",
+      "answer": "АССА",
+      "display": "Асса",
+      "cells": [
+        19,
+        27,
+        52,
+        23
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D1%81%D1%81%D0%B0"
     }
   ]
 }

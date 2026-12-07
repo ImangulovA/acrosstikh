@@ -1,233 +1,223 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-17",
-  "title": "Знаете ли вы 17",
+  "id": "dyk-18",
+  "title": "Знаете ли вы 18",
   "date": null,
-  "fact": "Согласно писателю, в погоне за бабочкой можно утратить человеческий облик и забыть родной язык.",
-  "key": "Мёртвая голова",
-  "key_src": "article_title",
+  "fact": "Врач-самоучка, разработавший эффективный способ лечения дифтерии, стал отцом-основателем США.",
+  "key": "Врач-самоучка",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Мёртвая голова (рассказ)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%91%D1%80%D1%82%D0%B2%D0%B0%D1%8F_%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%B0_%28%D1%80%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B7%29"
+    "title": "Википедия: Бартлетт, Джозайя",
+    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%80%D1%82%D0%BB%D0%B5%D1%82%D1%82%2C_%D0%94%D0%B6%D0%BE%D0%B7%D0%B0%D0%B9%D1%8F"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
     "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-07#19%E2%80%9422_%D0%B8%D1%8E%D0%BB%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 64.7,
-    "ui_lab_id": "dyk-14"
+    "subject_pv_monthly": 81.9,
+    "ui_lab_id": "dyk-15"
   },
   "clues": [
     {
-      "clue": "Российская певица, музыкант, композитор и автор песен",
-      "answer": "МОНЕТОЧКА",
-      "display": "Монеточка",
+      "clue": "Титул членов царствующего дома, принцев и герцогов; лицо, имеющее такой титул",
+      "answer": "ВЫСОЧЕСТВО",
+      "display": "высочество",
       "cells": [
-        34,
-        29,
         22,
-        54,
-        43,
-        75,
-        53,
-        63,
-        25
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q32361743"
-    },
-    {
-      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
-      "answer": "ЕГИПЕТ",
-      "display": "Египет",
-      "cells": [
-        52,
-        3,
-        64,
-        9,
-        48,
-        40
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q79"
-    },
-    {
-      "clue": "Огнестрельное ручное стрелковое оружие с длинным стволом",
-      "answer": "РУЖЬЕ",
-      "display": "ружьё",
-      "cells": [
-        71,
-        39,
-        36,
-        46,
-        14
+        35,
+        40,
+        65,
+        10,
+        74,
+        58,
+        20,
+        1,
+        19
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D1%83%D0%B6%D1%8C%D1%91"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D1%81%D0%BE%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE"
     },
     {
-      "clue": "Персонажи древнегреческой мифологии",
-      "answer": "ТИТАНЫ",
-      "display": "Титаны",
+      "clue": "Поджаренный кусок говядины, вырезанный из филейной части туши",
+      "answer": "РОСТБИФ",
+      "display": "ростбиф",
+      "cells": [
+        13,
+        39,
+        78,
+        59,
+        42,
+        51,
+        52
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D1%81%D1%82%D0%B1%D0%B8%D1%84"
+    },
+    {
+      "clue": "Государство в Центральной Европе",
+      "answer": "АВСТРИЯ",
+      "display": "Австрия",
+      "cells": [
+        3,
+        33,
+        37,
+        53,
+        2,
+        24,
+        49
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q40"
+    },
+    {
+      "clue": "Собирательное обиходное название растений",
+      "answer": "ЧЕРЕМША",
+      "display": "Черемша",
       "cells": [
         45,
-        57,
-        69,
-        42,
+        29,
+        16,
+        46,
         7,
-        68
+        79,
+        12
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q45713"
+      "clue_url": "https://www.wikidata.org/wiki/Q130465374"
     },
     {
-      "clue": "Сила тяжести, гравитационная сила, с которой Земля действует на тело",
-      "answer": "ВЕС",
-      "display": "вес",
+      "clue": "Вид борьбы, самозащита без оружия",
+      "answer": "САМБО",
+      "display": "Самбо",
       "cells": [
-        17,
-        23,
-        1
+        5,
+        60,
+        66,
+        18,
+        62
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B5%D1%81"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B0%D0%BC%D0%B1%D0%BE"
     },
     {
-      "clue": "Японское боевое искусство, созданное О-сэнсэем",
-      "answer": "АЙКИДО",
-      "display": "Айкидо",
+      "clue": "Австралийская актриса",
+      "answer": "АЙЛАФИШЕР",
+      "display": "Айла Фишер",
       "cells": [
-        12,
-        58,
-        56,
-        10,
-        73,
-        72
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q43114"
-    },
-    {
-      "clue": "Народно-христианский праздник восточных славян",
-      "answer": "ЯБЛОЧНЫЙСПАС",
-      "display": "Яблочный Спас",
-      "cells": [
-        77,
-        28,
-        49,
-        8,
-        30,
-        37,
-        79,
-        76,
-        11,
-        18,
-        5,
+        21,
+        25,
+        43,
+        72,
+        27,
+        57,
+        23,
+        54,
         55
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1969422"
+      "clue_url": "https://www.wikidata.org/wiki/Q228638"
     },
     {
-      "clue": "Семейство химических соединений",
-      "answer": "ГЛЮКОЗА",
-      "display": "Глюкоза",
+      "clue": "Правительство Советского Союза или Российской Федерации",
+      "answer": "МОСКВА",
+      "display": "Москва",
       "cells": [
-        20,
-        15,
-        16,
-        31,
-        38,
-        78,
-        27
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q37525"
-    },
-    {
-      "clue": "Английский рок-музыкант",
-      "answer": "ОЗЗИОСБОРН",
-      "display": "Оззи Осборн",
-      "cells": [
-        19,
-        65,
-        24,
-        62,
-        21,
-        6,
-        26,
-        32,
+        77,
         41,
-        74
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q133151"
-    },
-    {
-      "clue": "Вестибюль, приёмная, фойе",
-      "answer": "ЛОББИ",
-      "display": "лобби",
-      "cells": [
-        61,
-        59,
-        67,
-        60,
-        44
+        68,
+        30,
+        71,
+        6
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%BE%D0%B1%D0%B1%D0%B8"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D0%BE%D1%81%D0%BA%D0%B2%D0%B0"
     },
     {
-      "clue": "Ячея сети",
-      "answer": "ОЧКО",
-      "display": "Очко",
+      "clue": "Служащий в предприятии общепита, подносящий еду",
+      "answer": "ОФИЦИАНТ",
+      "display": "официант",
       "cells": [
-        2,
-        47,
+        8,
+        28,
+        56,
+        64,
+        48,
         80,
-        50
+        34,
+        31
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%87%D0%BA%D0%BE"
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L139576"
     },
     {
-      "clue": "Громкий, протяжный плач, вопль; вытьё",
-      "answer": "ВОЙ",
-      "display": "вой",
+      "clue": "Телесериал Netflix Тима Бёртона",
+      "answer": "УЭНЗДЕЙ",
+      "display": "Уэнздей",
       "cells": [
-        51,
-        35,
-        33
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BE%D0%B9"
-    },
-    {
-      "clue": "Струнно-смычковый музыкальный инструмент",
-      "answer": "АЛЬТ",
-      "display": "Альт",
-      "cells": [
-        66,
-        4,
-        70,
-        13
+        9,
+        26,
+        69,
+        15,
+        50,
+        44,
+        36
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q80284"
+      "clue_url": "https://www.wikidata.org/wiki/Q105553568"
+    },
+    {
+      "clue": "И поэт. два человека, пара",
+      "answer": "ЧЕТА",
+      "display": "чета",
+      "cells": [
+        4,
+        76,
+        63,
+        14
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%87%D0%B5%D1%82%D0%B0"
+    },
+    {
+      "clue": "Морское млекопитающее",
+      "answer": "КИТ",
+      "display": "Кит",
+      "cells": [
+        11,
+        32,
+        73
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L117011"
+    },
+    {
+      "clue": "Бог из древнегреческой мифологии",
+      "answer": "АПОЛЛОН",
+      "display": "Аполлон",
+      "cells": [
+        17,
+        38,
+        67,
+        61,
+        75,
+        70,
+        47
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q37340"
     }
   ]
 }

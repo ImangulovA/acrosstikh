@@ -1,237 +1,206 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-49",
-  "title": "Знаете ли вы 49",
+  "id": "dyk-50",
+  "title": "Знаете ли вы 50",
   "date": null,
-  "fact": "Уникальную сохранность мумии динозавра, по мнению учёных, могли обеспечить падальщики.",
-  "key": "мумии динозавра",
+  "fact": "Данте прославил своего друга, описав его мучения от голода на террасе обжор в Чистилище.",
+  "key": "своего друга",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Дакота (динозавр)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%BA%D0%BE%D1%82%D0%B0_%28%D0%B4%D0%B8%D0%BD%D0%BE%D0%B7%D0%B0%D0%B2%D1%80%29"
+    "title": "Википедия: Донати, Форезе",
+    "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BD%D0%B0%D1%82%D0%B8%2C_%D0%A4%D0%BE%D1%80%D0%B5%D0%B7%D0%B5"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-02#7%E2%80%9410_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-02#4%E2%80%947_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 45,
-    "ui_lab_id": "dyk-47"
+    "subject_pv_monthly": 11.4,
+    "ui_lab_id": "dyk-48"
   },
   "clues": [
     {
-      "clue": "Картина Диего Веласкеса",
-      "answer": "МЕНИНЫ",
-      "display": "Менины",
+      "clue": "Выражение благодарности",
+      "answer": "СПАСИБО",
+      "display": "спасибо",
       "cells": [
-        38,
-        57,
-        47,
-        62,
         29,
-        48
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q208758"
-    },
-    {
-      "clue": "Глубокая горная долина с отвесными неприступными склонами",
-      "answer": "УЩЕЛЬЕ",
-      "display": "Ущелье",
-      "cells": [
-        23,
-        71,
-        40,
-        53,
-        7,
-        46
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q2042028"
-    },
-    {
-      "clue": "Британская актриса",
-      "answer": "МИАГОТ",
-      "display": "Миа Гот",
-      "cells": [
-        50,
-        3,
-        66,
-        52,
-        51,
-        20
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q20974095"
-    },
-    {
-      "clue": "Механическая характеристика системы",
-      "answer": "ИМПУЛЬС",
-      "display": "импульс",
-      "cells": [
-        72,
-        24,
-        36,
-        1,
-        6,
-        64,
-        58
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L112746"
-    },
-    {
-      "clue": "Химический элемент с порядковым номером 53",
-      "answer": "ИОД",
-      "display": "Иод",
-      "cells": [
-        74,
-        55,
-        67
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1103"
-    },
-    {
-      "clue": "Обман, невыполнение обязательств",
-      "answer": "ДИНАМО",
-      "display": "Динамо",
-      "cells": [
         27,
-        26,
-        16,
-        35,
-        22,
-        18
+        11,
+        67,
+        40,
+        60,
+        17
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BF%D0%B0%D1%81%D0%B8%D0%B1%D0%BE"
     },
     {
-      "clue": "Месяц грегорианского календаря",
-      "answer": "ИЮНЬ",
-      "display": "июнь",
-      "cells": [
-        28,
-        43,
-        39,
-        21
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L8846"
-    },
-    {
-      "clue": "Часть суток между вечером и утром",
-      "answer": "НОЧЬ",
-      "display": "ночь",
-      "cells": [
-        17,
-        12,
-        45,
-        70
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L310766"
-    },
-    {
-      "clue": "Ячея сети",
-      "answer": "ОЧКО",
-      "display": "Очко",
-      "cells": [
-        30,
-        61,
-        73,
-        37
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%87%D0%BA%D0%BE"
-    },
-    {
-      "clue": "Воспринимание концентрации вещества в среде",
-      "answer": "ЗАПАХ",
-      "display": "запах",
+      "clue": "Время суток",
+      "answer": "ВЕЧЕР",
+      "display": "вечер",
       "cells": [
         31,
-        15,
+        38,
         65,
-        5,
-        13
+        58,
+        22
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L144628"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L95517"
     },
     {
-      "clue": "Крепкий алкогольный напиток, приготовленный с использованием полыни или мяты",
-      "answer": "АБСЕНТ",
-      "display": "Абсент",
+      "clue": "Древнегреческая эпическая поэма",
+      "answer": "ОДИССЕЯ",
+      "display": "Одиссея",
       "cells": [
-        68,
-        56,
-        19,
-        60,
-        8,
-        63
+        20,
+        48,
+        66,
+        9,
+        57,
+        18,
+        41
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q170210"
+      "clue_url": "https://www.wikidata.org/wiki/Q35160"
     },
     {
-      "clue": "Плюшевый мишка, персонаж повестей и стихов Алана Александра Милна",
-      "answer": "ВИННИПУХ",
-      "display": "Винни-Пух",
+      "clue": "Часть света, где лежат Франция и Италия",
+      "answer": "ЕВРОПА",
+      "display": "Европа",
+      "cells": [
+        53,
+        64,
+        7,
+        47,
+        6,
+        49
+      ],
+      "clue_src": "manual",
+      "clue_license": "own (Amal)",
+      "clue_url": null
+    },
+    {
+      "clue": "Комедия в стихах Александра Грибоедова",
+      "answer": "ГОРЕОТУМА",
+      "display": "Горе от ума",
       "cells": [
         33,
         42,
-        2,
-        41,
-        54,
-        59,
-        9,
-        49
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q188574"
-    },
-    {
-      "clue": "Князь Новгородский",
-      "answer": "РЮРИК",
-      "display": "Рюрик",
-      "cells": [
-        34,
-        10,
-        14,
-        25,
-        4
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q7990"
-    },
-    {
-      "clue": "Российская певица",
-      "answer": "АЛСУ",
-      "display": "Алсу",
-      "cells": [
+        55,
         32,
+        62,
+        43,
+        23,
+        35,
+        51
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q15005"
+    },
+    {
+      "clue": "Реакция, вызванная на запрос",
+      "answer": "ОТВЕТ",
+      "display": "ответ",
+      "cells": [
+        45,
+        4,
+        12,
+        5,
+        52
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L138713"
+    },
+    {
+      "clue": "Российский рэпер",
+      "answer": "ДЖИГАН",
+      "display": "Джиган",
+      "cells": [
+        21,
+        61,
+        28,
+        19,
+        25,
+        50
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q4160262"
+    },
+    {
+      "clue": "Бразильский футболист",
+      "answer": "РОНАЛДО",
+      "display": "Роналдо",
+      "cells": [
+        63,
+        8,
+        39,
+        30,
+        46,
+        1,
+        59
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q529207"
+    },
+    {
+      "clue": "Школа в дореволюционной России",
+      "answer": "УЧИЛИЩЕ",
+      "display": "училище",
+      "cells": [
+        36,
+        37,
+        13,
+        14,
         69,
-        11,
+        72,
+        73
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5"
+    },
+    {
+      "clue": "Алкогольный напиток",
+      "answer": "ГРОГ",
+      "display": "Грог",
+      "cells": [
+        24,
+        54,
+        34,
         44
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q270951"
+      "clue_url": "https://www.wikidata.org/wiki/Q492554"
+    },
+    {
+      "clue": "Английский футбольный клуб из Бирмингема",
+      "answer": "АСТОНВИЛЛА",
+      "display": "Астон Вилла",
+      "cells": [
+        2,
+        15,
+        68,
+        26,
+        3,
+        16,
+        71,
+        10,
+        70,
+        56
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q18711"
     }
   ]
 }

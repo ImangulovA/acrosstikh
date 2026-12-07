@@ -1,225 +1,239 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-87",
-  "title": "Знаете ли вы 87",
+  "id": "dyk-88",
+  "title": "Знаете ли вы 88",
   "date": null,
-  "fact": "В ключевой главе «Властелина колец» Толкин предстаёт экологом и антииндустриалистом.",
-  "key": "ключевой главе",
-  "key_src": "bold_link_text",
+  "fact": "Роман русской писательницы о национальном герое Грузии в ходе работы вырос до шести томов.",
+  "key": "Великий Моурави",
+  "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Очищение Шира",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%87%D0%B8%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D0%A8%D0%B8%D1%80%D0%B0"
+    "title": "Википедия: Великий Моурави (роман)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%9C%D0%BE%D1%83%D1%80%D0%B0%D0%B2%D0%B8_%28%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%29"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-05#13%E2%80%9416_%D0%BC%D0%B0%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-05#4%E2%80%947_%D0%BC%D0%B0%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 243.5,
-    "ui_lab_id": "dyk-85"
+    "subject_pv_monthly": 324.5,
+    "ui_lab_id": "dyk-86"
   },
   "clues": [
     {
-      "clue": "Мужское имя",
-      "answer": "КИРИЛЛ",
-      "display": "Кирилл",
+      "clue": "Геометрическое понятие",
+      "answer": "ВЕРШИНА",
+      "display": "Вершина",
+      "cells": [
+        76,
+        53,
+        1,
+        67,
+        47,
+        31,
+        16
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L95383"
+    },
+    {
+      "clue": "Семейство млекопитающих из отряда однопроходных",
+      "answer": "ЕХИДНА",
+      "display": "Ехидна",
+      "cells": [
+        42,
+        50,
+        29,
+        65,
+        26,
+        27
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q21824"
+    },
+    {
+      "clue": "Рыба семейства осетровых",
+      "answer": "ЛОСОСЬ",
+      "display": "лосось",
       "cells": [
         33,
+        11,
+        8,
+        63,
+        15,
+        34
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L124136"
+    },
+    {
+      "clue": "Разновидности атомов химического элемента",
+      "answer": "ИЗОТОПЫ",
+      "display": "Изотопы",
+      "cells": [
+        71,
+        46,
+        36,
         58,
-        64,
-        34,
-        67,
+        51,
+        13,
+        59
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q25276"
+    },
+    {
+      "clue": "Ноготь у некоторых животныъ",
+      "answer": "КОГОТЬ",
+      "display": "коготь",
+      "cells": [
+        10,
+        75,
+        38,
+        73,
+        17,
+        20
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L661549"
+    },
+    {
+      "clue": "Химический элемент с порядковым номером 53",
+      "answer": "ИОД",
+      "display": "Иод",
+      "cells": [
+        22,
+        66,
+        52
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1103"
+    },
+    {
+      "clue": "Государство в Юго-Западной Азии",
+      "answer": "ЙЕМЕН",
+      "display": "Йемен",
+      "cells": [
+        12,
+        39,
+        74,
+        68,
+        5
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q805"
+    },
+    {
+      "clue": "Послушник в грузинском монастыре",
+      "answer": "МЦЫРИ",
+      "display": "Мцыри",
+      "cells": [
+        3,
+        28,
+        61,
+        54,
         48
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BB"
-    },
-    {
-      "clue": "Тяговое транспортное средство",
-      "answer": "ЛОКОМОТИВ",
-      "display": "Локомотив",
-      "cells": [
-        16,
-        49,
-        2,
-        47,
-        72,
-        8,
-        63,
-        68,
-        7
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q93301"
-    },
-    {
-      "clue": "Специалист в области права",
-      "answer": "ЮРИСТ",
-      "display": "юрист",
-      "cells": [
-        4,
-        37,
-        65,
-        40,
-        19
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L183377"
-    },
-    {
-      "clue": "Микросхема с большим кол-вом компонентов",
-      "answer": "ЧИП",
-      "display": "чип",
-      "cells": [
-        5,
-        22,
-        36
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L179248"
-    },
-    {
-      "clue": "Пища, пропитание",
-      "answer": "ЕДА",
-      "display": "еда",
-      "cells": [
-        38,
-        39,
-        42
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L108310"
-    },
-    {
-      "clue": "Веб-сайт, содержимое которого могут редактировать сами пользователи",
-      "answer": "ВИКИ",
-      "display": "Вики",
-      "cells": [
-        13,
-        57,
-        46,
-        53
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q171"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D1%86%D1%8B%D1%80%D0%B8"
     },
     {
       "clue": "Родитель мужского рода",
       "answer": "ОТЕЦ",
       "display": "отец",
       "cells": [
-        71,
-        41,
-        43,
-        29
+        2,
+        70,
+        18,
+        23
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L57779"
     },
     {
-      "clue": "Национальный парк США",
-      "answer": "ЙЕЛЛОУСТОН",
-      "display": "Йеллоустон",
-      "cells": [
-        9,
-        14,
-        27,
-        11,
-        31,
-        61,
-        18,
-        30,
-        51,
-        55
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q351"
-    },
-    {
-      "clue": "Казахстанский и российский рэп-исполнитель",
-      "answer": "ГАНВЕСТ",
-      "display": "Ганвест",
-      "cells": [
-        50,
-        54,
-        23,
-        1,
-        20,
-        69,
-        70
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q62713414"
-    },
-    {
-      "clue": "Американский телесериал",
-      "answer": "ЛЭНДМЕН",
-      "display": "Лэндмен",
-      "cells": [
-        32,
-        45,
-        59,
-        60,
-        52,
-        28,
-        35
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q124447212"
-    },
-    {
       "clue": "Химический элемент",
-      "answer": "АСТАТ",
-      "display": "Астат",
+      "answer": "УРАН",
+      "display": "Уран",
       "cells": [
-        66,
-        62,
+        45,
+        40,
+        4,
+        21
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L34893"
+    },
+    {
+      "clue": "Точно, как раз",
+      "answer": "РОВНО",
+      "display": "Ровно",
+      "cells": [
         44,
-        17,
-        56
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q999"
-    },
-    {
-      "clue": "Река в России, самая длинная река в Европе",
-      "answer": "ВОЛГА",
-      "display": "Волга",
-      "cells": [
-        15,
-        26,
-        21,
-        10,
-        12
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q626"
-    },
-    {
-      "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
-      "answer": "ЕЛКА",
-      "display": "Ёлка",
-      "cells": [
-        6,
-        3,
-        25,
-        24
+        30,
+        60,
+        35,
+        57
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%91%D0%BB%D0%BA%D0%B0"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D0%B2%D0%BD%D0%BE"
+    },
+    {
+      "clue": "Российский драматический сериал Душана Глигорова 2025 года",
+      "answer": "АУТСОРС",
+      "display": "Аутсорс",
+      "cells": [
+        32,
+        7,
+        72,
+        9,
+        41,
+        62,
+        69
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q132769188"
+    },
+    {
+      "clue": "Город в России",
+      "answer": "ВЫБОРГ",
+      "display": "Выборг",
+      "cells": [
+        49,
+        24,
+        56,
+        25,
+        6,
+        43
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%B3"
+    },
+    {
+      "clue": "Монотеистическая авраамическая религия",
+      "answer": "ИСЛАМ",
+      "display": "Ислам",
+      "cells": [
+        14,
+        64,
+        19,
+        55,
+        37
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q432"
     }
   ]
 }

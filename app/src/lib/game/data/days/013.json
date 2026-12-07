@@ -1,245 +1,262 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-12",
-  "title": "Знаете ли вы 12",
+  "id": "dyk-13",
+  "title": "Знаете ли вы 13",
   "date": null,
-  "fact": "Если верить новелле, розыгрыш архитектора заставил мастера-Толстяка эмигрировать из Флоренции.",
-  "key": "Новелла о Грассо",
-  "key_src": "article_title",
+  "fact": "Амбициозный английский лорд, скупавший окрестные земли, сетовал, что сделал своим ближайшим соседом датского короля.",
+  "key": "английский лорд",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Новелла о Грассо, инкрустаторе и резчике по дереву",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%B5%D0%BB%D0%BB%D0%B0_%D0%BE_%D0%93%D1%80%D0%B0%D1%81%D1%81%D0%BE%2C_%D0%B8%D0%BD%D0%BA%D1%80%D1%83%D1%81%D1%82%D0%B0%D1%82%D0%BE%D1%80%D0%B5_%D0%B8_%D1%80%D0%B5%D0%B7%D1%87%D0%B8%D0%BA%D0%B5_%D0%BF%D0%BE_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%83"
+    "title": "Википедия: Кук, Томас, граф Лестер",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BA%2C_%D0%A2%D0%BE%D0%BC%D0%B0%D1%81%2C_%D0%B3%D1%80%D0%B0%D1%84_%D0%9B%D0%B5%D1%81%D1%82%D0%B5%D1%80"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
     "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-08#18%E2%80%9421_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 38.6,
-    "ui_lab_id": "dyk-09"
+    "subject_pv_monthly": 46.2,
+    "ui_lab_id": "dyk-10"
   },
   "clues": [
     {
-      "clue": "Философия, ставящая под сомнения общепринятые ценности",
-      "answer": "НИГИЛИЗМ",
-      "display": "Нигилизм",
-      "cells": [
-        79,
-        72,
-        22,
-        29,
-        54,
-        65,
-        37,
-        61
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q80968"
-    },
-    {
-      "clue": "Замкнутый естественный водоём",
-      "answer": "ОЗЕРО",
-      "display": "озеро",
-      "cells": [
-        12,
-        73,
-        17,
-        77,
-        19
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L656137"
-    },
-    {
-      "clue": "Химический элемент с порядковым номером 74",
-      "answer": "ВОЛЬФРАМ",
-      "display": "Вольфрам",
-      "cells": [
-        5,
-        76,
-        3,
-        71,
-        74,
-        18,
-        41,
-        45
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q743"
-    },
-    {
-      "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
-      "answer": "ЕЛКА",
-      "display": "Ёлка",
-      "cells": [
-        31,
-        16,
-        32,
-        69
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%91%D0%BB%D0%BA%D0%B0"
-    },
-    {
-      "clue": "Государство в Северной Европе",
-      "answer": "ЛАТВИЯ",
-      "display": "Латвия",
-      "cells": [
-        44,
-        51,
-        40,
-        68,
-        43,
-        57
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q211"
-    },
-    {
-      "clue": "Российский криминальный сериал 2024 года",
-      "answer": "ЛИХИЕ",
-      "display": "Лихие",
-      "cells": [
-        75,
-        82,
-        28,
-        8,
-        14
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q123956512"
-    },
-    {
-      "clue": "Древнегреческий философ, ученик Платона",
-      "answer": "АРИСТОТЕЛЬ",
-      "display": "Аристотель",
-      "cells": [
-        26,
-        64,
-        4,
-        2,
-        52,
-        67,
-        70,
-        49,
-        15,
-        10
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q868"
-    },
-    {
-      "clue": "Род растений",
-      "answer": "ОРЕШНИК",
-      "display": "Орешник",
-      "cells": [
-        53,
-        50,
-        1,
-        25,
-        11,
-        81,
-        58
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q145889"
-    },
-    {
-      "clue": "Единица частоты процесса в СИ",
-      "answer": "ГЕРЦ",
-      "display": "Герц",
+      "clue": "Скопление свободной жидкости в брюшной полости",
+      "answer": "АСЦИТ",
+      "display": "Асцит",
       "cells": [
         63,
-        78,
-        27,
-        80
+        89,
+        5,
+        4,
+        40
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L100298"
+      "clue_url": "https://www.wikidata.org/wiki/Q193889"
     },
     {
-      "clue": "Промежуток, просвет",
-      "answer": "РАЗРЫВ",
-      "display": "разрыв",
+      "clue": "Русская фамилия",
+      "answer": "НЕВСКИЙ",
+      "display": "Невский",
       "cells": [
-        7,
-        46,
-        20,
+        9,
+        50,
         66,
-        21,
-        42
+        81,
+        27,
+        72,
+        34
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7%D1%80%D1%8B%D0%B2"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9"
     },
     {
-      "clue": "Химический элемент",
-      "answer": "АСТАТ",
-      "display": "Астат",
+      "clue": "Химический элемент с порядковым номером 31",
+      "answer": "ГАЛЛИЙ",
+      "display": "Галлий",
       "cells": [
-        59,
-        39,
-        9,
-        38,
-        33
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q999"
-    },
-    {
-      "clue": "Мифологические персонажи",
-      "answer": "САТИРЫ",
-      "display": "Сатиры",
-      "cells": [
+        14,
+        1,
         47,
-        36,
-        48,
-        62,
-        35,
-        24
+        22,
+        16,
+        75
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q163709"
+      "clue_url": "https://www.wikidata.org/wiki/Q861"
     },
     {
-      "clue": "Почётный титул в ряде стран",
-      "answer": "СЭР",
-      "display": "сэр",
+      "clue": "Остров в составе Виргинских островов",
+      "answer": "ЛИТЛСЕНТДЖЕЙМС",
+      "display": "Литл-Сент-Джеймс",
+      "cells": [
+        98,
+        77,
+        88,
+        62,
+        49,
+        61,
+        13,
+        51,
+        83,
+        73,
+        45,
+        11,
+        46,
+        79
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q6651815"
+    },
+    {
+      "clue": "Монотеистическая авраамическая религия",
+      "answer": "ИСЛАМ",
+      "display": "Ислам",
+      "cells": [
+        6,
+        18,
+        64,
+        54,
+        78
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q432"
+    },
+    {
+      "clue": "Государство в Юго-Западной Азии",
+      "answer": "ЙЕМЕН",
+      "display": "Йемен",
+      "cells": [
+        21,
+        82,
+        85,
+        38,
+        41
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q805"
+    },
+    {
+      "clue": "Совокупность и порядок действий, используемых для решения какой-либо задачи",
+      "answer": "СПОСОБ",
+      "display": "способ",
+      "cells": [
+        39,
+        29,
+        35,
+        65,
+        93,
+        3
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1"
+    },
+    {
+      "clue": "Персонаж одноимённой народной сказки",
+      "answer": "КОЛОБОК",
+      "display": "Колобок",
+      "cells": [
+        90,
+        67,
+        15,
+        80,
+        70,
+        91,
+        19
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q2092708"
+    },
+    {
+      "clue": "Монотеистическая авраамическая религия, этническая религия еврейского народа",
+      "answer": "ИУДАИЗМ",
+      "display": "Иудаизм",
+      "cells": [
+        68,
+        28,
+        86,
+        87,
+        48,
+        44,
+        69
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q9268"
+    },
+    {
+      "clue": "Город в России, столица Республики Марий Эл",
+      "answer": "ЙОШКАРОЛА",
+      "display": "Йошкар-Ола",
+      "cells": [
+        17,
+        97,
+        32,
+        36,
+        30,
+        24,
+        95,
+        71,
+        74
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q5449"
+    },
+    {
+      "clue": "Тяговое транспортное средство",
+      "answer": "ЛОКОМОТИВ",
+      "display": "Локомотив",
       "cells": [
         55,
-        60,
-        23
+        84,
+        94,
+        52,
+        2,
+        7,
+        57,
+        33,
+        31
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L168305"
+      "clue_url": "https://www.wikidata.org/wiki/Q93301"
     },
     {
-      "clue": "Реакция, вызванная на запрос",
-      "answer": "ОТВЕТ",
-      "display": "ответ",
+      "clue": "Древнегреческая эпическая поэма",
+      "answer": "ОДИССЕЯ",
+      "display": "Одиссея",
       "cells": [
-        34,
-        30,
-        13,
-        6,
+        23,
+        25,
+        20,
+        59,
+        26,
+        43,
+        99
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q35160"
+    },
+    {
+      "clue": "Ничейный результат игры",
+      "answer": "РОЗЫГРЫШ",
+      "display": "розыгрыш",
+      "cells": [
+        37,
+        58,
+        8,
+        10,
+        92,
+        96,
+        42,
+        76
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D0%B7%D1%8B%D0%B3%D1%80%D1%8B%D1%88"
+    },
+    {
+      "clue": "Русскоязычный имиджборд и анонимный веб-форум",
+      "answer": "ДВАЧ",
+      "display": "Двач",
+      "cells": [
+        60,
+        53,
+        12,
         56
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L138713"
+      "clue_url": "https://www.wikidata.org/wiki/Q60455989"
     }
   ]
 }

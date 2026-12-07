@@ -1,205 +1,206 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-101",
-  "title": "Знаете ли вы 101",
+  "id": "dyk-102",
+  "title": "Знаете ли вы 102",
   "date": null,
-  "fact": "Самое короткое название рода длинношеих динозавров состоит из трёх букв.",
-  "key": "название рода",
+  "fact": "Бывшая гандболистка стала министром промышленности европейской страны.",
+  "key": "гандболистка",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Zby",
-    "url": "https://ru.wikipedia.org/wiki/Zby"
+    "title": "Википедия: Фридрихссон, Ханна Катрин",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85%D1%81%D1%81%D0%BE%D0%BD%2C_%D0%A5%D0%B0%D0%BD%D0%BD%D0%B0_%D0%9A%D0%B0%D1%82%D1%80%D0%B8%D0%BD"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-03#27_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F_%E2%80%94_2_%D0%BC%D0%B0%D1%80%D1%82%D0%B0",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-02#24%E2%80%9427_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 33.3,
-    "ui_lab_id": "dyk-100"
+    "subject_pv_monthly": 26,
+    "ui_lab_id": "dyk-101"
   },
   "clues": [
     {
-      "clue": "Ни один человек, ни одно существо",
-      "answer": "НИКТО",
-      "display": "Никто",
+      "clue": "Пивной бренд",
+      "answer": "ГИННЕСС",
+      "display": "Гиннесс",
       "cells": [
+        7,
+        46,
+        41,
+        42,
+        47,
         19,
-        51,
-        6,
+        44
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q194297"
+    },
+    {
+      "clue": "Крепкий алкогольный напиток, приготовленный с использованием полыни или мяты",
+      "answer": "АБСЕНТ",
+      "display": "Абсент",
+      "cells": [
+        61,
+        1,
+        28,
         52,
-        31
+        62,
+        45
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q170210"
+    },
+    {
+      "clue": "Американский актёр",
+      "answer": "НОАШНАПП",
+      "display": "Ноа Шнапп",
+      "cells": [
+        9,
+        35,
+        23,
+        4,
+        26,
+        8,
+        51,
+        33
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q26926633"
+    },
+    {
+      "clue": "Специалист, занимающийся медициной",
+      "answer": "ДОКТОР",
+      "display": "доктор",
+      "cells": [
+        10,
+        43,
+        55,
+        20,
+        12,
+        30
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q39631"
+    },
+    {
+      "clue": "Богатый скотовод или землевладелец в Средней Азии",
+      "answer": "БАЙ",
+      "display": "бай",
+      "cells": [
+        11,
+        18,
+        53
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B8%D0%BA%D1%82%D0%BE"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D0%B0%D0%B9"
+    },
+    {
+      "clue": "Результат такого действия; расстояние от кого-либо, чего-либо",
+      "answer": "ОТРЫВ",
+      "display": "отрыв",
+      "cells": [
+        31,
+        16,
+        49,
+        63,
+        48
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D1%80%D1%8B%D0%B2"
+    },
+    {
+      "clue": "Дух-хозяин леса в мифологии восточных славян",
+      "answer": "ЛЕШИЙ",
+      "display": "Леший",
+      "cells": [
+        13,
+        40,
+        38,
+        27,
+        57
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1056876"
+    },
+    {
+      "clue": "Монотеистическая авраамическая религия",
+      "answer": "ИСЛАМ",
+      "display": "Ислам",
+      "cells": [
+        25,
+        15,
+        39,
+        5,
+        32
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q432"
+    },
+    {
+      "clue": "Информационное содержание, совокупность значений чего-либо, постигаемых разумом",
+      "answer": "СМЫСЛ",
+      "display": "смысл",
+      "cells": [
+        58,
+        24,
+        37,
+        54,
+        22
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BC%D1%8B%D1%81%D0%BB"
+    },
+    {
+      "clue": "Античный город",
+      "answer": "ТРОЯ",
+      "display": "Троя",
+      "cells": [
+        59,
+        34,
+        50,
+        6
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q22647"
+    },
+    {
+      "clue": "Полуостров в бассейне Чёрного и Азовского морей",
+      "answer": "КРЫМ",
+      "display": "Крым",
+      "cells": [
+        17,
+        60,
+        2,
+        36
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q7835"
     },
     {
       "clue": "Российский интернет-сервис объявлений",
       "answer": "АВИТО",
       "display": "Авито",
       "cells": [
-        25,
-        17,
-        37,
-        55,
-        39
+        21,
+        3,
+        14,
+        29,
+        56
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q4034642"
-    },
-    {
-      "clue": "Надкогорта млекопитающих животных",
-      "answer": "ЗВЕРИ",
-      "display": "Звери",
-      "cells": [
-        40,
-        62,
-        13,
-        22,
-        28
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q130942"
-    },
-    {
-      "clue": "Усиленный вдох и выдох",
-      "answer": "ВЗДОХ",
-      "display": "вздох",
-      "cells": [
-        45,
-        16,
-        24,
-        7,
-        35
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B7%D0%B4%D0%BE%D1%85"
-    },
-    {
-      "clue": "Мультипликационная культура Японии",
-      "answer": "АНИМЕ",
-      "display": "Аниме",
-      "cells": [
-        15,
-        30,
-        34,
-        3,
-        21
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1107"
-    },
-    {
-      "clue": "Выступающая часть лица или морды",
-      "answer": "НОС",
-      "display": "нос",
-      "cells": [
-        38,
-        23,
-        1
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1144303"
-    },
-    {
-      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
-      "answer": "ИЗВНЕ",
-      "display": "Извне",
-      "cells": [
-        20,
-        54,
-        42,
-        29,
-        5
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
-    },
-    {
-      "clue": "Семейство млекопитающих из отряда однопроходных",
-      "answer": "ЕХИДНА",
-      "display": "Ехидна",
-      "cells": [
-        57,
-        58,
-        53,
-        36,
-        14,
-        18
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q21824"
-    },
-    {
-      "clue": "Автоматическое устройство",
-      "answer": "РОБОТ",
-      "display": "робот",
-      "cells": [
-        8,
-        4,
-        59,
-        50,
-        49
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L158582"
-    },
-    {
-      "clue": "Холодный суп на основе кваса или кефира",
-      "answer": "ОКРОШКА",
-      "display": "Окрошка",
-      "cells": [
-        12,
-        61,
-        56,
-        44,
-        32,
-        11,
-        41
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q611164"
-    },
-    {
-      "clue": "Фамилия",
-      "answer": "ДЕЛО",
-      "display": "дело",
-      "cells": [
-        26,
-        33,
-        27,
-        47
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B5%D0%BB%D0%BE"
-    },
-    {
-      "clue": "Российский драматический сериал Душана Глигорова 2025 года",
-      "answer": "АУТСОРС",
-      "display": "Аутсорс",
-      "cells": [
-        2,
-        60,
-        10,
-        46,
-        9,
-        43,
-        48
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q132769188"
     }
   ]
 }

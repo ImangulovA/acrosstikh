@@ -1,232 +1,248 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-26",
-  "title": "Знаете ли вы 26",
+  "id": "dyk-27",
+  "title": "Знаете ли вы 27",
   "date": null,
-  "fact": "Недовольный портретом «маленькой Ирэн», отец девочки повесил картину в помещении для прислуги.",
-  "key": "Луи Каэн д’Анвер",
-  "key_src": "article_title",
+  "fact": "Избрав городского главу, жители итальянского города могли пить красное и белое вино прямо из фонтана.",
+  "key": "прямо из фонтана",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Каэн д’Анвер, Луи",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%8D%D0%BD_%D0%B4%E2%80%99%D0%90%D0%BD%D0%B2%D0%B5%D1%80%2C_%D0%9B%D1%83%D0%B8"
+    "title": "Википедия: Фонтана-делле-Тетте",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD%D0%B0-%D0%B4%D0%B5%D0%BB%D0%BB%D0%B5-%D0%A2%D0%B5%D1%82%D1%82%D0%B5"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
     "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-06#7%E2%80%9410_%D0%B8%D1%8E%D0%BD%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 50,
-    "ui_lab_id": "dyk-23"
+    "subject_pv_monthly": 74.7,
+    "ui_lab_id": "dyk-24"
   },
   "clues": [
     {
-      "clue": "Политическая партия в Российской Федерации",
-      "answer": "ЛДПР",
-      "display": "ЛДПР",
+      "clue": "Стиль американской графики середины XX века",
+      "answer": "ПИНАП",
+      "display": "Пинап",
       "cells": [
         51,
-        38,
-        45,
-        73
+        62,
+        84,
+        5,
+        72
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q212115"
+      "clue_url": "https://www.wikidata.org/wiki/Q151092"
     },
     {
-      "clue": "Глубокая горная долина с отвесными неприступными склонами",
-      "answer": "УЩЕЛЬЕ",
-      "display": "Ущелье",
+      "clue": "Физическая величина",
+      "answer": "РАБОТА",
+      "display": "работа",
       "cells": [
-        58,
-        64,
-        63,
-        7,
-        26,
-        36
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q2042028"
-    },
-    {
-      "clue": "Степень больного слабоумием",
-      "answer": "ИДИОТ",
-      "display": "идиот",
-      "cells": [
-        50,
-        69,
-        44,
         4,
-        35
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L111852"
-    },
-    {
-      "clue": "Небольшой ковёр",
-      "answer": "КОВРИК",
-      "display": "коврик",
-      "cells": [
-        52,
-        19,
-        59,
-        31,
-        74,
-        43
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L117696"
-    },
-    {
-      "clue": "Напиток, подаваемый перед едой и вызывающий аппетит",
-      "answer": "АПЕРИТИВ",
-      "display": "Аперитив",
-      "cells": [
-        53,
-        60,
-        39,
-        54,
-        67,
-        55,
-        79,
-        5
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q192150"
-    },
-    {
-      "clue": "Американская телевизионная премия",
-      "answer": "ЭММИ",
-      "display": "Эмми",
-      "cells": [
-        32,
-        21,
-        20,
-        56
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q123737"
-    },
-    {
-      "clue": "Недавно полученное известие, сведение, сообщение",
-      "answer": "НОВОСТЬ",
-      "display": "новость",
-      "cells": [
-        25,
-        28,
-        40,
-        46,
-        49,
-        15,
-        8
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L134778"
-    },
-    {
-      "clue": "Российский рэп-исполнитель",
-      "answer": "ДЕЦЛ",
-      "display": "Децл",
-      "cells": [
-        3,
-        24,
-        37,
-        70
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1968358"
-    },
-    {
-      "clue": "Бог из древнегреческой мифологии",
-      "answer": "АПОЛЛОН",
-      "display": "Аполлон",
-      "cells": [
-        22,
-        72,
-        61,
-        76,
-        23,
-        41,
-        1
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q37340"
-    },
-    {
-      "clue": "Авиаперелёт с вылетом поздним вечером и посадкой ранним утром",
-      "answer": "НОЧНОЙРЕЙС",
-      "display": "Ночной рейс",
-      "cells": [
         57,
-        34,
-        42,
+        63,
         66,
-        6,
+        82,
+        19
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L154601"
+    },
+    {
+      "clue": "Российская транснациональная IT-компания",
+      "answer": "ЯНДЕКС",
+      "display": "Яндекс",
+      "cells": [
+        74,
+        70,
         11,
-        16,
-        17,
-        29,
-        75
+        64,
+        36,
+        58
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q5281"
+    },
+    {
+      "clue": "Столица этого государства",
+      "answer": "МОНАКО",
+      "display": "Монако",
+      "cells": [
+        46,
+        39,
+        81,
+        45,
+        55,
+        37
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%BE%D1%87%D0%BD%D0%BE%D0%B9%20%D1%80%D0%B5%D0%B9%D1%81"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D0%BE%D0%BD%D0%B0%D0%BA%D0%BE"
     },
     {
-      "clue": "Изделие из сплетённых цветов",
-      "answer": "ВЕНОК",
-      "display": "венок",
+      "clue": "Материал для облицовки стен",
+      "answer": "ОБОИ",
+      "display": "обои",
       "cells": [
+        10,
+        3,
         47,
-        48,
-        9,
-        13,
         27
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L648278"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L135902"
     },
     {
-      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
-      "answer": "ЕГИПЕТ",
-      "display": "Египет",
+      "clue": "Химический элемент с порядковым номером 53",
+      "answer": "ИОД",
+      "display": "Иод",
+      "cells": [
+        23,
+        76,
+        44
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1103"
+    },
+    {
+      "clue": "Металл медали за первое место",
+      "answer": "ЗОЛОТО",
+      "display": "золото",
       "cells": [
         2,
-        78,
-        30,
-        12,
-        65,
-        18
+        8,
+        31,
+        80,
+        24,
+        14
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q79"
+      "clue_src": "manual",
+      "clue_license": "own (Amal)",
+      "clue_url": null
     },
     {
-      "clue": "Государство в Восточной Европе",
-      "answer": "РУМЫНИЯ",
-      "display": "Румыния",
+      "clue": "Режим работы реактивных двигателей",
+      "answer": "ФОРСАЖ",
+      "display": "Форсаж",
       "cells": [
-        14,
-        77,
-        62,
-        10,
-        33,
-        68,
-        71
+        79,
+        60,
+        56,
+        12,
+        30,
+        22
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q218"
+      "clue_url": "https://www.wikidata.org/wiki/Q29426"
+    },
+    {
+      "clue": "Закусочный салат в русской кухне",
+      "answer": "ОЛИВЬЕ",
+      "display": "Оливье",
+      "cells": [
+        43,
+        65,
+        77,
+        68,
+        32,
+        61
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137232"
+    },
+    {
+      "clue": "Философия, ставящая под сомнения общепринятые ценности",
+      "answer": "НИГИЛИЗМ",
+      "display": "Нигилизм",
+      "cells": [
+        34,
+        52,
+        38,
+        50,
+        18,
+        69,
+        78,
+        75
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q80968"
+    },
+    {
+      "clue": "Класс электронных устройств",
+      "answer": "ТРИГГЕР",
+      "display": "Триггер",
+      "cells": [
+        53,
+        9,
+        1,
+        7,
+        17,
+        25,
+        73
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q183406"
+    },
+    {
+      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
+      "answer": "АВГУСТ",
+      "display": "Август",
+      "cells": [
+        83,
+        20,
+        48,
+        21,
+        35,
+        29
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q122"
+    },
+    {
+      "clue": "Государство в Северной Европе",
+      "answer": "НОРВЕГИЯ",
+      "display": "Норвегия",
+      "cells": [
+        59,
+        41,
+        42,
+        6,
+        67,
+        40,
+        28,
+        33
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q20"
+    },
+    {
+      "clue": "Этиловый спирт",
+      "answer": "АЛКОГОЛЬ",
+      "display": "алкоголь",
+      "cells": [
+        85,
+        49,
+        13,
+        16,
+        15,
+        71,
+        26,
+        54
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L85462"
     }
   ]
 }

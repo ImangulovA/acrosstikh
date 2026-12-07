@@ -1,214 +1,202 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-75",
-  "title": "Знаете ли вы 75",
+  "id": "dyk-76",
+  "title": "Знаете ли вы 76",
   "date": null,
-  "fact": "Согласно житию, за осквернение Евангелия персидский епископ был наказан параличом.",
-  "key": "Папа бар Аггай",
-  "key_src": "article_title",
+  "fact": "Герой киноповести решил остаться на второй год из солидарности с одноклассницей.",
+  "key": "киноповести",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Папа бар Аггай",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BF%D0%B0_%D0%B1%D0%B0%D1%80_%D0%90%D0%B3%D0%B3%D0%B0%D0%B9"
+    "title": "Википедия: Что с тобой происходит?",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A7%D1%82%D0%BE_%D1%81_%D1%82%D0%BE%D0%B1%D0%BE%D0%B9_%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%B8%D1%82%3F"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-07#6%E2%80%949_%D0%B8%D1%8E%D0%BB%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-07#30_%D0%B8%D1%8E%D0%BD%D1%8F_%E2%80%94_3_%D0%B8%D1%8E%D0%BB%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 24.6,
-    "ui_lab_id": "dyk-73"
+    "subject_pv_monthly": 267,
+    "ui_lab_id": "dyk-74"
   },
   "clues": [
     {
-      "clue": "Приостановка, временное прекращение какой-либо деятельности или процесса",
-      "answer": "ПЕРЕРЫВ",
-      "display": "перерыв",
+      "clue": "Государство в Восточной Азии",
+      "answer": "КИТАЙ",
+      "display": "Китай",
       "cells": [
-        63,
-        20,
-        21,
-        23,
-        65,
-        54,
-        19
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%80%D1%8B%D0%B2"
-    },
-    {
-      "clue": "Российский интернет-сервис объявлений",
-      "answer": "АВИТО",
-      "display": "Авито",
-      "cells": [
+        6,
         66,
-        28,
-        25,
-        11,
-        51
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4034642"
-    },
-    {
-      "clue": "Часть тела от шеи до руки",
-      "answer": "ПЛЕЧО",
-      "display": "плечо",
-      "cells": [
-        36,
-        67,
         26,
-        69,
-        16
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BB%D0%B5%D1%87%D0%BE"
-    },
-    {
-      "clue": "Абхазская и грузинская острая приправа, в виде пастообразной массы",
-      "answer": "АДЖИКА",
-      "display": "Аджика",
-      "cells": [
-        5,
-        41,
-        9,
-        48,
-        50,
-        64
+        62,
+        69
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q378283"
+      "clue_url": "https://www.wikidata.org/wiki/Q148"
     },
     {
-      "clue": "Деятельность, направленная на систематическое получение прибыли",
-      "answer": "БИЗНЕС",
-      "display": "бизнес",
+      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
+      "answer": "ИЗВНЕ",
+      "display": "Извне",
       "cells": [
-        53,
-        10,
-        60,
-        24,
-        32,
-        17
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4830453"
-    },
-    {
-      "clue": "Женское имя",
-      "answer": "АЛИСА",
-      "display": "Алиса",
-      "cells": [
-        29,
-        55,
-        68,
-        1,
-        57
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BB%D0%B8%D1%81%D0%B0"
-    },
-    {
-      "clue": "Заплечный мешок с лямками для ношения за спиной",
-      "answer": "РЮКЗАК",
-      "display": "рюкзак",
-      "cells": [
-        38,
-        13,
-        43,
-        14,
-        61,
+        16,
+        42,
+        12,
+        30,
         18
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D1%8E%D0%BA%D0%B7%D0%B0%D0%BA"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
     },
     {
-      "clue": "Вид растений",
-      "answer": "АНИС",
-      "display": "Анис",
+      "clue": "Город в России",
+      "answer": "НОРИЛЬСК",
+      "display": "Норильск",
       "cells": [
-        15,
-        56,
-        12,
-        39
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q28692"
-    },
-    {
-      "clue": "Пивной бренд",
-      "answer": "ГИННЕСС",
-      "display": "Гиннесс",
-      "cells": [
-        31,
-        40,
-        30,
-        22,
+        50,
+        9,
+        17,
+        41,
+        61,
         27,
-        49,
-        42
+        43,
+        60
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q194297"
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%BE%D1%80%D0%B8%D0%BB%D1%8C%D1%81%D0%BA"
     },
     {
-      "clue": "Кислородное голодание",
-      "answer": "ГИПОКСИЯ",
-      "display": "Гипоксия",
+      "clue": "Древнегреческое мужское имя",
+      "answer": "ОДИССЕЙ",
+      "display": "Одиссей",
       "cells": [
-        3,
         44,
-        52,
-        70,
-        58,
-        6,
-        34,
-        35
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q105688"
-    },
-    {
-      "clue": "Бог из древнегреческой мифологии",
-      "answer": "АПОЛЛОН",
-      "display": "Аполлон",
-      "cells": [
-        59,
-        47,
+        57,
+        54,
+        63,
+        55,
         2,
-        4,
-        33,
-        8,
-        62
+        5
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q37340"
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B4%D0%B8%D1%81%D1%81%D0%B5%D0%B9"
     },
     {
-      "clue": "Государство в Юго-Западной Азии",
-      "answer": "ЙЕМЕН",
-      "display": "Йемен",
+      "clue": "В управлении организацией",
+      "answer": "ПРОЦЕСС",
+      "display": "процесс",
       "cells": [
-        45,
-        46,
-        71,
-        37,
-        7
+        10,
+        3,
+        56,
+        67,
+        13,
+        23,
+        14
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L153319"
+    },
+    {
+      "clue": "Сленг нечто плохое, низкокачественное",
+      "answer": "ОТСТОЙ",
+      "display": "отстой",
+      "cells": [
+        34,
+        15,
+        28,
+        33,
+        22,
+        37
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D1%81%D1%82%D0%BE%D0%B9"
+    },
+    {
+      "clue": "Река в России, самая длинная река в Европе",
+      "answer": "ВОЛГА",
+      "display": "Волга",
+      "cells": [
+        32,
+        59,
+        21,
+        1,
+        48
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q805"
+      "clue_url": "https://www.wikidata.org/wiki/Q626"
+    },
+    {
+      "clue": "Мифическое существо, конь с одним рогом",
+      "answer": "ЕДИНОРОГ",
+      "display": "единорог",
+      "cells": [
+        68,
+        47,
+        20,
+        65,
+        11,
+        49,
+        51,
+        38
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L144531"
+    },
+    {
+      "clue": "Федеративное государство в Северной Америке",
+      "answer": "США",
+      "display": "США",
+      "cells": [
+        64,
+        19,
+        31
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q30"
+    },
+    {
+      "clue": "Город, столица провинции Онтарио и крупнейший город Канады",
+      "answer": "ТОРОНТО",
+      "display": "Торонто",
+      "cells": [
+        53,
+        39,
+        35,
+        4,
+        58,
+        24,
+        36
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D1%82%D0%BE"
+    },
+    {
+      "clue": "Островное государство в Северной Европе",
+      "answer": "ИСЛАНДИЯ",
+      "display": "Исландия",
+      "cells": [
+        46,
+        52,
+        45,
+        25,
+        8,
+        40,
+        7,
+        29
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q189"
     }
   ]
 }

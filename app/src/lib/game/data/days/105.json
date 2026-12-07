@@ -1,206 +1,229 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-104",
-  "title": "Знаете ли вы 104",
+  "id": "dyk-105",
+  "title": "Знаете ли вы 105",
   "date": null,
-  "fact": "По легенде, киевская липа застала разрушение монголами Десятинной церкви.",
-  "key": "киевская липа",
-  "key_src": "bold_link_text",
+  "fact": "Английский епископ возвёл в родном селе часовню, украшенную гербами из переплетённых сит.",
+  "key": "Уолтер Скирлоу",
+  "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Липа Петра Могилы",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BF%D0%B0_%D0%9F%D0%B5%D1%82%D1%80%D0%B0_%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D1%8B"
+    "title": "Википедия: Скирлоу, Уолтер",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%B8%D1%80%D0%BB%D0%BE%D1%83%2C_%D0%A3%D0%BE%D0%BB%D1%82%D0%B5%D1%80"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-01#28%E2%80%9431_%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-01#25%E2%80%9428_%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 38.4,
-    "ui_lab_id": "dyk-103"
+    "subject_pv_monthly": 4.4,
+    "ui_lab_id": "dyk-104"
   },
   "clues": [
     {
-      "clue": "Амфитеатр в Риме, Италия",
-      "answer": "КОЛИЗЕЙ",
-      "display": "Колизей",
+      "clue": "Удача в достижении какой-либо цели",
+      "answer": "УСПЕХ",
+      "display": "успех",
       "cells": [
-        61,
-        40,
-        3,
-        53,
-        31,
-        59,
-        57
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q10285"
-    },
-    {
-      "clue": "Эпическая поэма Гомера",
-      "answer": "ИЛИАДА",
-      "display": "Илиада",
-      "cells": [
-        63,
-        27,
-        37,
-        16,
-        8,
-        23
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q8275"
-    },
-    {
-      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
-      "answer": "ЕГИПЕТ",
-      "display": "Египет",
-      "cells": [
-        9,
-        5,
-        11,
-        20,
-        38,
-        25
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q79"
-    },
-    {
-      "clue": "Благоприятный подходящий момент",
-      "answer": "ВРЕМЯ",
-      "display": "время",
-      "cells": [
-        62,
-        60,
-        4,
-        39,
-        51
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L579893"
-    },
-    {
-      "clue": "Время года",
-      "answer": "СЕЗОН",
-      "display": "сезон",
-      "cells": [
-        14,
-        12,
-        22,
-        43,
-        55
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L161626"
-    },
-    {
-      "clue": "Пугающий, тревожный, страшный сон",
-      "answer": "КОШМАР",
-      "display": "кошмар",
-      "cells": [
-        10,
-        2,
-        34,
-        46,
-        21,
-        32
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L120404"
-    },
-    {
-      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
-      "answer": "АВГУСТ",
-      "display": "Август",
-      "cells": [
-        28,
-        13,
         42,
-        33,
-        50,
-        52
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q122"
-    },
-    {
-      "clue": "Российская транснациональная IT-компания",
-      "answer": "ЯНДЕКС",
-      "display": "Яндекс",
-      "cells": [
-        17,
-        7,
-        48,
-        35,
-        15,
-        24
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q5281"
-    },
-    {
-      "clue": "Передняя часть головы человека",
-      "answer": "ЛИЦО",
-      "display": "лицо",
-      "cells": [
-        18,
-        19,
-        58,
-        56
+        74,
+        12,
+        47,
+        73
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B8%D1%86%D0%BE"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D1%81%D0%BF%D0%B5%D1%85"
+    },
+    {
+      "clue": "Древнегреческое мужское имя",
+      "answer": "ОДИССЕЙ",
+      "display": "Одиссей",
+      "cells": [
+        38,
+        27,
+        75,
+        31,
+        14,
+        62,
+        6
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B4%D0%B8%D1%81%D1%81%D0%B5%D0%B9"
+    },
+    {
+      "clue": "Государство на Ближнем Востоке",
+      "answer": "ЛИВАН",
+      "display": "Ливан",
+      "cells": [
+        23,
+        13,
+        39,
+        1,
+        48
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q822"
+    },
+    {
+      "clue": "Минерал из группы островных силикатов алюминия",
+      "answer": "ТОПАЗ",
+      "display": "Топаз",
+      "cells": [
+        68,
+        16,
+        65,
+        56,
+        60
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q134985"
+    },
+    {
+      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "answer": "ЕВАНГЕЛИОН",
+      "display": "Евангелион",
+      "cells": [
+        11,
+        21,
+        45,
+        40,
+        3,
+        34,
+        4,
+        59,
+        29,
+        2
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q662"
+    },
+    {
+      "clue": "Описание жизни и навыков для устройства на работу",
+      "answer": "РЕЗЮМЕ",
+      "display": "резюме",
+      "cells": [
+        44,
+        67,
+        20,
+        51,
+        57,
+        69
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L157552"
+    },
+    {
+      "clue": "Игровой вид спорта с мячом",
+      "answer": "СКВОШ",
+      "display": "Сквош",
+      "cells": [
+        37,
+        43,
+        18,
+        19,
+        46
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q133201"
+    },
+    {
+      "clue": "Орган птиц, образованный удлинёнными беззубыми челюстями, одетыми роговым чехлом",
+      "answer": "КЛЮВ",
+      "display": "клюв",
+      "cells": [
+        8,
+        33,
+        41,
+        24
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L117446"
     },
     {
       "clue": "Государство в Юго-Западной Азии",
       "answer": "ИРАН",
       "display": "Иран",
       "cells": [
-        47,
-        29,
-        30,
-        54
+        58,
+        25,
+        36,
+        28
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q794"
     },
     {
-      "clue": "Бразильский футболист",
-      "answer": "ПЕЛЕ",
-      "display": "Пеле",
+      "clue": "Город в Ярославской области России",
+      "answer": "РЫБИНСК",
+      "display": "Рыбинск",
       "cells": [
-        1,
+        54,
+        72,
+        55,
+        5,
         49,
-        44,
-        6
+        7,
+        15
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q12897"
+      "clue_url": "https://www.wikidata.org/wiki/Q193413"
     },
     {
-      "clue": "Женское имя",
-      "answer": "АННА",
-      "display": "Анна",
+      "clue": "В древнегреческой мифологии имя нескольких персонажей",
+      "answer": "ЛИН",
+      "display": "Лин",
+      "cells": [
+        66,
+        9,
+        70
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q30315253"
+    },
+    {
+      "clue": "Американский физик, руководитель Манхэттенского проекта",
+      "answer": "ОППЕНГЕЙМЕР",
+      "display": "Оппенгеймер",
       "cells": [
         26,
-        41,
-        36,
-        45
+        61,
+        17,
+        22,
+        71,
+        52,
+        53,
+        10,
+        30,
+        64,
+        63
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q132537"
+    },
+    {
+      "clue": "Принятие во внимание, в соображение чего-либо",
+      "answer": "УЧЕТ",
+      "display": "учёт",
+      "cells": [
+        50,
+        35,
+        32,
+        76
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BD%D0%BD%D0%B0"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D1%87%D1%91%D1%82"
     }
   ]
 }

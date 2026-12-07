@@ -1,206 +1,206 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-103",
-  "title": "Знаете ли вы 103",
+  "id": "dyk-104",
+  "title": "Знаете ли вы 104",
   "date": null,
-  "fact": "Название рекордного электромобиля отражало характер жены его создателя.",
-  "key": "его создателя",
+  "fact": "По легенде, киевская липа застала разрушение монголами Десятинной церкви.",
+  "key": "киевская липа",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Женатзи, Камиль",
-    "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D0%BD%D0%B0%D1%82%D0%B7%D0%B8%2C_%D0%9A%D0%B0%D0%BC%D0%B8%D0%BB%D1%8C"
+    "title": "Википедия: Липа Петра Могилы",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BF%D0%B0_%D0%9F%D0%B5%D1%82%D1%80%D0%B0_%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D1%8B"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-02#9%E2%80%9412_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-01#28%E2%80%9431_%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 51.9,
-    "ui_lab_id": "dyk-102"
+    "subject_pv_monthly": 38.4,
+    "ui_lab_id": "dyk-103"
   },
   "clues": [
     {
-      "clue": "Российский певец, рэпер, автор песен и актёр",
-      "answer": "ЕГОРКРИД",
-      "display": "Егор Крид",
+      "clue": "Амфитеатр в Риме, Италия",
+      "answer": "КОЛИЗЕЙ",
+      "display": "Колизей",
       "cells": [
-        52,
-        17,
-        54,
-        34,
-        44,
-        13,
-        7,
-        58
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q20483301"
-    },
-    {
-      "clue": "Род растений",
-      "answer": "ГЕРБЕРА",
-      "display": "Гербера",
-      "cells": [
-        53,
-        49,
-        42,
-        28,
         61,
-        9,
-        5
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q310654"
-    },
-    {
-      "clue": "Химический элемент с порядковым номером 50",
-      "answer": "ОЛОВО",
-      "display": "Олово",
-      "cells": [
-        25,
-        30,
-        32,
-        4,
-        27
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1096"
-    },
-    {
-      "clue": "Почётный титул в ряде стран",
-      "answer": "СЭР",
-      "display": "сэр",
-      "cells": [
-        55,
-        19,
-        24
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L168305"
-    },
-    {
-      "clue": "Употребляется при обозначении предмета речи",
-      "answer": "ОНО",
-      "display": "Оно",
-      "cells": [
-        39,
-        6,
-        16
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BD%D0%BE"
-    },
-    {
-      "clue": "Наружная часть туши животного над филе; сорт мяса",
-      "answer": "ЗАТЫЛОК",
-      "display": "затылок",
-      "cells": [
-        57,
-        41,
-        45,
-        51,
-        38,
-        56,
-        11
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D1%82%D1%8B%D0%BB%D0%BE%D0%BA"
-    },
-    {
-      "clue": "Турецкий актёр",
-      "answer": "ДЖАНЯМАН",
-      "display": "Джан Яман",
-      "cells": [
-        14,
-        48,
-        43,
-        15,
-        63,
-        26,
-        59,
-        50
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q31190494"
-    },
-    {
-      "clue": "Химический элемент с порядковым номером 7",
-      "answer": "АЗОТ",
-      "display": "Азот",
-      "cells": [
-        37,
+        40,
         3,
-        18,
-        33
+        53,
+        31,
+        59,
+        57
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q627"
+      "clue_url": "https://www.wikidata.org/wiki/Q10285"
     },
     {
-      "clue": "Сила, препятствующая движению одного тела по поверхности другого",
-      "answer": "ТРЕНИЕ",
-      "display": "Трение",
+      "clue": "Эпическая поэма Гомера",
+      "answer": "ИЛИАДА",
+      "display": "Илиада",
       "cells": [
-        23,
-        47,
-        10,
-        1,
-        29,
-        21
+        63,
+        27,
+        37,
+        16,
+        8,
+        23
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D0%B5"
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q8275"
     },
     {
-      "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
-      "answer": "ЕЛКА",
-      "display": "Ёлка",
+      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
+      "answer": "ЕГИПЕТ",
+      "display": "Египет",
       "cells": [
-        46,
+        9,
+        5,
+        11,
         20,
-        22,
-        35
+        38,
+        25
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%91%D0%BB%D0%BA%D0%B0"
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q79"
     },
     {
-      "clue": "Место для лежания, постель",
-      "answer": "ЛОЖЕ",
-      "display": "ложе",
+      "clue": "Благоприятный подходящий момент",
+      "answer": "ВРЕМЯ",
+      "display": "время",
       "cells": [
         62,
-        12,
-        36,
-        8
+        60,
+        4,
+        39,
+        51
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L145057"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L579893"
     },
     {
-      "clue": "Лёгкое быстрое судно",
-      "answer": "ЯХТА",
-      "display": "яхта",
+      "clue": "Время года",
+      "answer": "СЕЗОН",
+      "display": "сезон",
       "cells": [
-        31,
-        40,
-        60,
-        2
+        14,
+        12,
+        22,
+        43,
+        55
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L183749"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L161626"
+    },
+    {
+      "clue": "Пугающий, тревожный, страшный сон",
+      "answer": "КОШМАР",
+      "display": "кошмар",
+      "cells": [
+        10,
+        2,
+        34,
+        46,
+        21,
+        32
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L120404"
+    },
+    {
+      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
+      "answer": "АВГУСТ",
+      "display": "Август",
+      "cells": [
+        28,
+        13,
+        42,
+        33,
+        50,
+        52
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q122"
+    },
+    {
+      "clue": "Российская транснациональная IT-компания",
+      "answer": "ЯНДЕКС",
+      "display": "Яндекс",
+      "cells": [
+        17,
+        7,
+        48,
+        35,
+        15,
+        24
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q5281"
+    },
+    {
+      "clue": "Передняя часть головы человека",
+      "answer": "ЛИЦО",
+      "display": "лицо",
+      "cells": [
+        18,
+        19,
+        58,
+        56
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B8%D1%86%D0%BE"
+    },
+    {
+      "clue": "Государство в Юго-Западной Азии",
+      "answer": "ИРАН",
+      "display": "Иран",
+      "cells": [
+        47,
+        29,
+        30,
+        54
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q794"
+    },
+    {
+      "clue": "Бразильский футболист",
+      "answer": "ПЕЛЕ",
+      "display": "Пеле",
+      "cells": [
+        1,
+        49,
+        44,
+        6
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q12897"
+    },
+    {
+      "clue": "Женское имя",
+      "answer": "АННА",
+      "display": "Анна",
+      "cells": [
+        26,
+        41,
+        36,
+        45
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BD%D0%BD%D0%B0"
     }
   ]
 }

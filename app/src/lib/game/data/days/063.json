@@ -1,213 +1,207 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-62",
-  "title": "Знаете ли вы 62",
+  "id": "dyk-63",
+  "title": "Знаете ли вы 63",
   "date": null,
-  "fact": "Роман о ворах, впечатливший Максима Горького, был переписан автором уже в постсоветский период.",
-  "key": "Роман о ворах",
+  "fact": "Исследователи искали корни буквы «Ж» в армянской, коптской и самаритянской письменности.",
+  "key": "искали корни",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Вор (роман)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%80_%28%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%29"
+    "title": "Википедия: Живете (глаголица)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D0%B2%D0%B5%D1%82%D0%B5_%28%D0%B3%D0%BB%D0%B0%D0%B3%D0%BE%D0%BB%D0%B8%D1%86%D0%B0%29"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
     "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-09#16%E2%80%9419_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 728,
-    "ui_lab_id": "dyk-60"
+    "subject_pv_monthly": 45.3,
+    "ui_lab_id": "dyk-61"
   },
   "clues": [
     {
-      "clue": "Американский мультсериал",
-      "answer": "РИКИМОРТИ",
-      "display": "Рик и Морти",
+      "clue": "Американский предприниматель и политик",
+      "answer": "ИЛОНМАСК",
+      "display": "Илон Маск",
       "cells": [
-        33,
-        73,
-        72,
-        28,
-        24,
-        56,
-        77,
+        64,
+        12,
+        61,
+        36,
+        52,
+        32,
         65,
-        47
+        60
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q15659308"
+      "clue_url": "https://www.wikidata.org/wiki/Q317521"
     },
     {
-      "clue": "Место отлома, разлома",
-      "answer": "ОБЛОМ",
-      "display": "облом",
+      "clue": "Информационное содержание, совокупность значений чего-либо, постигаемых разумом",
+      "answer": "СМЫСЛ",
+      "display": "смысл",
       "cells": [
-        79,
-        39,
-        18,
-        38,
-        29
+        50,
+        34,
+        29,
+        15,
+        4
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B1%D0%BB%D0%BE%D0%BC"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BC%D1%8B%D1%81%D0%BB"
     },
     {
-      "clue": "Спокойная храбрость; душевная стойкость и смелость",
-      "answer": "МУЖЕСТВО",
-      "display": "мужество",
+      "clue": "Советский и российский автор-исполнитель и композитор",
+      "answer": "КАЙМЕТОВ",
+      "display": "Кай Метов",
       "cells": [
-        3,
-        58,
-        59,
-        69,
-        27,
-        17,
-        61,
-        2
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L129843"
-    },
-    {
-      "clue": "Герой русского былинного эпоса, богатырь",
-      "answer": "АЛЕШАПОПОВИЧ",
-      "display": "Алёша Попович",
-      "cells": [
-        25,
-        41,
-        45,
-        21,
-        49,
-        13,
-        54,
-        42,
+        46,
+        53,
+        40,
         67,
         68,
-        22,
-        15
+        73,
+        21,
+        8
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1812186"
+      "clue_url": "https://www.wikidata.org/wiki/Q4291812"
+    },
+    {
+      "clue": "Город в штате Аляска, США",
+      "answer": "АНКОРИДЖ",
+      "display": "Анкоридж",
+      "cells": [
+        51,
+        23,
+        20,
+        39,
+        22,
+        14,
+        6,
+        30
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q39450"
+    },
+    {
+      "clue": "Документ, афиша, стенгазета",
+      "answer": "ЛИСТОК",
+      "display": "листок",
+      "cells": [
+        18,
+        24,
+        2,
+        44,
+        7,
+        27
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%BA"
+    },
+    {
+      "clue": "Полицейское звание и должность",
+      "answer": "ИНСПЕКТОР",
+      "display": "инспектор",
+      "cells": [
+        13,
+        58,
+        37,
+        43,
+        5,
+        41,
+        56,
+        71,
+        54
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1551486"
+    },
+    {
+      "clue": "Государство в Восточной Азии",
+      "answer": "КИТАЙ",
+      "display": "Китай",
+      "cells": [
+        38,
+        74,
+        10,
+        17,
+        48
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q148"
+    },
+    {
+      "clue": "Элемент одежды, надевается на ноги",
+      "answer": "ОБУВЬ",
+      "display": "обувь",
+      "cells": [
+        42,
+        25,
+        26,
+        28,
+        66
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L136191"
+    },
+    {
+      "clue": "Государство в Восточной Европе и Северной Азии, крупнейшее по площади в мире",
+      "answer": "РОССИЯ",
+      "display": "Россия",
+      "cells": [
+        33,
+        47,
+        45,
+        3,
+        55,
+        57
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q159"
     },
     {
       "clue": "Русская фамилия",
       "answer": "НЕВСКИЙ",
       "display": "Невский",
       "cells": [
-        5,
-        14,
-        7,
-        71,
-        26,
-        78,
-        23
+        70,
+        11,
+        31,
+        72,
+        16,
+        49,
+        62
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9"
     },
     {
-      "clue": "Американский физик, руководитель Манхэттенского проекта",
-      "answer": "ОППЕНГЕЙМЕР",
-      "display": "Оппенгеймер",
-      "cells": [
-        6,
-        62,
-        75,
-        60,
-        50,
-        31,
-        76,
-        74,
-        57,
-        43,
-        9
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q132537"
-    },
-    {
-      "clue": "Украинская женская поп-группа",
-      "answer": "ВИАГРА",
-      "display": "ВИА Гра",
-      "cells": [
-        12,
-        19,
-        10,
-        37,
-        44,
-        30
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q35918"
-    },
-    {
-      "clue": "Практическое приобретение знаний",
-      "answer": "ОПЫТ",
-      "display": "опыт",
-      "cells": [
-        36,
-        46,
-        40,
-        70
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137812"
-    },
-    {
-      "clue": "Отношение между людьми, имеющими общих предков",
-      "answer": "РОДСТВО",
-      "display": "родство",
+      "clue": "Страна на юго-западе Европы",
+      "answer": "ИСПАНИЯ",
+      "display": "Испания",
       "cells": [
         1,
-        32,
-        80,
-        64,
-        53,
-        52,
-        63
+        59,
+        63,
+        9,
+        69,
+        19,
+        35
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE"
-    },
-    {
-      "clue": "Восклицание во время кавказского танца",
-      "answer": "АССА",
-      "display": "Асса",
-      "cells": [
-        51,
-        66,
-        48,
-        4
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D1%81%D1%81%D0%B0"
-    },
-    {
-      "clue": "Русская фамилия",
-      "answer": "ХАРЬКОВ",
-      "display": "Харьков",
-      "cells": [
-        11,
-        16,
-        55,
-        34,
-        35,
-        8,
-        20
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%85%D0%B0%D1%80%D1%8C%D0%BA%D0%BE%D0%B2"
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q29"
     }
   ]
 }

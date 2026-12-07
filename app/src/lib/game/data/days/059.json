@@ -1,207 +1,236 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-58",
-  "title": "Знаете ли вы 58",
+  "id": "dyk-59",
+  "title": "Знаете ли вы 59",
   "date": null,
-  "fact": "Попав на турнир в США, из сборной сбежали сразу пятеро кубинских футболистов.",
-  "key": "Футбол на Кубе",
-  "key_src": "article_title",
+  "fact": "Со времён ацтеков носят по сей день популярную женскую одежду коренных народов Латинской Америки.",
+  "key": "женскую одежду",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Футбол на Кубе",
-    "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB_%D0%BD%D0%B0_%D0%9A%D1%83%D0%B1%D0%B5"
+    "title": "Википедия: Уипиль",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%B8%D0%BF%D0%B8%D0%BB%D1%8C"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-10#19%E2%80%9422_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-10#16%E2%80%9419_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 15.3,
-    "ui_lab_id": "dyk-56"
+    "subject_pv_monthly": 73,
+    "ui_lab_id": "dyk-57"
   },
   "clues": [
     {
-      "clue": "Режим работы реактивных двигателей",
-      "answer": "ФОРСАЖ",
-      "display": "Форсаж",
+      "clue": "Французский актёр",
+      "answer": "ЖАНРЕНО",
+      "display": "Жан Рено",
       "cells": [
-        54,
-        44,
-        13,
-        34,
-        7,
-        30
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q29426"
-    },
-    {
-      "clue": "Удача в достижении какой-либо цели",
-      "answer": "УСПЕХ",
-      "display": "успех",
-      "cells": [
-        55,
-        20,
-        39,
-        29,
-        53
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D1%81%D0%BF%D0%B5%D1%85"
-    },
-    {
-      "clue": "Американский телесериал 1990 года",
-      "answer": "ТВИНПИКС",
-      "display": "Твин Пикс",
-      "cells": [
-        8,
-        14,
-        12,
-        11,
-        1,
-        52,
-        51,
-        61
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q2085"
-    },
-    {
-      "clue": "Британская рок-группа",
-      "answer": "БИТЛЗ",
-      "display": "Битлз",
-      "cells": [
-        28,
-        18,
-        56,
-        59,
-        19
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1299"
-    },
-    {
-      "clue": "Возможность видеть окружающее",
-      "answer": "ОБЗОР",
-      "display": "обзор",
-      "cells": [
+        50,
+        69,
         58,
-        21,
-        37,
-        25,
-        35
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B1%D0%B7%D0%BE%D1%80"
-    },
-    {
-      "clue": "В древнегреческой мифологии имя нескольких персонажей",
-      "answer": "ЛИН",
-      "display": "Лин",
-      "cells": [
-        32,
-        33,
-        6
+        63,
+        79,
+        28,
+        22
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q30315253"
+      "clue_url": "https://www.wikidata.org/wiki/Q43697"
     },
     {
-      "clue": "Устройство, прогоняющее газы или жидкости при помощи механического воздействия",
-      "answer": "НАСОС",
-      "display": "насос",
+      "clue": "Полностью или частично кастрированный мужчина",
+      "answer": "ЕВНУХ",
+      "display": "евнух",
       "cells": [
-        24,
-        4,
-        15,
-        63,
-        27
+        27,
+        67,
+        72,
+        45,
+        60
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L131614"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L108191"
     },
     {
-      "clue": "Государство в Центральной Европе",
-      "answer": "АВСТРИЯ",
-      "display": "Австрия",
+      "clue": "Бразильский футболист",
+      "answer": "НЕЙМАР",
+      "display": "Неймар",
       "cells": [
-        36,
-        64,
-        50,
-        62,
-        10,
-        60,
-        40
+        42,
+        49,
+        76,
+        6,
+        77,
+        80
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q40"
+      "clue_url": "https://www.wikidata.org/wiki/Q142794"
     },
     {
-      "clue": "Государство в Восточной Азии",
-      "answer": "КИТАЙ",
-      "display": "Китай",
+      "clue": "Повесть-притча Джорджа Оруэлла",
+      "answer": "СКОТНЫЙДВОР",
+      "display": "Скотный двор",
       "cells": [
-        45,
-        48,
-        41,
-        31,
-        26
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q148"
-    },
-    {
-      "clue": "Вид боевых искусств",
-      "answer": "УШУ",
-      "display": "Ушу",
-      "cells": [
-        46,
-        16,
-        9
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q3479346"
-    },
-    {
-      "clue": "Грубый и невежественный человек",
-      "answer": "БУРБОН",
-      "display": "бурбон",
-      "cells": [
+        1,
+        74,
+        66,
+        11,
+        37,
+        59,
+        25,
+        26,
+        15,
         47,
+        4
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1396889"
+    },
+    {
+      "clue": "Люди, занимающиеся совместной коммерцией",
+      "answer": "КОМПАНИЯ",
+      "display": "компания",
+      "cells": [
+        44,
+        75,
+        78,
+        32,
+        9,
+        16,
+        71,
+        19
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L118821"
+    },
+    {
+      "clue": "Вонзание зубов, сдавливание зубами или челюстями",
+      "answer": "УКУС",
+      "display": "укус",
+      "cells": [
         38,
-        23,
-        57,
-        22,
-        49
+        82,
+        33,
+        23
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q866650"
+    },
+    {
+      "clue": "Пятая от Солнца и первая по размеру планета Солнечной системы, газовый гигант",
+      "answer": "ЮПИТЕР",
+      "display": "Юпитер",
+      "cells": [
+        39,
+        30,
+        81,
+        20,
+        41,
+        36
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q319"
+    },
+    {
+      "clue": "Древнегреческая эпическая поэма",
+      "answer": "ОДИССЕЯ",
+      "display": "Одиссея",
+      "cells": [
+        17,
+        48,
+        83,
+        43,
+        73,
+        56,
+        35
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q35160"
+    },
+    {
+      "clue": "Фамилия",
+      "answer": "ДЕЛО",
+      "display": "дело",
+      "cells": [
+        65,
+        7,
+        68,
+        54
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D1%83%D1%80%D0%B1%D0%BE%D0%BD"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B5%D0%BB%D0%BE"
     },
     {
       "clue": "Часть света, где лежат Франция и Италия",
       "answer": "ЕВРОПА",
       "display": "Европа",
       "cells": [
-        42,
-        5,
-        43,
-        2,
+        12,
         3,
-        17
+        55,
+        31,
+        21,
+        62
       ],
       "clue_src": "manual",
       "clue_license": "own (Amal)",
       "clue_url": null
+    },
+    {
+      "clue": "Блюдо - запечённые грибы или филе под сыром в кокотнице",
+      "answer": "ЖЮЛЬЕН",
+      "display": "Жюльен",
+      "cells": [
+        40,
+        46,
+        34,
+        29,
+        5,
+        61
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L109085"
+    },
+    {
+      "clue": "Город в России",
+      "answer": "ДОНЕЦК",
+      "display": "Донецк",
+      "cells": [
+        51,
+        2,
+        57,
+        24,
+        10,
+        53
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BD%D0%B5%D1%86%D0%BA"
+    },
+    {
+      "clue": "Вид примитивных млекопитающих",
+      "answer": "УТКОНОС",
+      "display": "Утконос",
+      "cells": [
+        52,
+        70,
+        13,
+        64,
+        8,
+        14,
+        18
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q15343"
     }
   ]
 }

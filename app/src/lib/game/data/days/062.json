@@ -1,201 +1,213 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-61",
-  "title": "Знаете ли вы 61",
+  "id": "dyk-62",
+  "title": "Знаете ли вы 62",
   "date": null,
-  "fact": "На свой дебют первая женщина-режиссёр Колумбии собирала деньги самостоятельно.",
-  "key": "Лобогерреро",
-  "key_src": "article_title",
+  "fact": "Роман о ворах, впечатливший Максима Горького, был переписан автором уже в постсоветский период.",
+  "key": "Роман о ворах",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Лобогерреро, Камила",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B1%D0%BE%D0%B3%D0%B5%D1%80%D1%80%D0%B5%D1%80%D0%BE%2C_%D0%9A%D0%B0%D0%BC%D0%B8%D0%BB%D0%B0"
+    "title": "Википедия: Вор (роман)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%80_%28%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%29"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-09#19%E2%80%9422_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-09#16%E2%80%9419_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 16.3,
-    "ui_lab_id": "dyk-59"
+    "subject_pv_monthly": 728,
+    "ui_lab_id": "dyk-60"
   },
   "clues": [
     {
-      "clue": "Мера площади земельного надела в средневековой Европе",
-      "answer": "ЛАН",
-      "display": "лан",
+      "clue": "Американский мультсериал",
+      "answer": "РИКИМОРТИ",
+      "display": "Рик и Морти",
       "cells": [
+        33,
+        73,
+        72,
+        28,
+        24,
+        56,
+        77,
         65,
-        2,
+        47
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q15659308"
+    },
+    {
+      "clue": "Место отлома, разлома",
+      "answer": "ОБЛОМ",
+      "display": "облом",
+      "cells": [
+        79,
+        39,
+        18,
+        38,
+        29
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B1%D0%BB%D0%BE%D0%BC"
+    },
+    {
+      "clue": "Спокойная храбрость; душевная стойкость и смелость",
+      "answer": "МУЖЕСТВО",
+      "display": "мужество",
+      "cells": [
+        3,
+        58,
+        59,
+        69,
+        27,
+        17,
+        61,
+        2
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L129843"
+    },
+    {
+      "clue": "Герой русского былинного эпоса, богатырь",
+      "answer": "АЛЕШАПОПОВИЧ",
+      "display": "Алёша Попович",
+      "cells": [
+        25,
+        41,
+        45,
+        21,
+        49,
+        13,
+        54,
+        42,
+        67,
+        68,
+        22,
+        15
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1812186"
+    },
+    {
+      "clue": "Русская фамилия",
+      "answer": "НЕВСКИЙ",
+      "display": "Невский",
+      "cells": [
+        5,
+        14,
+        7,
+        71,
+        26,
+        78,
+        23
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9"
+    },
+    {
+      "clue": "Американский физик, руководитель Манхэттенского проекта",
+      "answer": "ОППЕНГЕЙМЕР",
+      "display": "Оппенгеймер",
+      "cells": [
+        6,
+        62,
+        75,
+        60,
+        50,
+        31,
+        76,
+        74,
+        57,
+        43,
+        9
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q132537"
+    },
+    {
+      "clue": "Украинская женская поп-группа",
+      "answer": "ВИАГРА",
+      "display": "ВИА Гра",
+      "cells": [
+        12,
+        19,
+        10,
+        37,
+        44,
+        30
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q35918"
+    },
+    {
+      "clue": "Практическое приобретение знаний",
+      "answer": "ОПЫТ",
+      "display": "опыт",
+      "cells": [
+        36,
+        46,
+        40,
+        70
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137812"
+    },
+    {
+      "clue": "Отношение между людьми, имеющими общих предков",
+      "answer": "РОДСТВО",
+      "display": "родство",
+      "cells": [
+        1,
+        32,
+        80,
+        64,
+        53,
+        52,
+        63
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE"
+    },
+    {
+      "clue": "Восклицание во время кавказского танца",
+      "answer": "АССА",
+      "display": "Асса",
+      "cells": [
+        51,
+        66,
+        48,
+        4
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D1%81%D1%81%D0%B0"
+    },
+    {
+      "clue": "Русская фамилия",
+      "answer": "ХАРЬКОВ",
+      "display": "Харьков",
+      "cells": [
+        11,
+        16,
+        55,
+        34,
+        35,
+        8,
         20
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B0%D0%BD"
-    },
-    {
-      "clue": "Место совместного проживания",
-      "answer": "ОБЩЕЖИТИЕ",
-      "display": "общежитие",
-      "cells": [
-        61,
-        38,
-        21,
-        31,
-        27,
-        39,
-        11,
-        22,
-        8
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q847950"
-    },
-    {
-      "clue": "Деньги",
-      "answer": "БЮДЖЕТ",
-      "display": "бюджет",
-      "cells": [
-        43,
-        10,
-        7,
-        18,
-        50,
-        63
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L94303"
-    },
-    {
-      "clue": "Древнегреческое мужское имя",
-      "answer": "ОДИССЕЙ",
-      "display": "Одиссей",
-      "cells": [
-        42,
-        49,
-        44,
-        59,
-        55,
-        19,
-        6
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B4%D0%B8%D1%81%D1%81%D0%B5%D0%B9"
-    },
-    {
-      "clue": "Казахстанский и российский рэп-исполнитель",
-      "answer": "ГАНВЕСТ",
-      "display": "Ганвест",
-      "cells": [
-        53,
-        16,
-        1,
-        15,
-        26,
-        3,
-        60
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q62713414"
-    },
-    {
-      "clue": "Часть света, где лежат Франция и Италия",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
-      "cells": [
-        64,
-        4,
-        25,
-        34,
-        12,
-        24
-      ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
-    },
-    {
-      "clue": "Раннее утро",
-      "answer": "РАНЬ",
-      "display": "рань",
-      "cells": [
-        32,
-        46,
-        23,
-        52
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%BD%D1%8C"
-    },
-    {
-      "clue": "Американский актёр и комик",
-      "answer": "РОБИНУИЛЬЯМС",
-      "display": "Робин Уильямс",
-      "cells": [
-        14,
-        68,
-        9,
-        28,
-        67,
-        36,
-        40,
-        47,
-        66,
-        17,
-        37,
-        29
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q83338"
-    },
-    {
-      "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
-      "answer": "ЕЛКА",
-      "display": "Ёлка",
-      "cells": [
-        13,
-        35,
-        33,
-        56
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%91%D0%BB%D0%BA%D0%B0"
-    },
-    {
-      "clue": "Государство в Восточной Европе и Северной Азии, крупнейшее по площади в мире",
-      "answer": "РОССИЯ",
-      "display": "Россия",
-      "cells": [
-        45,
-        58,
-        30,
-        41,
-        54,
-        62
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q159"
-    },
-    {
-      "clue": "Государство на Аравийском полуострове",
-      "answer": "ОМАН",
-      "display": "Оман",
-      "cells": [
-        5,
-        57,
-        48,
-        51
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q842"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%85%D0%B0%D1%80%D1%8C%D0%BA%D0%BE%D0%B2"
     }
   ]
 }

@@ -1,201 +1,188 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-52",
-  "title": "Знаете ли вы 52",
+  "id": "dyk-53",
+  "title": "Знаете ли вы 53",
   "date": null,
-  "fact": "Воронежский краевед ввёл преподавание «отчизноведения» и разорил местный театр.",
-  "key": "Веселовский",
-  "key_src": "article_title",
+  "fact": "Память своего национального героя албанцы почтили возведением небоскрёба.",
+  "key": "небоскрёба",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Веселовский, Григорий Михайлович",
-    "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%81%D0%B5%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%2C_%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D0%B9_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87"
+    "title": "Википедия: Скала Тираны",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%B0%D0%BB%D0%B0_%D0%A2%D0%B8%D1%80%D0%B0%D0%BD%D1%8B"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-01#11%E2%80%9414_%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-01#8%E2%80%9411_%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 19.8,
-    "ui_lab_id": "dyk-50"
+    "subject_pv_monthly": 68.9,
+    "ui_lab_id": "dyk-51"
   },
   "clues": [
     {
-      "clue": "Время суток",
-      "answer": "ВЕЧЕР",
-      "display": "вечер",
+      "clue": "Государство, страна",
+      "answer": "НАЦИЯ",
+      "display": "нация",
       "cells": [
-        20,
-        21,
-        37,
+        13,
+        34,
         15,
-        13
+        16,
+        30
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D1%86%D0%B8%D1%8F"
+    },
+    {
+      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "answer": "ЕВАНГЕЛИОН",
+      "display": "Евангелион",
+      "cells": [
+        57,
+        45,
+        65,
+        35,
+        26,
+        27,
+        20,
+        44,
+        39,
+        18
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q662"
+    },
+    {
+      "clue": "Государство в Западной Европе",
+      "answer": "БЕЛЬГИЯ",
+      "display": "Бельгия",
+      "cells": [
+        64,
+        49,
+        32,
+        21,
+        11,
+        53,
+        4
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q31"
+    },
+    {
+      "clue": "Фильм 2025 года, режиссёр -- Майкл Шэнкс",
+      "answer": "ОДНОЦЕЛОЕ",
+      "display": "Одно целое",
+      "cells": [
+        9,
+        50,
+        52,
+        59,
+        36,
+        54,
+        43,
+        46,
+        63
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q131870558"
+    },
+    {
+      "clue": "Непроизвольное сокращение мышцы или органа",
+      "answer": "СПАЗМ",
+      "display": "спазм",
+      "cells": [
+        60,
+        1,
+        14,
+        47,
+        55
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L95517"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L165356"
+    },
+    {
+      "clue": "Ноготь у некоторых животныъ",
+      "answer": "КОГОТЬ",
+      "display": "коготь",
+      "cells": [
+        61,
+        29,
+        24,
+        17,
+        41,
+        6
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L661549"
+    },
+    {
+      "clue": "Русский боярский род, затем царская и императорская династия",
+      "answer": "РОМАНОВЫ",
+      "display": "Романовы",
+      "cells": [
+        28,
+        25,
+        3,
+        2,
+        56,
+        12,
+        48,
+        37
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q112707"
     },
     {
       "clue": "Часть света, где лежат Франция и Италия",
       "answer": "ЕВРОПА",
       "display": "Европа",
       "cells": [
-        34,
-        19,
-        54,
-        53,
+        51,
+        8,
+        62,
         23,
-        51
+        38,
+        19
       ],
       "clue_src": "manual",
       "clue_license": "own (Amal)",
       "clue_url": null
     },
     {
-      "clue": "Элемент верхней одежды, изготовленный из трикотажного или вязаного материала",
-      "answer": "СВИТЕР",
-      "display": "свитер",
+      "clue": "Длинная плеть, кнут на длинном кнутовище из мелко свитых ремней, верёвок",
+      "answer": "БИЧ",
+      "display": "бич",
       "cells": [
-        59,
-        30,
-        33,
-        67,
-        25,
-        3
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q232191"
-    },
-    {
-      "clue": "Перемещение верхом",
-      "answer": "ЕЗДА",
-      "display": "езда",
-      "cells": [
-        43,
-        52,
-        18,
-        31
+        58,
+        42,
+        40
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B5%D0%B7%D0%B4%D0%B0"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D0%B8%D1%87"
     },
     {
-      "clue": "Металлическая часть оружия или инструмента, имеющая острый край или конец",
-      "answer": "ЛЕЗВИЕ",
-      "display": "лезвие",
+      "clue": "Крепкий алкогольный напиток, приготовленный с использованием полыни или мяты",
+      "answer": "АБСЕНТ",
+      "display": "Абсент",
       "cells": [
+        31,
+        33,
+        7,
+        10,
         22,
-        65,
-        39,
-        42,
-        38,
-        6
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L122782"
-    },
-    {
-      "clue": "Экваториальное созвездие",
-      "answer": "ОРИОН",
-      "display": "Орион",
-      "cells": [
-        35,
-        50,
-        49,
-        27,
         5
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%80%D0%B8%D0%BE%D0%BD"
-    },
-    {
-      "clue": "Направление в моде и искусстве",
-      "answer": "ВИНТАЖ",
-      "display": "Винтаж",
-      "cells": [
-        1,
-        55,
-        40,
-        64,
-        66,
-        7
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L96432"
-    },
-    {
-      "clue": "Повесть-притча Джорджа Оруэлла",
-      "answer": "СКОТНЫЙДВОР",
-      "display": "Скотный двор",
-      "cells": [
-        8,
-        9,
-        2,
-        36,
-        32,
-        62,
-        11,
-        28,
-        16,
-        4,
-        68
-      ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1396889"
-    },
-    {
-      "clue": "Царица эллинистического Египта из македонской династии Птолемеев",
-      "answer": "КЛЕОПАТРА",
-      "display": "Клеопатра",
-      "cells": [
-        12,
-        56,
-        45,
-        41,
-        26,
-        29,
-        60,
-        24,
-        14
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q635"
-    },
-    {
-      "clue": "Страна в Южной Азии",
-      "answer": "ИНДИЯ",
-      "display": "Индия",
-      "cells": [
-        10,
-        61,
-        44,
-        47,
-        48
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q668"
-    },
-    {
-      "clue": "Государство в Юго-Западной Азии",
-      "answer": "ЙЕМЕН",
-      "display": "Йемен",
-      "cells": [
-        63,
-        58,
-        57,
-        17,
-        46
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q805"
+      "clue_url": "https://www.wikidata.org/wiki/Q170210"
     }
   ]
 }

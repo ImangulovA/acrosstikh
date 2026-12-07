@@ -1,239 +1,237 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-48",
-  "title": "Знаете ли вы 48",
+  "id": "dyk-49",
+  "title": "Знаете ли вы 49",
   "date": null,
-  "fact": "Уроженка Сиднея первой из кореянок выиграла конкурс красоты, входящий в «Большую четвёрку».",
-  "key": "Уроженка Сиднея",
+  "fact": "Уникальную сохранность мумии динозавра, по мнению учёных, могли обеспечить падальщики.",
+  "key": "мумии динозавра",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Чхве Мина Су",
-    "url": "https://ru.wikipedia.org/wiki/%D0%A7%D1%85%D0%B2%D0%B5_%D0%9C%D0%B8%D0%BD%D0%B0_%D0%A1%D1%83"
+    "title": "Википедия: Дакота (динозавр)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%BA%D0%BE%D1%82%D0%B0_%28%D0%B4%D0%B8%D0%BD%D0%BE%D0%B7%D0%B0%D0%B2%D1%80%29"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-02#10%E2%80%9413_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-02#7%E2%80%9410_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 132.2,
-    "ui_lab_id": "dyk-46"
+    "subject_pv_monthly": 45,
+    "ui_lab_id": "dyk-47"
   },
   "clues": [
     {
-      "clue": "Орган слуха и равновесия",
-      "answer": "УХО",
-      "display": "ухо",
+      "clue": "Картина Диего Веласкеса",
+      "answer": "МЕНИНЫ",
+      "display": "Менины",
       "cells": [
-        1,
-        54,
-        3
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1097905"
-    },
-    {
-      "clue": "Государство в Восточной Европе и Северной Азии, крупнейшее по площади в мире",
-      "answer": "РОССИЯ",
-      "display": "Россия",
-      "cells": [
-        44,
-        63,
-        49,
-        45,
-        21,
-        57
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q159"
-    },
-    {
-      "clue": "От окно",
-      "answer": "ОКОШКО",
-      "display": "окошко",
-      "cells": [
-        24,
-        39,
-        55,
-        66,
-        7,
-        40
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BA%D0%BE%D1%88%D0%BA%D0%BE"
-    },
-    {
-      "clue": "Скульптура нидерландской художницы Маргрит ван Брифорт, интернет-мем",
-      "answer": "ЖДУН",
-      "display": "Ждун",
-      "cells": [
-        4,
-        11,
-        43,
-        28
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q28698141"
-    },
-    {
-      "clue": "Часть света, где лежат Франция и Италия",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
-      "cells": [
-        70,
-        61,
-        74,
-        29,
-        15,
-        38
-      ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
-    },
-    {
-      "clue": "Государство в Северной Европе",
-      "answer": "НОРВЕГИЯ",
-      "display": "Норвегия",
-      "cells": [
-        6,
-        19,
-        17,
-        72,
-        16,
-        34,
-        10,
-        27
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q20"
-    },
-    {
-      "clue": "Советский и российский писатель-фантаст, учёный-востоковед, фалерист, сценарист",
-      "answer": "КИРБУЛЫЧЕВ",
-      "display": "Кир Булычёв",
-      "cells": [
-        75,
-        59,
+        38,
+        57,
         47,
         62,
-        76,
-        37,
-        52,
-        69,
-        5,
-        18
+        29,
+        48
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q360292"
+      "clue_url": "https://www.wikidata.org/wiki/Q208758"
     },
     {
-      "clue": "Тип документа",
-      "answer": "АКТ",
-      "display": "акт",
+      "clue": "Глубокая горная долина с отвесными неприступными склонами",
+      "answer": "УЩЕЛЬЕ",
+      "display": "Ущелье",
       "cells": [
-        48,
-        46,
-        51
+        23,
+        71,
+        40,
+        53,
+        7,
+        46
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q2042028"
+    },
+    {
+      "clue": "Британская актриса",
+      "answer": "МИАГОТ",
+      "display": "Миа Гот",
+      "cells": [
+        50,
+        3,
+        66,
+        52,
+        51,
+        20
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q20974095"
+    },
+    {
+      "clue": "Механическая характеристика системы",
+      "answer": "ИМПУЛЬС",
+      "display": "импульс",
+      "cells": [
+        72,
+        24,
+        36,
+        1,
+        6,
+        64,
+        58
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L85153"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L112746"
     },
     {
-      "clue": "Российско-украинский сериал",
-      "answer": "СВАТЫ",
-      "display": "Сваты",
+      "clue": "Химический элемент с порядковым номером 53",
+      "answer": "ИОД",
+      "display": "Иод",
       "cells": [
-        9,
-        31,
-        36,
-        71,
-        32
+        74,
+        55,
+        67
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4410005"
+      "clue_url": "https://www.wikidata.org/wiki/Q1103"
     },
     {
-      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
-      "answer": "ИЗВНЕ",
-      "display": "Извне",
+      "clue": "Обман, невыполнение обязательств",
+      "answer": "ДИНАМО",
+      "display": "Динамо",
       "cells": [
-        33,
+        27,
+        26,
+        16,
+        35,
         22,
-        53,
+        18
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE"
+    },
+    {
+      "clue": "Месяц грегорианского календаря",
+      "answer": "ИЮНЬ",
+      "display": "июнь",
+      "cells": [
+        28,
+        43,
+        39,
+        21
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L8846"
+    },
+    {
+      "clue": "Часть суток между вечером и утром",
+      "answer": "НОЧЬ",
+      "display": "ночь",
+      "cells": [
+        17,
         12,
+        45,
+        70
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L310766"
+    },
+    {
+      "clue": "Ячея сети",
+      "answer": "ОЧКО",
+      "display": "Очко",
+      "cells": [
+        30,
+        61,
+        73,
+        37
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%87%D0%BA%D0%BE"
+    },
+    {
+      "clue": "Воспринимание концентрации вещества в среде",
+      "answer": "ЗАПАХ",
+      "display": "запах",
+      "cells": [
+        31,
+        15,
+        65,
+        5,
         13
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L144628"
     },
     {
-      "clue": "Английская фамилия",
-      "answer": "ДРЕЙК",
-      "display": "Дрейк",
+      "clue": "Крепкий алкогольный напиток, приготовленный с использованием полыни или мяты",
+      "answer": "АБСЕНТ",
+      "display": "Абсент",
       "cells": [
-        56,
-        25,
-        73,
-        60,
-        23
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D1%80%D0%B5%D0%B9%D0%BA"
-    },
-    {
-      "clue": "Штат в США, на Атлантическом побережье, у границы с Канадой",
-      "answer": "НЬЮЙОРК",
-      "display": "Нью-Йорк",
-      "cells": [
-        41,
-        65,
         68,
-        20,
-        50,
-        2,
-        42
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D1%8C%D1%8E-%D0%B9%D0%BE%D1%80%D0%BA"
-    },
-    {
-      "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
-      "answer": "ЕЛКА",
-      "display": "Ёлка",
-      "cells": [
-        26,
-        64,
-        30,
-        8
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%91%D0%BB%D0%BA%D0%B0"
-    },
-    {
-      "clue": "Острое вирусное заболевание из группы зоонозов",
-      "answer": "ЯЩУР",
-      "display": "Ящур",
-      "cells": [
-        14,
-        58,
-        67,
-        35
+        56,
+        19,
+        60,
+        8,
+        63
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q152401"
+      "clue_url": "https://www.wikidata.org/wiki/Q170210"
+    },
+    {
+      "clue": "Плюшевый мишка, персонаж повестей и стихов Алана Александра Милна",
+      "answer": "ВИННИПУХ",
+      "display": "Винни-Пух",
+      "cells": [
+        33,
+        42,
+        2,
+        41,
+        54,
+        59,
+        9,
+        49
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q188574"
+    },
+    {
+      "clue": "Князь Новгородский",
+      "answer": "РЮРИК",
+      "display": "Рюрик",
+      "cells": [
+        34,
+        10,
+        14,
+        25,
+        4
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q7990"
+    },
+    {
+      "clue": "Российская певица",
+      "answer": "АЛСУ",
+      "display": "Алсу",
+      "cells": [
+        32,
+        69,
+        11,
+        44
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q270951"
     }
   ]
 }

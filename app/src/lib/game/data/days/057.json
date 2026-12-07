@@ -1,163 +1,238 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-56",
-  "title": "Знаете ли вы 56",
+  "id": "dyk-57",
+  "title": "Знаете ли вы 57",
   "date": null,
-  "fact": "Расположение стадиона стало поводом для непринятия Гибралтара в УЕФА.",
-  "key": "стадиона",
-  "key_src": "bold_link_text",
+  "fact": "Если среди героев шекспировской поэмы есть королева Елизавета, то это феникс, а не голубка.",
+  "key": "Феникс и голубка",
+  "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Виктория (стадион, Гибралтар)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%28%D1%81%D1%82%D0%B0%D0%B4%D0%B8%D0%BE%D0%BD%2C_%D0%93%D0%B8%D0%B1%D1%80%D0%B0%D0%BB%D1%82%D0%B0%D1%80%29"
+    "title": "Википедия: Феникс и голубка",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%BD%D0%B8%D0%BA%D1%81_%D0%B8_%D0%B3%D0%BE%D0%BB%D1%83%D0%B1%D0%BA%D0%B0"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
     "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-11#12%E2%80%9415_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 135.5,
-    "ui_lab_id": "dyk-54"
+    "subject_pv_monthly": 58.4,
+    "ui_lab_id": "dyk-55"
   },
   "clues": [
     {
-      "clue": "Совокупность и порядок действий, используемых для решения какой-либо задачи",
-      "answer": "СПОСОБ",
-      "display": "способ",
-      "cells": [
-        3,
-        4,
-        31,
-        21,
-        27,
-        48
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1"
-    },
-    {
-      "clue": "Фильм Карин Кусамы",
-      "answer": "ТЕЛОДЖЕННИФЕР",
-      "display": "Тело Дженнифер",
-      "cells": [
-        14,
-        12,
-        34,
-        25,
-        16,
-        8,
-        9,
-        36,
-        19,
-        44,
-        59,
-        58,
-        39
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q861640"
-    },
-    {
-      "clue": "Государство на одноимённом континенте в южном полушарии",
-      "answer": "АВСТРАЛИЯ",
-      "display": "Австралия",
+      "clue": "Процесс получения и сохранения изображения",
+      "answer": "ФОТО",
+      "display": "фото",
       "cells": [
         60,
-        56,
-        13,
-        52,
-        54,
-        23,
-        24,
-        11,
-        35
+        30,
+        55,
+        13
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q408"
+      "clue_url": "https://www.wikidata.org/wiki/Q11633"
     },
     {
-      "clue": "Название породы гладкошёрстых собак",
-      "answer": "ДОГ",
-      "display": "дог",
-      "cells": [
-        33,
-        5,
-        46
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B3"
-    },
-    {
-      "clue": "Испанский боец смешанного стиля",
-      "answer": "ИЛИЯТОПУРИЯ",
-      "display": "Илия Топурия",
-      "cells": [
-        17,
-        51,
-        40,
-        45,
-        43,
-        18,
-        26,
-        57,
-        49,
-        47,
-        42
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q97185032"
-    },
-    {
-      "clue": "Употребляется при обозначении предмета речи",
-      "answer": "ОНО",
-      "display": "Оно",
+      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
+      "answer": "ЕГИПЕТ",
+      "display": "Египет",
       "cells": [
         7,
-        10,
-        29
+        69,
+        63,
+        29,
+        14,
+        53
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q79"
+    },
+    {
+      "clue": "Празднование по случаю такого поселения",
+      "answer": "НОВОСЕЛЬЕ",
+      "display": "новоселье",
+      "cells": [
+        62,
+        70,
+        24,
+        23,
+        65,
+        11,
+        47,
+        37,
+        17
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BD%D0%BE"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D0%B5%D0%BB%D1%8C%D0%B5"
     },
     {
-      "clue": "Ложь",
-      "answer": "НЕПРАВДА",
-      "display": "неправда",
+      "clue": "Государство в Западной Азии",
+      "answer": "ИРАК",
+      "display": "Ирак",
       "cells": [
-        41,
-        37,
-        38,
+        4,
+        6,
+        50,
+        38
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q796"
+    },
+    {
+      "clue": "Столица и крупнейший город Украины",
+      "answer": "КИЕВ",
+      "display": "Киев",
+      "cells": [
+        74,
+        21,
+        43,
+        51
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1899"
+    },
+    {
+      "clue": "Город в России",
+      "answer": "СЕВЕРСК",
+      "display": "Северск",
+      "cells": [
+        25,
         1,
-        55,
-        28,
-        30,
-        15
+        15,
+        68,
+        40,
+        35,
+        18
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q193909"
+    },
+    {
+      "clue": "Монотеистическая авраамическая религия",
+      "answer": "ИСЛАМ",
+      "display": "Ислам",
+      "cells": [
+        9,
+        5,
+        71,
+        66,
+        32
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q432"
+    },
+    {
+      "clue": "Род растений",
+      "answer": "ГОРОШЕК",
+      "display": "горошек",
+      "cells": [
+        10,
+        59,
+        22,
+        56,
+        16,
+        52,
+        64
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L133525"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L102200"
     },
     {
-      "clue": "Город в Казахстане, столица страны до 1998 года",
-      "answer": "АЛМААТА",
-      "display": "Алма-Ата",
+      "clue": "Химический элемент с порядковым номером 50",
+      "answer": "ОЛОВО",
+      "display": "Олово",
       "cells": [
-        53,
-        6,
-        32,
-        50,
+        39,
+        42,
+        27,
+        44,
+        41
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1096"
+    },
+    {
+      "clue": "Инфекционное заболевание",
+      "answer": "ЛЕПРА",
+      "display": "Лепра",
+      "cells": [
+        3,
+        34,
         20,
-        22,
-        2
+        12,
+        45
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q36956"
+    },
+    {
+      "clue": "Телесериал Netflix Тима Бёртона",
+      "answer": "УЭНЗДЕЙ",
+      "display": "Уэнздей",
+      "cells": [
+        72,
+        57,
+        67,
+        49,
+        8,
+        46,
+        28
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q105553568"
+    },
+    {
+      "clue": "Философское понятие",
+      "answer": "БЫТИЕ",
+      "display": "Бытие",
+      "cells": [
+        73,
+        33,
+        36,
+        48,
+        61
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q203872"
+    },
+    {
+      "clue": "Одномачтовое судно с одним парусом",
+      "answer": "КЭТ",
+      "display": "Кэт",
+      "cells": [
+        26,
+        31,
+        58
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BB%D0%BC%D0%B0-%D0%B0%D1%82%D0%B0"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D1%8D%D1%82"
+    },
+    {
+      "clue": "Восклицание во время кавказского танца",
+      "answer": "АССА",
+      "display": "Асса",
+      "cells": [
+        54,
+        19,
+        2,
+        75
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D1%81%D1%81%D0%B0"
     }
   ]
 }

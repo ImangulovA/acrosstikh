@@ -1,234 +1,262 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-02",
-  "title": "Знаете ли вы 2",
+  "id": "dyk-03",
+  "title": "Знаете ли вы 3",
   "date": null,
-  "fact": "У приземлённых объектов, «катавших механика-водителя на карусели», был предшественник.",
-  "key": "предшественник",
+  "fact": "Двое исследователей согласились, что албанская буква происходит от лигатуры, но каждый выдвинул собственный вариант.",
+  "key": "албанская буква",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Лёгкий танк Гавалова",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9B%D1%91%D0%B3%D0%BA%D0%B8%D0%B9_%D1%82%D0%B0%D0%BD%D0%BA_%D0%93%D0%B0%D0%B2%D0%B0%D0%BB%D0%BE%D0%B2%D0%B0"
+    "title": "Википедия: Зэ (буква виткутьского алфавита)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%97%D1%8D_%28%D0%B1%D1%83%D0%BA%D0%B2%D0%B0_%D0%B2%D0%B8%D1%82%D0%BA%D1%83%D1%82%D1%8C%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B0%D0%BB%D1%84%D0%B0%D0%B2%D0%B8%D1%82%D0%B0%29"
   },
   "author": "Факт: русская Википедия, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-10#2%E2%80%945_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-09#26%E2%80%9429_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 237
+    "subject_pv_monthly": 31.2
   },
   "clues": [
     {
-      "clue": "Иранская шахская династия",
-      "answer": "ПЕХЛЕВИ",
-      "display": "Пехлеви",
+      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
+      "answer": "АВГУСТ",
+      "display": "Август",
       "cells": [
-        2,
-        6,
-        13,
-        8,
-        17,
-        38,
-        28
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q207991"
-    },
-    {
-      "clue": "Крепкий спиртной напиток из сахарного тростника",
-      "answer": "РОМ",
-      "display": "Ром",
-      "cells": [
-        3,
-        14,
-        30
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q83376"
-    },
-    {
-      "clue": "Полностью или частично кастрированный мужчина",
-      "answer": "ЕВНУХ",
-      "display": "евнух",
-      "cells": [
-        31,
-        67,
-        46,
-        1,
-        32
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L108191"
-    },
-    {
-      "clue": "Фамилия",
-      "answer": "ДЕЛО",
-      "display": "дело",
-      "cells": [
-        62,
-        53,
-        58,
-        39
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B5%D0%BB%D0%BE"
-    },
-    {
-      "clue": "Игра для двух игроков на многоклеточной доске",
-      "answer": "ШАШКИ",
-      "display": "Шашки",
-      "cells": [
-        27,
-        33,
-        63,
-        22,
-        35
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1293"
-    },
-    {
-      "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
-      "answer": "ЕЛКА",
-      "display": "Ёлка",
-      "cells": [
-        61,
-        44,
-        72,
-        37
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%91%D0%BB%D0%BA%D0%B0"
-    },
-    {
-      "clue": "Человек как носитель каких-нибудь свойств",
-      "answer": "СУБЪЕКТ",
-      "display": "субъект",
-      "cells": [
-        65,
-        51,
-        56,
-        16,
-        64,
         36,
-        24
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D1%83%D0%B1%D1%8A%D0%B5%D0%BA%D1%82"
-    },
-    {
-      "clue": "Пассажирский лайнер, затонувший 15 апреля 1912 года в Атлантическом океане",
-      "answer": "ТИТАНИК",
-      "display": "Титаник",
-      "cells": [
-        66,
-        55,
-        42,
-        25,
-        34,
-        41,
-        48
+        88,
+        61,
+        64,
+        28,
+        63
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q25173"
+      "clue_url": "https://www.wikidata.org/wiki/Q122"
     },
     {
-      "clue": "Целенаправленное отделение ряда объектов от других по критериям или по наитию",
-      "answer": "ВЫБОР",
-      "display": "выбор",
+      "clue": "Государство в Юго-Восточной Азии",
+      "answer": "ЛАОС",
+      "display": "Лаос",
       "cells": [
-        26,
-        12,
-        15,
-        20,
-        50
+        16,
+        40,
+        84,
+        83
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q819"
+    },
+    {
+      "clue": "Персонажи былин и сказаний",
+      "answer": "БОГАТЫРИ",
+      "display": "Богатыри",
+      "cells": [
+        85,
+        32,
+        21,
+        62,
+        56,
+        92,
+        48,
+        5
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q890402"
+    },
+    {
+      "clue": "Английский математик",
+      "answer": "АДАЛАВЛЕЙС",
+      "display": "Ада Лавлейс",
+      "cells": [
+        70,
+        10,
+        46,
+        22,
+        33,
+        78,
+        8,
+        9,
+        74,
+        86
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q7259"
+    },
+    {
+      "clue": "Недавно полученное известие, сведение, сообщение",
+      "answer": "НОВОСТЬ",
+      "display": "новость",
+      "cells": [
+        99,
+        11,
+        2,
+        53,
+        38,
+        100,
+        29
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L98120"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L134778"
     },
     {
-      "clue": "Семейство млекопитающих из отряда однопроходных",
-      "answer": "ЕХИДНА",
-      "display": "Ехидна",
+      "clue": "Выражение благодарности",
+      "answer": "СПАСИБО",
+      "display": "спасибо",
       "cells": [
-        43,
-        29,
-        4,
-        40,
-        70,
-        47
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q21824"
-    },
-    {
-      "clue": "Женское имя; гипокор. к Анастасия",
-      "answer": "НАСТЯ",
-      "display": "Настя",
-      "cells": [
-        11,
-        49,
-        52,
-        19,
-        45
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D1%81%D1%82%D1%8F"
-    },
-    {
-      "clue": "Государство в Южной Азии",
-      "answer": "НЕПАЛ",
-      "display": "Непал",
-      "cells": [
-        10,
-        9,
-        59,
-        23,
-        54
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q837"
-    },
-    {
-      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
-      "answer": "ИЗВНЕ",
-      "display": "Извне",
-      "cells": [
-        71,
-        5,
-        21,
-        69,
+        24,
+        47,
+        98,
+        51,
+        60,
+        35,
         68
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BF%D0%B0%D1%81%D0%B8%D0%B1%D0%BE"
     },
     {
-      "clue": "Полуостров в бассейне Чёрного и Азовского морей",
-      "answer": "КРЫМ",
-      "display": "Крым",
+      "clue": "Столица и крупнейший город Украины",
+      "answer": "КИЕВ",
+      "display": "Киев",
       "cells": [
-        18,
-        60,
-        57,
-        7
+        69,
+        97,
+        89,
+        94
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q7835"
+      "clue_url": "https://www.wikidata.org/wiki/Q1899"
+    },
+    {
+      "clue": "Соус",
+      "answer": "АЙОЛИ",
+      "display": "Айоли",
+      "cells": [
+        95,
+        18,
+        49,
+        34,
+        25
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q283231"
+    },
+    {
+      "clue": "Компания, у которой в октябре 2026 года подгорело в Сасово",
+      "answer": "ЯНДЕКС",
+      "display": "Яндекс",
+      "cells": [
+        41,
+        80,
+        77,
+        15,
+        44,
+        7
+      ],
+      "clue_src": "manual",
+      "clue_license": "own (Amal)",
+      "clue_url": null
+    },
+    {
+      "clue": "Американский сериал",
+      "answer": "БРИДЖЕРТОНЫ",
+      "display": "Бриджертоны",
+      "cells": [
+        42,
+        65,
+        79,
+        72,
+        71,
+        17,
+        96,
+        58,
+        57,
+        37,
+        66
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q85748936"
+    },
+    {
+      "clue": "Тот, кого учили, знающий",
+      "answer": "УЧЕНЫЙ",
+      "display": "учёный",
+      "cells": [
+        43,
+        30,
+        4,
+        91,
+        73,
+        93
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D1%87%D1%91%D0%BD%D1%8B%D0%B9"
+    },
+    {
+      "clue": "Американский актёр и кинорежиссёр",
+      "answer": "КЛИНТИСТВУД",
+      "display": "Клинт Иствуд",
+      "cells": [
+        39,
+        26,
+        55,
+        90,
+        87,
+        50,
+        19,
+        14,
+        12,
+        81,
+        54
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q43203"
+    },
+    {
+      "clue": "Конец спектакля",
+      "answer": "ВЫХОД",
+      "display": "выход",
+      "cells": [
+        45,
+        76,
+        52,
+        3,
+        1
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L98880"
+    },
+    {
+      "clue": "Английский футбольный клуб из Бирмингема",
+      "answer": "АСТОНВИЛЛА",
+      "display": "Астон Вилла",
+      "cells": [
+        23,
+        6,
+        31,
+        20,
+        67,
+        75,
+        27,
+        82,
+        59,
+        13
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q18711"
     }
   ]
 }

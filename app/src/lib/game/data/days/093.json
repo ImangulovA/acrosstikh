@@ -1,235 +1,233 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-92",
-  "title": "Знаете ли вы 92",
+  "id": "dyk-93",
+  "title": "Знаете ли вы 93",
   "date": null,
-  "fact": "Безумие ирландского короля отражено во множестве произведений, включая нобелевского лауреата.",
-  "key": "Безумие Суибне",
-  "key_src": "article_title",
+  "fact": "Последние слова активиста стали одним из главных лозунгов белорусского протеста.",
+  "key": "Последние слова",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Безумие Суибне",
-    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B7%D1%83%D0%BC%D0%B8%D0%B5_%D0%A1%D1%83%D0%B8%D0%B1%D0%BD%D0%B5"
+    "title": "Википедия: Я выхожу",
+    "url": "https://ru.wikipedia.org/wiki/%D0%AF_%D0%B2%D1%8B%D1%85%D0%BE%D0%B6%D1%83"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-05#28_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F_%E2%80%94_1_%D0%BC%D0%B0%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-04#25%E2%80%9428_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 91.1,
-    "ui_lab_id": "dyk-90"
+    "subject_pv_monthly": 123.1,
+    "ui_lab_id": "dyk-91"
   },
   "clues": [
     {
-      "clue": "Государство в Восточной Европе",
-      "answer": "БОЛГАРИЯ",
-      "display": "Болгария",
+      "clue": "Христианское празднование воскресения Иисуса Христа",
+      "answer": "ПАСХА",
+      "display": "Пасха",
       "cells": [
         1,
-        46,
-        75,
-        73,
-        11,
-        27,
-        8,
-        62
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q219"
-    },
-    {
-      "clue": "Часть света, где лежат Франция и Италия",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
-      "cells": [
-        7,
-        49,
-        45,
-        18,
-        44,
-        82
-      ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
-    },
-    {
-      "clue": "Награда лучшему футболисту года",
-      "answer": "ЗОЛОТОЙМЯЧ",
-      "display": "Золотой мяч",
-      "cells": [
-        48,
-        37,
-        23,
-        32,
-        41,
-        74,
-        55,
-        5,
-        24,
-        60
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q166177"
-    },
-    {
-      "clue": "Взаимное соглашение",
-      "answer": "УГОВОР",
-      "display": "уговор",
-      "cells": [
-        77,
-        17,
-        25,
-        56,
-        20,
-        9
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B3%D0%BE%D0%B2%D0%BE%D1%80"
-    },
-    {
-      "clue": "Российский телесериал",
-      "answer": "МОЛОДЕЖКА",
-      "display": "Молодёжка",
-      "cells": [
-        35,
-        72,
-        10,
-        64,
-        13,
-        66,
-        38,
-        19,
-        61
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q16272273"
-    },
-    {
-      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
-      "answer": "ИЗВНЕ",
-      "display": "Извне",
-      "cells": [
-        6,
-        3,
-        42,
-        12,
-        43
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
-    },
-    {
-      "clue": "Пища, пропитание",
-      "answer": "ЕДА",
-      "display": "еда",
-      "cells": [
-        50,
-        51,
-        80
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L108310"
-    },
-    {
-      "clue": "Химический элемент с порядковым номером 34",
-      "answer": "СЕЛЕН",
-      "display": "Селен",
-      "cells": [
-        14,
-        30,
-        58,
-        39,
-        53
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q876"
-    },
-    {
-      "clue": "Вид примитивных млекопитающих",
-      "answer": "УТКОНОС",
-      "display": "Утконос",
-      "cells": [
-        4,
         26,
-        15,
-        34,
-        63,
-        22,
+        10,
+        42,
         70
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q15343"
+      "clue_url": "https://www.wikidata.org/wiki/Q21196"
     },
     {
-      "clue": "Государство в Юго-Западной Азии",
-      "answer": "ИРАН",
-      "display": "Иран",
+      "clue": "Английский рок-музыкант",
+      "answer": "ОЗЗИОСБОРН",
+      "display": "Оззи Осборн",
       "cells": [
-        54,
-        78,
-        76,
-        36
+        29,
+        45,
+        35,
+        18,
+        65,
+        68,
+        51,
+        44,
+        64,
+        47
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q794"
+      "clue_url": "https://www.wikidata.org/wiki/Q133151"
     },
     {
-      "clue": "Одежда на ноги, с раздельными ногами",
-      "answer": "БРЮКИ",
-      "display": "брюки",
+      "clue": "Единица языка",
+      "answer": "СЛОВО",
+      "display": "слово",
       "cells": [
-        65,
-        21,
-        59,
-        71,
-        47
+        57,
+        11,
+        60,
+        39,
+        54
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L93692"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L448253"
     },
     {
-      "clue": "Отсутствие знаний, необразованность",
-      "answer": "НЕВЕЖЕСТВО",
-      "display": "невежество",
+      "clue": "Государство в Юго-Восточной Азии",
+      "answer": "ЛАОС",
+      "display": "Лаос",
       "cells": [
-        31,
+        37,
+        15,
+        49,
+        21
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q819"
+    },
+    {
+      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
+      "answer": "ЕГИПЕТ",
+      "display": "Египет",
+      "cells": [
         52,
-        33,
-        79,
-        29,
-        68,
-        40,
-        81,
-        69,
-        16
+        36,
+        28,
+        63,
+        9,
+        69
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q79"
+    },
+    {
+      "clue": "Тот, кто связан с кем-либо дружбой",
+      "answer": "ДРУГ",
+      "display": "друг",
+      "cells": [
+        30,
+        55,
+        56,
+        48
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1414230"
+    },
+    {
+      "clue": "Ни один человек, ни одно существо",
+      "answer": "НИКТО",
+      "display": "Никто",
+      "cells": [
+        7,
+        20,
+        16,
+        66,
+        12
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B5%D0%B2%D0%B5%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%BE"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B8%D0%BA%D1%82%D0%BE"
+    },
+    {
+      "clue": "Монотеистическая авраамическая религия",
+      "answer": "ИСЛАМ",
+      "display": "Ислам",
+      "cells": [
+        32,
+        58,
+        4,
+        23,
+        33
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q432"
     },
     {
       "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
       "answer": "ЕЛКА",
       "display": "Ёлка",
       "cells": [
-        2,
         67,
-        57,
-        28
+        43,
+        59,
+        14
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%91%D0%BB%D0%BA%D0%B0"
+    },
+    {
+      "clue": "Семейство млекопитающих",
+      "answer": "СЛОНЫ",
+      "display": "Слоны",
+      "cells": [
+        3,
+        53,
+        62,
+        31,
+        41
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q2372824"
+    },
+    {
+      "clue": "В древнегреческой мифологии имя нескольких персонажей",
+      "answer": "ЛИН",
+      "display": "Лин",
+      "cells": [
+        27,
+        8,
+        40
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q30315253"
+    },
+    {
+      "clue": "Реакция, вызванная на запрос",
+      "answer": "ОТВЕТ",
+      "display": "ответ",
+      "cells": [
+        2,
+        22,
+        13,
+        5,
+        25
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L138713"
+    },
+    {
+      "clue": "Таксономический ранг",
+      "answer": "ВИД",
+      "display": "вид",
+      "cells": [
+        50,
+        34,
+        6
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L95905"
+    },
+    {
+      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
+      "answer": "АВГУСТ",
+      "display": "Август",
+      "cells": [
+        38,
+        19,
+        61,
+        46,
+        24,
+        17
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q122"
     }
   ]
 }

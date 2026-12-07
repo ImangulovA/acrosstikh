@@ -1,202 +1,235 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-29",
-  "title": "Знаете ли вы 29",
+  "id": "dyk-30",
+  "title": "Знаете ли вы 30",
   "date": null,
-  "fact": "Пегасы и драконы летают в сказочных небесах, а пегас-драконы — плавают у морского дна.",
-  "key": "Пегас-дракон",
+  "fact": "Рукоприкладчик — не только тот, кто распускает руки, но и тот, кто расписывается за других.",
+  "key": "Рукоприкладчик",
   "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Пегас-дракон",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D0%B3%D0%B0%D1%81-%D0%B4%D1%80%D0%B0%D0%BA%D0%BE%D0%BD"
+    "title": "Википедия: Рукоприкладчик",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D1%87%D0%B8%D0%BA"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-05#23%E2%80%9426_%D0%BC%D0%B0%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-05#20%E2%80%9423_%D0%BC%D0%B0%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 14.6,
-    "ui_lab_id": "dyk-26"
+    "subject_pv_monthly": 172,
+    "ui_lab_id": "dyk-27"
   },
   "clues": [
     {
-      "clue": "Скрытое препятствие; незаметная неприятная особенность чего-либо",
-      "answer": "ПОДВОХ",
-      "display": "подвох",
+      "clue": "Химический элемент с атомным номером 80",
+      "answer": "РТУТЬ",
+      "display": "Ртуть",
       "cells": [
-        51,
-        64,
-        44,
-        21,
-        66,
-        30
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B2%D0%BE%D1%85"
-    },
-    {
-      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
-      "answer": "ЕГИПЕТ",
-      "display": "Египет",
-      "cells": [
-        16,
-        3,
-        7,
-        1,
-        34,
-        57
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q79"
-    },
-    {
-      "clue": "Небольшая ядовитая змея",
-      "answer": "ГАДЮКА",
-      "display": "гадюка",
-      "cells": [
-        41,
-        4,
-        67,
-        56,
-        11,
-        55
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B3%D0%B0%D0%B4%D1%8E%D0%BA%D0%B0"
-    },
-    {
-      "clue": "Крепкий алкогольный напиток, приготовленный с использованием полыни или мяты",
-      "answer": "АБСЕНТ",
-      "display": "Абсент",
-      "cells": [
-        53,
-        33,
-        5,
-        32,
-        13,
+        68,
+        17,
+        2,
+        23,
         20
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q170210"
+      "clue_url": "https://www.wikidata.org/wiki/Q925"
     },
     {
-      "clue": "Сфера, связанная с продолжением рода",
-      "answer": "СЕКС",
-      "display": "секс",
+      "clue": "Выделенная по времени часть учебного процесса",
+      "answer": "УРОК",
+      "display": "урок",
       "cells": [
-        22,
-        2,
-        47,
-        62
+        69,
+        39,
+        51,
+        35
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L161731"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L173481"
     },
     {
-      "clue": "Песчаный холм",
-      "answer": "ДЮНА",
-      "display": "Дюна",
+      "clue": "Непарный половой орган у самок млекопитающих",
+      "answer": "КЛИТОР",
+      "display": "Клитор",
+      "cells": [
+        14,
+        19,
+        71,
+        50,
+        47,
+        29
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q873072"
+    },
+    {
+      "clue": "Мужское имя древнегерманского происхождения",
+      "answer": "ОСКАР",
+      "display": "Оскар",
+      "cells": [
+        4,
+        34,
+        41,
+        30,
+        6
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%81%D0%BA%D0%B0%D1%80"
+    },
+    {
+      "clue": "Стиль американской графики середины XX века",
+      "answer": "ПИНАП",
+      "display": "Пинап",
+      "cells": [
+        32,
+        45,
+        15,
+        60,
+        5
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q151092"
+    },
+    {
+      "clue": "Восточнославянский народ, самый многочисленный в России и Европе",
+      "answer": "РУССКИЕ",
+      "display": "Русские",
+      "cells": [
+        1,
+        33,
+        31,
+        63,
+        21,
+        42,
+        37
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q49542"
+    },
+    {
+      "clue": "Разновидности атомов химического элемента",
+      "answer": "ИЗОТОПЫ",
+      "display": "Изотопы",
+      "cells": [
+        7,
+        65,
+        28,
+        27,
+        44,
+        55,
+        58
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q25276"
+    },
+    {
+      "clue": "Млекопитающее семейства дельфинов",
+      "answer": "КОСАТКА",
+      "display": "Косатка",
       "cells": [
         8,
-        19,
-        49,
-        18
+        22,
+        57,
+        36,
+        48,
+        3,
+        53
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q25391"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L120086"
     },
     {
-      "clue": "Русский боярский род, затем царская и императорская династия",
-      "answer": "РОМАНОВЫ",
-      "display": "Романовы",
+      "clue": "Воинское подразделение в Древней Греции, содержавшее от 100 до 1000 человек",
+      "answer": "ЛОХ",
+      "display": "Лох",
       "cells": [
         9,
-        12,
-        59,
-        38,
-        31,
-        48,
-        54,
-        14
+        18,
+        72
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q112707"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L184008"
     },
     {
-      "clue": "Повесть Александра Грина",
-      "answer": "АЛЫЕПАРУСА",
-      "display": "Алые паруса",
+      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
+      "answer": "АВГУСТ",
+      "display": "Август",
       "cells": [
-        24,
-        52,
-        29,
-        40,
-        39,
         10,
+        59,
+        70,
+        40,
+        54,
+        25
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q122"
+    },
+    {
+      "clue": "Одно из названий личинок и куколок пчёл; расплод",
+      "answer": "ДЕТКА",
+      "display": "детка",
+      "cells": [
+        11,
         61,
-        58,
-        35,
-        42
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1277317"
-    },
-    {
-      "clue": "Государство в Центральной Азии",
-      "answer": "КЫРГЫЗСТАН",
-      "display": "Кыргызстан",
-      "cells": [
-        23,
-        50,
-        45,
-        65,
-        6,
-        25,
-        43,
-        17,
         46,
-        28
+        49,
+        66
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B5%D1%82%D0%BA%D0%B0"
+    },
+    {
+      "clue": "Класс мифологических персонажей",
+      "answer": "ЧЕРТ",
+      "display": "чёрт",
+      "cells": [
+        12,
+        16,
+        52,
+        62
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q813"
+      "clue_url": "https://www.wikidata.org/wiki/Q2497303"
     },
     {
-      "clue": "Ячея сети",
-      "answer": "ОЧКО",
-      "display": "Очко",
+      "clue": "Страна в Южной Азии",
+      "answer": "ИНДИЯ",
+      "display": "Индия",
       "cells": [
-        60,
-        27,
-        63,
-        26
+        13,
+        43,
+        67,
+        56,
+        64
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%87%D0%BA%D0%BE"
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q668"
     },
     {
-      "clue": "Беззастенчивый, грубо бесцеремонный человек",
-      "answer": "НАХАЛ",
-      "display": "нахал",
+      "clue": "Самец кошки",
+      "answer": "КОТ",
+      "display": "кот",
       "cells": [
-        68,
-        69,
-        37,
-        36,
-        15
+        26,
+        24,
+        38
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D1%85%D0%B0%D0%BB"
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L31687"
     }
   ]
 }
