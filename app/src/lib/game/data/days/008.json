@@ -19,7 +19,7 @@
   },
   "clues": [
     {
-      "clue": "К рол -- свёрток цилиндрической формы",
+      "clue": "Свёрток цилиндрической формы",
       "answer": "РОЛИК",
       "display": "ролик",
       "cells": [
@@ -31,7 +31,8 @@
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D0%BB%D0%B8%D0%BA"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D0%BB%D0%B8%D0%BA",
+      "clue_prev": "К рол -- свёрток цилиндрической формы"
     },
     {
       "clue": "Часть стратосферы",
@@ -71,7 +72,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D1%86%D1%8B%D1%80%D0%B8"
     },
     {
-      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
+      "clue": "американский научно-фантастический телесериал, созданный Джоном Гриффином",
       "answer": "ИЗВНЕ",
       "display": "Извне",
       "cells": [
@@ -83,10 +84,11 @@
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5",
+      "clue_prev": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо"
     },
     {
-      "clue": "Объединение людей по интересам",
+      "clue": "\"Джентльменов\", \"Юных техников\", или \"РНБ, где курят жирный член\"",
       "answer": "КЛУБ",
       "display": "клуб",
       "cells": [
@@ -97,7 +99,8 @@
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1414227"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1414227",
+      "clue_prev": "Объединение людей по интересам"
     },
     {
       "clue": "Российский интернет-сервис объявлений",
@@ -148,7 +151,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q1420414"
     },
     {
-      "clue": "Жаргонный синоним слов «парень», «юноша», «мужчина» в молодёжном сленге",
+      "clue": "\"Где моя тачка, ...?\"",
       "answer": "ЧУВАК",
       "display": "чувак",
       "cells": [
@@ -160,7 +163,8 @@
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q117560305"
+      "clue_url": "https://www.wikidata.org/wiki/Q117560305",
+      "clue_prev": "Жаргонный синоним слов «парень», «юноша», «мужчина» в молодёжном сленге"
     },
     {
       "clue": "Американская фигуристка",
@@ -180,7 +184,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q55356854"
     },
     {
-      "clue": "Ни один человек, ни одно существо",
+      "clue": "Одиссей, также известный как...",
       "answer": "НИКТО",
       "display": "Никто",
       "cells": [
@@ -192,7 +196,8 @@
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B8%D0%BA%D1%82%D0%BE"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B8%D0%BA%D1%82%D0%BE",
+      "clue_prev": "Ни один человек, ни одно существо"
     },
     {
       "clue": "Сооружение для разведения пчёл",

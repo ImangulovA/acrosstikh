@@ -72,7 +72,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L124577"
     },
     {
-      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
+      "clue": "Куда хотел поехать несовершеннолетний мальчик из мема?",
       "answer": "ЕГИПЕТ",
       "display": "Египет",
       "cells": [
@@ -85,10 +85,11 @@
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q79"
+      "clue_url": "https://www.wikidata.org/wiki/Q79",
+      "clue_prev": "Государство в Северной Африке и на Синайском полуострове Азии"
     },
     {
-      "clue": "Командный игровой вид спорта с мячом",
+      "clue": "Командный игровой вид спорта с мячом (НЕТ, не футбол!)",
       "answer": "НЕТБОЛ",
       "display": "Нетбол",
       "cells": [
@@ -101,7 +102,8 @@
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q231200"
+      "clue_url": "https://www.wikidata.org/wiki/Q231200",
+      "clue_prev": "Командный игровой вид спорта с мячом"
     },
     {
       "clue": "Дурак, болван, простофиля",
@@ -194,7 +196,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BC%D1%8B%D1%81%D0%BB%20%D0%B6%D0%B8%D0%B7%D0%BD%D0%B8"
     },
     {
-      "clue": "Тёплая, преимущественно женская обувь, обычно на меху",
+      "clue": "Тёплые в песне группы Flёur",
       "answer": "КОТЫ",
       "display": "коты",
       "cells": [
@@ -205,7 +207,8 @@
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BE%D1%82%D1%8B"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BE%D1%82%D1%8B",
+      "clue_prev": "Тёплая, преимущественно женская обувь, обычно на меху"
     }
   ]
 }

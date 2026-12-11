@@ -63,7 +63,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q205762"
     },
     {
-      "clue": "Российская певица",
+      "clue": "Девочка, которую в клипе домогался Сергей Маковецкий",
       "answer": "АЛСУ",
       "display": "Алсу",
       "cells": [
@@ -74,7 +74,8 @@
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q270951"
+      "clue_url": "https://www.wikidata.org/wiki/Q270951",
+      "clue_prev": "Российская певица"
     },
     {
       "clue": "Сильное недомогание, болезнь",
@@ -106,7 +107,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D1%8E%D1%80%D1%8F"
     },
     {
-      "clue": "Любой физический процесс, передающий информацию",
+      "clue": "Передача информации или мессенджер, где секретничал с коллегами Джей Ди Вэнс",
       "answer": "СИГНАЛ",
       "display": "сигнал",
       "cells": [
@@ -119,7 +120,8 @@
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L162476"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L162476",
+      "clue_prev": "Любой физический процесс, передающий информацию"
     },
     {
       "clue": "Славянский и балтский кислый напиток",
@@ -210,7 +212,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q241"
     },
     {
-      "clue": "Восклицание во время кавказского танца",
+      "clue": "Фильм с мальчиком-банананом",
       "answer": "АССА",
       "display": "Асса",
       "cells": [
@@ -221,7 +223,8 @@
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D1%81%D1%81%D0%B0"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D1%81%D1%81%D0%B0",
+      "clue_prev": "Восклицание во время кавказского танца"
     }
   ]
 }
