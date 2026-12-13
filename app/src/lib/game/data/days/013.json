@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Фамилия",
+      "clue": "\"Врачей\" или \"наше, правое\"",
       "answer": "ДЕЛО",
       "display": "дело",
       "cells": [
@@ -30,9 +30,8 @@
         3,
         47
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B5%D0%BB%D0%BE"
+      "clue_src": "owner",
+      "clue_prev": "Фамилия"
     },
     {
       "clue": "Протяжный, громкий и напряжённый крик животного",
@@ -48,7 +47,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D1%91%D0%B2"
     },
     {
-      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "clue": "Синдзи, тебе снова нужно написать название ЭТОГО сериала.",
       "answer": "ЕВАНГЕЛИОН",
       "display": "Евангелион",
       "cells": [
@@ -63,12 +62,11 @@
         8,
         55
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q662"
+      "clue_src": "owner",
+      "clue_prev": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн"
     },
     {
-      "clue": "Посёлок городского типа на Украине",
+      "clue": "Город, который чаще всего страдает от ответных санкций России против стран НАТО",
       "answer": "ВОРОНЕЖ",
       "display": "Воронеж",
       "cells": [
@@ -80,12 +78,11 @@
         61,
         19
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6"
+      "clue_src": "owner",
+      "clue_prev": "Посёлок городского типа на Украине"
     },
     {
-      "clue": "Химическое соединение",
+      "clue": "Лекарство из группы нестероидных противовоспалительных средств",
       "answer": "НИМЕСУЛИД",
       "display": "Нимесулид",
       "cells": [
@@ -99,12 +96,11 @@
         64,
         58
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q20994"
+      "clue_src": "owner",
+      "clue_prev": "Химическое соединение"
     },
     {
-      "clue": "Мужское имя, латинского происхождения, производное от Юлий",
+      "clue": "Имя автора \"17 мгновений весны\"",
       "answer": "ЮЛИАН",
       "display": "Юлиан",
       "cells": [
@@ -114,12 +110,11 @@
         2,
         33
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q83693209"
+      "clue_src": "owner",
+      "clue_prev": "Мужское имя, латинского происхождения, производное от Юлий"
     },
     {
-      "clue": "Пятая от Солнца и первая по размеру планета Солнечной системы, газовый гигант",
+      "clue": "Пятая планета",
       "answer": "ЮПИТЕР",
       "display": "Юпитер",
       "cells": [
@@ -130,9 +125,8 @@
         70,
         17
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q319"
+      "clue_src": "owner",
+      "clue_prev": "Пятая от Солнца и первая по размеру планета Солнечной системы, газовый гигант"
     },
     {
       "clue": "Город на Украине",
@@ -152,7 +146,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%BB%D1%82%D0%B0%D0%B2%D0%B0"
     },
     {
-      "clue": "Американский кинорежиссёр, продюсер, мультипликатор и писатель",
+      "clue": "\"Битлджус\" и \"Труп невесты\" снял",
       "answer": "ТИМБЕРТОН",
       "display": "Тим Бёртон",
       "cells": [
@@ -166,12 +160,11 @@
         60,
         15
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q56008"
+      "clue_src": "owner",
+      "clue_prev": "Американский кинорежиссёр, продюсер, мультипликатор и писатель"
     },
     {
-      "clue": "Лекарство Пилюлькина",
+      "clue": "Лекарство, из которого делают сеточку (в более редком написании)",
       "answer": "ИОД",
       "display": "Иод",
       "cells": [
@@ -179,12 +172,11 @@
         13,
         29
       ],
-      "clue_src": "crossword:sinonim.org",
-      "clue_prev": "Химический элемент с порядковым номером 53",
-      "clue_url": "https://sinonim.org/sc/14080/3"
+      "clue_src": "owner",
+      "clue_prev": "Лекарство Пилюлькина"
     },
     {
-      "clue": "Что-либо прекрасное, радующее взор",
+      "clue": "Плод любви пестика и тычинки",
       "answer": "ЦВЕТОК",
       "display": "цветок",
       "cells": [
@@ -195,12 +187,11 @@
         10,
         24
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%BA"
+      "clue_src": "owner",
+      "clue_prev": "Что-либо прекрасное, радующее взор"
     },
     {
-      "clue": "Удача в достижении какой-либо цели",
+      "clue": "У блогеров-инфомошенников ОН обычно \"успешный\"",
       "answer": "УСПЕХ",
       "display": "успех",
       "cells": [
@@ -210,9 +201,8 @@
         31,
         42
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D1%81%D0%BF%D0%B5%D1%85"
+      "clue_src": "owner",
+      "clue_prev": "Удача в достижении какой-либо цели"
     }
   ]
 }

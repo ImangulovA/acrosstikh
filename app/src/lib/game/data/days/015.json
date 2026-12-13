@@ -58,7 +58,7 @@
       "clue_url": "https://sinonim.org/sc/12760/2"
     },
     {
-      "clue": "Американская певица, автор песен, актриса и активистка",
+      "clue": "Певица, в успех которой настолько не верили её одноклассники, что сделали группу в Фейсбуке",
       "answer": "ЛЕДИГАГА",
       "display": "Леди Гага",
       "cells": [
@@ -71,12 +71,11 @@
         76,
         36
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q19848"
+      "clue_src": "owner",
+      "clue_prev": "Американская певица, автор песен, актриса и активистка"
     },
     {
-      "clue": "Первый, ранний момент или период существования чего-либо",
+      "clue": "произведение, в котором волчок не закончил вращение",
       "answer": "НАЧАЛО",
       "display": "начало",
       "cells": [
@@ -87,12 +86,11 @@
         38,
         2
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L131944"
+      "clue_src": "owner",
+      "clue_prev": "Первый, ранний момент или период существования чего-либо"
     },
     {
-      "clue": "Блюдо, которое во Франции называют русским салатом",
+      "clue": "Лоуренс, содержащий в себе говяжий язык",
       "answer": "ОЛИВЬЕ",
       "display": "Оливье",
       "cells": [
@@ -103,12 +101,11 @@
         73,
         44
       ],
-      "clue_src": "crossword:sinonim.org",
-      "clue_prev": "Закусочный салат в русской кухне",
-      "clue_url": "https://sinonim.org/sc/11858/67"
+      "clue_src": "owner",
+      "clue_prev": "Блюдо, которое во Франции называют русским салатом"
     },
     {
-      "clue": "Американский актёр",
+      "clue": "Безумный Макс",
       "answer": "МЕЛГИБСОН",
       "display": "Мел Гибсон",
       "cells": [
@@ -122,9 +119,8 @@
         5,
         74
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q42229"
+      "clue_src": "owner",
+      "clue_prev": "Американский актёр"
     },
     {
       "clue": "Родина Сфинкса",
@@ -159,7 +155,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%BE%D1%80%D0%BF%D0%B5%D0%B4%D0%BE"
     },
     {
-      "clue": "Физическая величина",
+      "clue": "Физическая величина, которую чаще всего требуют найти родители, пока ты лежишь на диване",
       "answer": "РАБОТА",
       "display": "работа",
       "cells": [
@@ -170,9 +166,8 @@
         26,
         20
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L154601"
+      "clue_src": "owner",
+      "clue_prev": "Физическая величина"
     },
     {
       "clue": "Пространство за чертой игрового поля",
@@ -188,7 +183,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L88847"
     },
     {
-      "clue": "Род цветковых растений",
+      "clue": "Возлюбленная арабского босяка, которую он позже вызвал на ковёр",
       "answer": "ЖАСМИН",
       "display": "Жасмин",
       "cells": [
@@ -199,12 +194,11 @@
         81,
         4
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q82014"
+      "clue_src": "owner",
+      "clue_prev": "Род цветковых растений"
     },
     {
-      "clue": "Объект в форме обода, круга, с пустым пространством внутри линии круга",
+      "clue": "Одно, чтоб править всеми",
       "answer": "КОЛЬЦО",
       "display": "кольцо",
       "cells": [
@@ -215,12 +209,11 @@
         69,
         61
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BE%D0%BB%D1%8C%D1%86%D0%BE"
+      "clue_src": "owner",
+      "clue_prev": "Объект в форме обода, круга, с пустым пространством внутри линии круга"
     },
     {
-      "clue": "Город в России, столица Республики Башкортостан",
+      "clue": "Три шурупа",
       "answer": "УФА",
       "display": "Уфа",
       "cells": [
@@ -228,9 +221,8 @@
         67,
         63
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q911"
+      "clue_src": "owner",
+      "clue_prev": "Город в России, столица Республики Башкортостан"
     }
   ]
 }

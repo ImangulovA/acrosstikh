@@ -37,7 +37,7 @@
       "clue_url": "https://sinonim.org/sc/11858/74"
     },
     {
-      "clue": "Персонажи древнегреческой мифологии",
+      "clue": "Персонажи древнегреческой мифологии, из которых проводница может взять кипятка",
       "answer": "ТИТАНЫ",
       "display": "Титаны",
       "cells": [
@@ -48,9 +48,8 @@
         39,
         50
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q45713"
+      "clue_src": "owner",
+      "clue_prev": "Персонажи древнегреческой мифологии"
     },
     {
       "clue": "Взаимная зависимость или механическая соединённость каких-либо объектов",
@@ -68,7 +67,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B2%D1%8F%D0%B7%D1%8C"
     },
     {
-      "clue": "Американский актёр, продюсер и рэпер",
+      "clue": "Тот из \"Подводной братвы\", кто дал Крису Року леща",
       "answer": "УИЛЛСМИТ",
       "display": "Уилл Смит",
       "cells": [
@@ -81,9 +80,8 @@
         13,
         20
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q40096"
+      "clue_src": "owner",
+      "clue_prev": "Американский актёр, продюсер и рэпер"
     },
     {
       "clue": "Религиозно-этическое общественное течение в России",
@@ -121,7 +119,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q39420"
     },
     {
-      "clue": "Река в Тверской области России, левый приток Волги",
+      "clue": "Река в Тверской области России, 10000 или анаграмма родительницы",
       "answer": "ТЬМА",
       "display": "Тьма",
       "cells": [
@@ -130,9 +128,8 @@
         41,
         32
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D1%8C%D0%BC%D0%B0"
+      "clue_src": "owner",
+      "clue_prev": "Река в Тверской области России, левый приток Волги"
     },
     {
       "clue": "Персонаж славянской мифологии и демонологии, колдун",
@@ -182,7 +179,7 @@
       "clue_prev": "Государство в Северной Африке и на Синайском полуострове Азии"
     },
     {
-      "clue": "Отпрыск мужского пола",
+      "clue": "Кто звонил Михал Палычу Терентьеву?",
       "answer": "СЫНОК",
       "display": "сынок",
       "cells": [
@@ -192,9 +189,8 @@
         10,
         54
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L168238"
+      "clue_src": "owner",
+      "clue_prev": "Отпрыск мужского пола"
     },
     {
       "clue": "Дворянский титул",
@@ -224,7 +220,7 @@
       "clue_url": "https://сканворд.рф/dictionary/еда"
     },
     {
-      "clue": "Ирако-британская архитектор и дизайнер",
+      "clue": "Первая женщина, получившая Притцкеровскую премию",
       "answer": "ЗАХАХАДИД",
       "display": "Заха Хадид",
       "cells": [
@@ -238,9 +234,8 @@
         69,
         38
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q47780"
+      "clue_src": "owner",
+      "clue_prev": "Ирако-британская архитектор и дизайнер"
     }
   ]
 }

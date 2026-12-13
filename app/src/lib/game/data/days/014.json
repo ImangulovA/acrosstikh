@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Отдельное движение в серии однородных действий, часть более сложного действия",
+      "clue": "пищи, удар или roger that",
       "answer": "ПРИЕМ",
       "display": "приём",
       "cells": [
@@ -31,9 +31,8 @@
         11,
         87
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D1%91%D0%BC"
+      "clue_src": "owner",
+      "clue_prev": "Отдельное движение в серии однородных действий, часть более сложного действия"
     },
     {
       "clue": "Государство на Аравийском полуострове",
@@ -50,7 +49,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q842"
     },
     {
-      "clue": "Американский телесериал",
+      "clue": "Недавно восставший серийный сериальный убийца",
       "answer": "ДЕКСТЕР",
       "display": "Декстер",
       "cells": [
@@ -62,9 +61,8 @@
         70,
         3
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q23577"
+      "clue_src": "owner",
+      "clue_prev": "Американский телесериал"
     },
     {
       "clue": "Богатырь русского народного эпоса",
@@ -106,7 +104,7 @@
       "clue_prev": "Часть света, где лежат Франция и Италия"
     },
     {
-      "clue": "Намерение, предположение",
+      "clue": "нужен для построения моста или свадьбы с богатеем",
       "answer": "РАСЧЕТ",
       "display": "расчёт",
       "cells": [
@@ -117,12 +115,11 @@
         22,
         13
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82"
+      "clue_src": "owner",
+      "clue_prev": "Намерение, предположение"
     },
     {
-      "clue": "Сериал 2022 года",
+      "clue": "телесериал Сарика Андреасяна, где Павел Прилучный играет сутенёра",
       "answer": "ЖИЗНЬПОВЫЗОВУ",
       "display": "Жизнь по вызову",
       "cells": [
@@ -140,12 +137,11 @@
         26,
         48
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q114953709"
+      "clue_src": "owner",
+      "clue_prev": "Сериал 2022 года"
     },
     {
-      "clue": "Штат США",
+      "clue": "Куртка, которая когда-то стоила 7.2 миллиона долларов",
       "answer": "АЛЯСКА",
       "display": "Аляска",
       "cells": [
@@ -156,9 +152,8 @@
         43,
         44
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q797"
+      "clue_src": "owner",
+      "clue_prev": "Штат США"
     },
     {
       "clue": "То, что придумано, порождено воображением",

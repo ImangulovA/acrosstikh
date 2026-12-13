@@ -168,7 +168,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q152401"
     },
     {
-      "clue": "Химический элемент с порядковым номером 18",
+      "clue": "\"Химический элемент, напоминающий о Ясоне\"",
       "answer": "АРГОН",
       "display": "Аргон",
       "cells": [
@@ -178,9 +178,8 @@
         54,
         62
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q696"
+      "clue_src": "owner",
+      "clue_prev": "Химический элемент с порядковым номером 18"
     },
     {
       "clue": "Описание жизни и навыков для устройства на работу",

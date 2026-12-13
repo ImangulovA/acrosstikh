@@ -40,7 +40,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D0%B4%D0%B0%D1%82%D1%8C"
     },
     {
-      "clue": "Степень больного слабоумием",
+      "clue": "Например, допустил потерю дорогостоящего обмундирования",
       "answer": "ИДИОТ",
       "display": "идиот",
       "cells": [
@@ -50,12 +50,11 @@
         15,
         31
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L111852"
+      "clue_src": "owner",
+      "clue_prev": "Степень больного слабоумием"
     },
     {
-      "clue": "Американский сериал Apple TV",
+      "clue": "Сериал этого года про мэра небольшого городка, который не верит в мистику",
       "answer": "БУХТАВДОВ",
       "display": "Бухта вдов",
       "cells": [
@@ -69,12 +68,11 @@
         35,
         2
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q136498700"
+      "clue_src": "owner",
+      "clue_prev": "Американский сериал Apple TV"
     },
     {
-      "clue": "Почётный титул для женщин",
+      "clue": "\"...и Бродяга\"",
       "answer": "ЛЕДИ",
       "display": "леди",
       "cells": [
@@ -83,9 +81,8 @@
         23,
         40
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L122732"
+      "clue_src": "owner",
+      "clue_prev": "Почётный титул для женщин"
     },
     {
       "clue": "Крупное хищное млекопитающее семейства кошачьих",
@@ -118,7 +115,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L138657"
     },
     {
-      "clue": "Вид спорта, объединяющий плавание, велогонки и бег",
+      "clue": "\"Железный человек\" — это своеобразный ОН",
       "answer": "ТРИАТЛОН",
       "display": "Триатлон",
       "cells": [
@@ -131,12 +128,11 @@
         30,
         49
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q10980"
+      "clue_src": "owner",
+      "clue_prev": "Вид спорта, объединяющий плавание, велогонки и бег"
     },
     {
-      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "clue": "Сериал, который заканчивается Congratulations!",
       "answer": "ЕВАНГЕЛИОН",
       "display": "Евангелион",
       "cells": [
@@ -151,12 +147,11 @@
         22,
         43
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q662"
+      "clue_src": "owner",
+      "clue_prev": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн"
     },
     {
-      "clue": "Остров в Карибском море, составная часть Королевства Нидерландов",
+      "clue": "Голубой остров в Карибском море",
       "answer": "КЮРАСАО",
       "display": "Кюрасао",
       "cells": [
@@ -168,12 +163,11 @@
         38,
         7
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q25279"
+      "clue_src": "owner",
+      "clue_prev": "Остров в Карибском море, составная часть Королевства Нидерландов"
     },
     {
-      "clue": "Организатор соревнований по футболу в Европе",
+      "clue": "\"амень-ожницы-умага\", или организатор соревнований по футболу в Европе",
       "answer": "УЕФА",
       "display": "УЕФА",
       "cells": [
@@ -182,9 +176,8 @@
         11,
         44
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q35572"
+      "clue_src": "owner",
+      "clue_prev": "Организатор соревнований по футболу в Европе"
     }
   ]
 }

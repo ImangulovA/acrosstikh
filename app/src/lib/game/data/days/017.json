@@ -50,7 +50,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BD%D0%BD%D0%B0"
     },
     {
-      "clue": "Система электронной наличности и используемая ей валютная единица",
+      "clue": "система криптовалюты (в более просторечном написании)",
       "answer": "БИТКОЙН",
       "display": "Биткойн",
       "cells": [
@@ -62,12 +62,11 @@
         16,
         71
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q131723"
+      "clue_src": "owner",
+      "clue_prev": "Система электронной наличности и используемая ей валютная единица"
     },
     {
-      "clue": "Американский мультсериал",
+      "clue": "Мультсериал, в первой серии которого дедушка заставляет подростка заниматься контрабандой в своей заднице",
       "answer": "РИКИМОРТИ",
       "display": "Рик и Морти",
       "cells": [
@@ -81,12 +80,11 @@
         63,
         61
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q15659308"
+      "clue_src": "owner",
+      "clue_prev": "Американский мультсериал"
     },
     {
-      "clue": "Российский телесериал",
+      "clue": "не-синьоры, или Черноус и Романенко",
       "answer": "ИНТЕРНЫ",
       "display": "Интерны",
       "cells": [
@@ -98,9 +96,8 @@
         14,
         72
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1668081"
+      "clue_src": "owner",
+      "clue_prev": "Российский телесериал"
     },
     {
       "clue": "Лесная любительница украшений",
@@ -117,7 +114,7 @@
       "clue_url": "https://сканворд.рф/dictionary/ёлка"
     },
     {
-      "clue": "Посёлок в Ванинском районе Хабаровского края России",
+      "clue": "Привет светлого мая",
       "answer": "ЛАНДЫШИ",
       "display": "Ландыши",
       "cells": [
@@ -129,9 +126,8 @@
         13,
         37
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%D1%88%D0%B8"
+      "clue_src": "owner",
+      "clue_prev": "Посёлок в Ванинском районе Хабаровского края России"
     },
     {
       "clue": "Обстоятельство, дело",
@@ -182,7 +178,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q38404"
     },
     {
-      "clue": "Сука",
+      "clue": "\"Крашеная\", например",
       "answer": "СУЧКА",
       "display": "сучка",
       "cells": [
@@ -192,9 +188,8 @@
         44,
         4
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L168037"
+      "clue_src": "owner",
+      "clue_prev": "Сука"
     },
     {
       "clue": "Вздор, чепуха, нелепость",
