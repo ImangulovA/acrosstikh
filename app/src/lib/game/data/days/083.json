@@ -72,7 +72,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L136888"
     },
     {
-      "clue": "Город в России, столица Республики Марий Эл",
+      "clue": "Город, чьё название с марийского переводится как «Красный город»",
       "answer": "ЙОШКАРОЛА",
       "display": "Йошкар-Ола",
       "cells": [
@@ -86,9 +86,9 @@
         9,
         45
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q5449"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Город в России, столица Республики Марий Эл",
+      "clue_url": "https://ru.wikipedia.org/wiki/Йошкар-Ола"
     },
     {
       "clue": "Русская фамилия",
@@ -143,7 +143,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q39315"
     },
     {
-      "clue": "Председатель совета директоров Apple",
+      "clue": "Уроженец Мобила (Алабама), пришедший в Apple в 1998 году",
       "answer": "ТИМКУК",
       "display": "Тим Кук",
       "cells": [
@@ -154,12 +154,12 @@
         67,
         56
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q265852"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Председатель совета директоров Apple",
+      "clue_url": "https://ru.wikipedia.org/wiki/Кук,_Тим"
     },
     {
-      "clue": "Штат на западе США",
+      "clue": "Штат со столицей Солт-Лейк-Сити",
       "answer": "ЮТА",
       "display": "Юта",
       "cells": [
@@ -167,9 +167,9 @@
         24,
         43
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%8E%D1%82%D0%B0"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Штат на западе США",
+      "clue_url": "https://ru.wikipedia.org/wiki/Юта"
     },
     {
       "clue": "Ребёнок человека или детёныш животного",

@@ -125,7 +125,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1551486"
     },
     {
-      "clue": "Государство в Восточной Азии",
+      "clue": "Поднебесная держава",
       "answer": "КИТАЙ",
       "display": "Китай",
       "cells": [
@@ -135,9 +135,9 @@
         17,
         48
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q148"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Государство в Восточной Азии",
+      "clue_url": "https://sinonim.org/sc/4584/179"
     },
     {
       "clue": "Элемент одежды, надевается на ноги",

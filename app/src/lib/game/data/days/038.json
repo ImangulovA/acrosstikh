@@ -54,7 +54,7 @@
       "clue_url": "https://сканворд.рф/dictionary/абсент"
     },
     {
-      "clue": "Американский актёр",
+      "clue": "Исполнитель роли Уилла Байерса в «Очень странных делах»",
       "answer": "НОАШНАПП",
       "display": "Ноа Шнапп",
       "cells": [
@@ -67,9 +67,9 @@
         51,
         33
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q26926633"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Американский актёр",
+      "clue_url": "https://ru.wikipedia.org/wiki/Шнапп,_Ноа"
     },
     {
       "clue": "Специалист, занимающийся медициной",

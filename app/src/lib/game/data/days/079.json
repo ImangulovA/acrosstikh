@@ -53,7 +53,7 @@
       "clue_url": "https://sinonim.org/sc/256/169"
     },
     {
-      "clue": "Российский электронный хип-хоп-дуэт",
+      "clue": "Дуэт Ильи Барамии и поэтессы из Набережных Челнов",
       "answer": "АИГЕЛ",
       "display": "Аигел",
       "cells": [
@@ -63,9 +63,9 @@
         66,
         12
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q48948631"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Российский электронный хип-хоп-дуэт",
+      "clue_url": "https://ru.wikipedia.org/wiki/Аигел"
     },
     {
       "clue": "Небольшая бочка",
@@ -104,7 +104,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L112603"
     },
     {
-      "clue": "Тяговое транспортное средство",
+      "clue": "\"Тяни-толкай\" в голове поезда",
       "answer": "ЛОКОМОТИВ",
       "display": "Локомотив",
       "cells": [
@@ -118,9 +118,9 @@
         69,
         49
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q93301"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Тяговое транспортное средство",
+      "clue_url": "https://sinonim.org/sc/28535/40"
     },
     {
       "clue": "Человек, не способный к плодотворной деятельности",
@@ -156,7 +156,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D1%8C%D0%BC%D0%B0"
     },
     {
-      "clue": "Основная единица электрического тока в СИ",
+      "clue": "В честь какого физика названа единица измерения силы электрического тока",
       "answer": "АМПЕР",
       "display": "Ампер",
       "cells": [
@@ -166,9 +166,9 @@
         76,
         25
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q25272"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Основная единица электрического тока в СИ",
+      "clue_url": "https://sinonim.org/sc/13132/69"
     },
     {
       "clue": "Атмосферный вихрь с низким давлением в центре",
@@ -206,7 +206,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q42191"
     },
     {
-      "clue": "Островное государство в Восточной Азии",
+      "clue": "Страна восходящего солнца",
       "answer": "ЯПОНИЯ",
       "display": "Япония",
       "cells": [
@@ -217,9 +217,9 @@
         64,
         30
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q17"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Островное государство в Восточной Азии",
+      "clue_url": "https://ru.wikipedia.org/wiki/Япония"
     }
   ]
 }

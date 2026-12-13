@@ -71,7 +71,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L124136"
     },
     {
-      "clue": "Разновидности атомов химического элемента",
+      "clue": "Тритий и дейтерий по своей сути",
       "answer": "ИЗОТОПЫ",
       "display": "Изотопы",
       "cells": [
@@ -83,9 +83,9 @@
         13,
         59
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q25276"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Разновидности атомов химического элемента",
+      "clue_url": "https://sinonim.org/sc/19562/7"
     },
     {
       "clue": "Ноготь человека, обычно большой",
@@ -133,7 +133,7 @@
       "clue_url": "https://sinonim.org/sc/4623/49"
     },
     {
-      "clue": "Послушник в грузинском монастыре",
+      "clue": "Романтическая поэма Лермонтова 1839 года",
       "answer": "МЦЫРИ",
       "display": "Мцыри",
       "cells": [
@@ -143,9 +143,9 @@
         54,
         48
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D1%86%D1%8B%D1%80%D0%B8"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Послушник в грузинском монастыре",
+      "clue_url": "https://ru.wikipedia.org/wiki/Мцыри"
     },
     {
       "clue": "Сказочный Чиполлоне по отношению к Чиполлино",

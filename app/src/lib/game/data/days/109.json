@@ -83,7 +83,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q1815494"
     },
     {
-      "clue": "Рельеф на металлическом листе",
+      "clue": "Кольцевой валик жёсткости на трубе или воздуховоде",
       "answer": "ЗИГ",
       "display": "зиг",
       "cells": [
@@ -91,9 +91,9 @@
         45,
         42
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B8%D0%B3"
+      "clue_src": "crossword:ru.wiktionary.org",
+      "clue_prev": "Рельеф на металлическом листе",
+      "clue_url": "https://ru.wiktionary.org/wiki/зиг"
     },
     {
       "clue": "Вторая супруга короля Англии Генриха VIII, мать королевы Англии Елизаветы I",

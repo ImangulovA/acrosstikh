@@ -58,7 +58,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D1%81%D1%82%D0%B1%D0%B8%D1%84"
     },
     {
-      "clue": "Государство в Центральной Европе",
+      "clue": "Федерация из девяти земель со столицей в Вене",
       "answer": "АВСТРИЯ",
       "display": "Австрия",
       "cells": [
@@ -70,9 +70,9 @@
         24,
         49
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q40"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Государство в Центральной Европе",
+      "clue_url": "https://ru.wikipedia.org/wiki/Австрия"
     },
     {
       "clue": "Собирательное обиходное название растений",
@@ -162,7 +162,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L139576"
     },
     {
-      "clue": "Телесериал Netflix Тима Бёртона",
+      "clue": "Сериал о Семейке Аддамс с Дженной Ортегой",
       "answer": "УЭНЗДЕЙ",
       "display": "Уэнздей",
       "cells": [
@@ -174,9 +174,9 @@
         44,
         36
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q105553568"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Телесериал Netflix Тима Бёртона",
+      "clue_url": "https://ru.wikipedia.org/wiki/Уэнздей"
     },
     {
       "clue": "И поэт. два человека, пара",

@@ -37,7 +37,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q189489"
     },
     {
-      "clue": "Государство на Аравийском полуострове",
+      "clue": "Сосед Йемена, Саудовской Аравии и ОАЭ",
       "answer": "ОМАН",
       "display": "Оман",
       "cells": [
@@ -46,12 +46,12 @@
         26,
         56
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q842"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Государство на Аравийском полуострове",
+      "clue_url": "https://sinonim.org/sc/1614/128"
     },
     {
-      "clue": "Иранский Новый год",
+      "clue": "Первый день иранского календаря",
       "answer": "НАВРУЗ",
       "display": "Навруз",
       "cells": [
@@ -62,12 +62,12 @@
         44,
         43
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q483236"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Иранский Новый год",
+      "clue_url": "https://sinonim.org/sc/77259/26"
     },
     {
-      "clue": "Этноконфессиональная группа арабов в Ливане, Сирии, Иордании и Израиле",
+      "clue": "Община, религия которой в XI веке откололась от исмаилитов (название во мн. ч.)",
       "answer": "ДРУЗЫ",
       "display": "Друзы",
       "cells": [
@@ -77,9 +77,9 @@
         30,
         55
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q163943"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Этноконфессиональная группа арабов в Ливане, Сирии, Иордании и Израиле",
+      "clue_url": "https://ru.wikipedia.org/wiki/Друзы"
     },
     {
       "clue": "Рассказ М. Зощенко",
@@ -172,7 +172,7 @@
       "clue_url": "https://sinonim.org/sc/7206/24"
     },
     {
-      "clue": "Часть суток между вечером и утром",
+      "clue": "Зимой она длиннее",
       "answer": "НОЧЬ",
       "display": "ночь",
       "cells": [
@@ -181,9 +181,9 @@
         45,
         61
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L310766"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Часть суток между вечером и утром",
+      "clue_url": "https://sinonim.org/sc/6013/26"
     },
     {
       "clue": "О чём-либо лёгком, полупрозрачном, опутывающем, покрывающем пеленой",

@@ -67,7 +67,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D0%B0%D0%B9%D0%BA%D0%BB"
     },
     {
-      "clue": "Стиль американской графики середины XX века",
+      "clue": "Жанр, одной из самых знаменитых моделей которого была Бетти Грейбл",
       "answer": "ПИНАП",
       "display": "Пинап",
       "cells": [
@@ -77,12 +77,12 @@
         52,
         27
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q151092"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Стиль американской графики середины XX века",
+      "clue_url": "https://ru.wikipedia.org/wiki/Пинап"
     },
     {
-      "clue": "Американская рождественская комедия 1990 года режиссёра Криса Коламбуса",
+      "clue": "Фильм о Кевине Маккаллистере, которого семья забыла в Чикаго, улетев в Париж",
       "answer": "ОДИНДОМА",
       "display": "Один дома",
       "cells": [
@@ -95,9 +95,9 @@
         24,
         7
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q105031"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Американская рождественская комедия 1990 года режиссёра Криса Коламбуса",
+      "clue_url": "https://ru.wikipedia.org/wiki/Один_дома"
     },
     {
       "clue": "Купюра достоинством в один белорусский рубль",
@@ -117,7 +117,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B9%D1%87%D0%B8%D0%BA"
     },
     {
-      "clue": "Страна на юго-западе Европы",
+      "clue": "Какой стране принадлежат Канарские острова?",
       "answer": "ИСПАНИЯ",
       "display": "Испания",
       "cells": [
@@ -129,9 +129,9 @@
         21,
         14
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q29"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Страна на юго-западе Европы",
+      "clue_url": "https://sinonim.org/sc/21833/26"
     },
     {
       "clue": "Физический объект, предмет",

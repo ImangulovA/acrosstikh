@@ -69,7 +69,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q822"
     },
     {
-      "clue": "Минерал из группы островных силикатов алюминия",
+      "clue": "Какой камень, как полагали древние египтяне, бог Ра наделил своим сиянием",
       "answer": "ТОПАЗ",
       "display": "Топаз",
       "cells": [
@@ -79,12 +79,12 @@
         56,
         60
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q134985"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Минерал из группы островных силикатов алюминия",
+      "clue_url": "https://sinonim.org/sc/60793/61"
     },
     {
-      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "clue": "Культовый японский мультсериал, в котором главные герои, дети, управляли огромными человекоподобными роботами",
       "answer": "ЕВАНГЕЛИОН",
       "display": "Евангелион",
       "cells": [
@@ -99,9 +99,9 @@
         29,
         2
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q662"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "clue_url": "https://sinonim.org/sc/194331/3"
     },
     {
       "clue": "Краткий вывод из вышеизложенного",

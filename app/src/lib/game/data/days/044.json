@@ -142,7 +142,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q1345004"
     },
     {
-      "clue": "Американский и израильский физик-теоретик, писатель, космолог",
+      "clue": "Гарвардский астрофизик, родившийся в израильском мошаве Бейт-Ханан",
       "answer": "АВИЛОУБ",
       "display": "Ави Лоуб",
       "cells": [
@@ -154,9 +154,9 @@
         34,
         35
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q2821842"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Американский и израильский физик-теоретик, писатель, космолог",
+      "clue_url": "https://ru.wikipedia.org/wiki/Лоуб,_Ави"
     },
     {
       "clue": "Порода декоративных собак",

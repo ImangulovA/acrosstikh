@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Американская актриса, певица, танцовщица и модель",
+      "clue": "Исполнительница роли Эм-Джей в «Человеке-пауке»",
       "answer": "ЗЕНДЕЯ",
       "display": "Зендея",
       "cells": [
@@ -32,12 +32,12 @@
         60,
         39
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q189489"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Американская актриса, певица, танцовщица и модель",
+      "clue_url": "https://ru.wikipedia.org/wiki/Зендея"
     },
     {
-      "clue": "Российская певица",
+      "clue": "Исполнительница хита \"Иногда\"",
       "answer": "АЛСУ",
       "display": "Алсу",
       "cells": [
@@ -46,9 +46,9 @@
         49,
         28
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q270951"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Российская певица",
+      "clue_url": "https://sinonim.org/sc/53632/67"
     },
     {
       "clue": "Прозвище бразильского футболиста Эдсона Арантиса ду Насименту",
@@ -79,7 +79,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D0%B2"
     },
     {
-      "clue": "Старый свет",
+      "clue": "Визави Азии",
       "answer": "ЕВРОПА",
       "display": "Европа",
       "cells": [
@@ -90,11 +90,12 @@
         51,
         46
       ],
-      "clue_src": "owner",
-      "clue_prev": "Часть света, где лежат Франция и Италия"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Часть света, где лежат Франция и Италия",
+      "clue_url": "https://sinonim.org/sc/4609/149"
     },
     {
-      "clue": "Субъект Российской Федерации",
+      "clue": "В столице какого субъекта РФ красуется обелиск \"Центр Азии\"",
       "answer": "ТЫВА",
       "display": "Тыва",
       "cells": [
@@ -103,9 +104,9 @@
         17,
         11
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q960"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Субъект Российской Федерации",
+      "clue_url": "https://sinonim.org/sc/2231/27"
     },
     {
       "clue": "Совокупность взаимозависимых людей",

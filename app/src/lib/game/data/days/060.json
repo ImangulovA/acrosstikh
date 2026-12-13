@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Российский певец, рэпер, автор песен и актёр",
+      "clue": "Певец, чья настоящая фамилия Булаткин",
       "answer": "ЕГОРКРИД",
       "display": "Егор Крид",
       "cells": [
@@ -34,9 +34,9 @@
         7,
         58
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q20483301"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Российский певец, рэпер, автор песен и актёр",
+      "clue_url": "https://ru.wikipedia.org/wiki/Крид,_Егор"
     },
     {
       "clue": "Род растений",

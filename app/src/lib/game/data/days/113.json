@@ -83,7 +83,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q43088"
     },
     {
-      "clue": "Вид боевых искусств",
+      "clue": "Китайское боевое искусство, которое также зовут кунг-фу",
       "answer": "УШУ",
       "display": "Ушу",
       "cells": [
@@ -91,9 +91,9 @@
         29,
         33
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q3479346"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Вид боевых искусств",
+      "clue_url": "https://ru.wikipedia.org/wiki/Ушу"
     },
     {
       "clue": "Приспособление для подъёма, удержания и перемещения грузов",
@@ -112,7 +112,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D1%85%D0%B2%D0%B0%D1%82"
     },
     {
-      "clue": "Объяснение или изложение происшедшего",
+      "clue": "Документ о результатах проведённой работы",
       "answer": "ОТЧЕТ",
       "display": "отчёт",
       "cells": [
@@ -122,12 +122,12 @@
         43,
         52
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D1%87%D1%91%D1%82"
+      "clue_src": "crossword:ru.wiktionary.org",
+      "clue_prev": "Объяснение или изложение происшедшего",
+      "clue_url": "https://ru.wiktionary.org/wiki/отчёт"
     },
     {
-      "clue": "Веб-сайт, содержимое которого могут редактировать сами пользователи",
+      "clue": "Гавайское слово «быстрый», ставшее названием для сайтов, которые правят сами читатели",
       "answer": "ВИКИ",
       "display": "Вики",
       "cells": [
@@ -136,12 +136,12 @@
         46,
         7
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q171"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Веб-сайт, содержимое которого могут редактировать сами пользователи",
+      "clue_url": "https://ru.wikipedia.org/wiki/Вики"
     },
     {
-      "clue": "Собирательное название богатых стран Южной Азии",
+      "clue": "Вместо чего Колумб открыл Америку",
       "answer": "ИНДИЯ",
       "display": "Индия",
       "cells": [
@@ -151,10 +151,9 @@
         49,
         26
       ],
-      "clue_src": "ruwiktionary",
+      "clue_src": "crossword:sinonim.org",
       "clue_prev": "Страна в Южной Азии",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%BD%D0%B4%D0%B8%D1%8F"
+      "clue_url": "https://sinonim.org/sc/4123/148"
     },
     {
       "clue": "Город, столица Украины",

@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Режим работы реактивных двигателей",
+      "clue": "Фильм с Полом Уокером о гонках",
       "answer": "ФОРСАЖ",
       "display": "Форсаж",
       "cells": [
@@ -32,9 +32,9 @@
         7,
         30
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q29426"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Режим работы реактивных двигателей",
+      "clue_url": "https://sinonim.org/sc/38499/24"
     },
     {
       "clue": "Достижение хороших результатов в работе или учёбе",
@@ -103,7 +103,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B1%D0%B7%D0%BE%D1%80"
     },
     {
-      "clue": "В древнегреческой мифологии имя нескольких персонажей",
+      "clue": "Брат Орфея и величайший знаток музыки в греческих мифах",
       "answer": "ЛИН",
       "display": "Лин",
       "cells": [
@@ -111,9 +111,9 @@
         33,
         6
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q30315253"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "В древнегреческой мифологии имя нескольких персонажей",
+      "clue_url": "https://ru.wikipedia.org/wiki/Лин"
     },
     {
       "clue": "Устройство, прогоняющее газы или жидкости при помощи механического воздействия",

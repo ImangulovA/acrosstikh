@@ -123,7 +123,7 @@
       "clue_url": "https://sinonim.org/sc/4623/62"
     },
     {
-      "clue": "Совокупность и порядок действий, используемых для решения какой-либо задачи",
+      "clue": "Метод",
       "answer": "СПОСОБ",
       "display": "способ",
       "cells": [
@@ -134,9 +134,9 @@
         93,
         3
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1"
+      "clue_src": "crossword:ru.wiktionary.org",
+      "clue_prev": "Совокупность и порядок действий, используемых для решения какой-либо задачи",
+      "clue_url": "https://ru.wiktionary.org/wiki/способ"
     },
     {
       "clue": "Персонаж одноимённой народной сказки",
@@ -156,7 +156,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q2092708"
     },
     {
-      "clue": "Монотеистическая авраамическая религия, этническая религия еврейского народа",
+      "clue": "Самая древняя из ныне существующих монотеистических религий",
       "answer": "ИУДАИЗМ",
       "display": "Иудаизм",
       "cells": [
@@ -168,12 +168,12 @@
         44,
         69
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q9268"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Монотеистическая авраамическая религия, этническая религия еврейского народа",
+      "clue_url": "https://ru.wikipedia.org/wiki/Иудаизм"
     },
     {
-      "clue": "Город в России, столица Республики Марий Эл",
+      "clue": "Город, основанный в 1584 году как крепость «Царев город»",
       "answer": "ЙОШКАРОЛА",
       "display": "Йошкар-Ола",
       "cells": [
@@ -187,12 +187,12 @@
         71,
         74
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q5449"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Город в России, столица Республики Марий Эл",
+      "clue_url": "https://ru.wikipedia.org/wiki/Йошкар-Ола"
     },
     {
-      "clue": "Тяговое транспортное средство",
+      "clue": "Голова состава",
       "answer": "ЛОКОМОТИВ",
       "display": "Локомотив",
       "cells": [
@@ -206,9 +206,9 @@
         33,
         31
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q93301"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Тяговое транспортное средство",
+      "clue_url": "https://sinonim.org/sc/28535/41"
     },
     {
       "clue": "Подводное путешествие команды Кусто",

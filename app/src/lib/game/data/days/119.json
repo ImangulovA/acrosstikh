@@ -39,7 +39,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B3%D0%BB%D0%B5%D1%80%D0%BE%D0%B4"
     },
     {
-      "clue": "Председатель совета директоров Apple",
+      "clue": "Преемник Стива Джобса на посту CEO Apple в 2011 году",
       "answer": "ТИМКУК",
       "display": "Тим Кук",
       "cells": [
@@ -50,9 +50,9 @@
         64,
         70
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q265852"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Председатель совета директоров Apple",
+      "clue_url": "https://ru.wikipedia.org/wiki/Кук,_Тим"
     },
     {
       "clue": "Когда или где что-нибудь кончается",
@@ -85,7 +85,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D1%81%D0%BF%D0%B5%D1%85"
     },
     {
-      "clue": "Российский электронный хип-хоп-дуэт",
+      "clue": "Группа, названная по татарскому имени своей вокалистки",
       "answer": "АИГЕЛ",
       "display": "Аигел",
       "cells": [
@@ -95,9 +95,9 @@
         12,
         69
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q48948631"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Российский электронный хип-хоп-дуэт",
+      "clue_url": "https://ru.wikipedia.org/wiki/Аигел"
     },
     {
       "clue": "Инфекционное заболевание",
@@ -115,7 +115,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q36956"
     },
     {
-      "clue": "Полуостров на севере Чёрного моря, отделяющий от него Азовское",
+      "clue": "Полуостров, где расположена Ялта",
       "answer": "КРЫМ",
       "display": "Крым",
       "cells": [
@@ -124,13 +124,12 @@
         28,
         13
       ],
-      "clue_src": "ruwiktionary",
+      "clue_src": "crossword:sinonim.org",
       "clue_prev": "Полуостров в бассейне Чёрного и Азовского морей",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D1%80%D1%8B%D0%BC"
+      "clue_url": "https://sinonim.org/sc/2298/22"
     },
     {
-      "clue": "Город в России, областной центр в Западной Сибири",
+      "clue": "Малая родина Егора Летова",
       "answer": "ОМСК",
       "display": "Омск",
       "cells": [
@@ -139,9 +138,9 @@
         9,
         10
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BC%D1%81%D0%BA"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Город в России, областной центр в Западной Сибири",
+      "clue_url": "https://sinonim.org/sc/38174/99"
     },
     {
       "clue": "Объединение людей в социальных сетях",

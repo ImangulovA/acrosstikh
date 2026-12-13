@@ -154,7 +154,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L178445"
     },
     {
-      "clue": "Испанский боец смешанного стиля",
+      "clue": "Боец UFC, родившийся в 1997 году в немецком Халле",
       "answer": "ИЛИЯТОПУРИЯ",
       "display": "Илия Топурия",
       "cells": [
@@ -170,9 +170,9 @@
         36,
         61
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q97185032"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Испанский боец смешанного стиля",
+      "clue_url": "https://ru.wikipedia.org/wiki/Топурия,_Илия"
     },
     {
       "clue": "Всемирная сеть компьютеров",

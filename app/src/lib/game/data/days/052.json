@@ -166,7 +166,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q211945"
     },
     {
-      "clue": "Здание или сооружение, защищающее от неприятных или опасных внешних явлений",
+      "clue": "Сериал Apple TV+ о людях в подземном бункере из 144 уровней",
       "answer": "УКРЫТИЕ",
       "display": "Укрытие",
       "cells": [
@@ -178,9 +178,9 @@
         60,
         36
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L172922"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Здание или сооружение, защищающее от неприятных или опасных внешних явлений",
+      "clue_url": "https://ru.wikipedia.org/wiki/Укрытие_(сериал)"
     },
     {
       "clue": "Коктейль на основе игристого вина",

@@ -71,7 +71,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D1%83%D0%B6%D1%8C%D1%91"
     },
     {
-      "clue": "Персонажи древнегреческой мифологии",
+      "clue": "Дети Урана, у которых сложные отношения с Зевсом",
       "answer": "ТИТАНЫ",
       "display": "Титаны",
       "cells": [
@@ -82,9 +82,9 @@
         7,
         68
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q45713"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Персонажи древнегреческой мифологии",
+      "clue_url": "https://sinonim.org/sc/36226/14"
     },
     {
       "clue": "Сила тяжести, гравитационная сила, с которой Земля действует на тело",
@@ -100,7 +100,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B5%D1%81"
     },
     {
-      "clue": "Японское боевое искусство, созданное О-сэнсэем",
+      "clue": "Боевое искусство Морихэя Уэсибы",
       "answer": "АЙКИДО",
       "display": "Айкидо",
       "cells": [
@@ -111,12 +111,12 @@
         73,
         72
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q43114"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Японское боевое искусство, созданное О-сэнсэем",
+      "clue_url": "https://ru.wikipedia.org/wiki/Айкидо"
     },
     {
-      "clue": "Народно-христианский праздник восточных славян",
+      "clue": "День народного календаря славян, 6 (19) августа",
       "answer": "ЯБЛОЧНЫЙСПАС",
       "display": "Яблочный Спас",
       "cells": [
@@ -133,9 +133,9 @@
         5,
         55
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1969422"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Народно-христианский праздник восточных славян",
+      "clue_url": "https://ru.wikipedia.org/wiki/Яблочный_Спас"
     },
     {
       "clue": "Семейство химических соединений",

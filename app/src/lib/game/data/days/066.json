@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Стиль американской графики середины XX века",
+      "clue": "Изображение красивой девушки, которое прикалывают на стену",
       "answer": "ПИНАП",
       "display": "Пинап",
       "cells": [
@@ -31,9 +31,9 @@
         5,
         72
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q151092"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Стиль американской графики середины XX века",
+      "clue_url": "https://ru.wikipedia.org/wiki/Пинап"
     },
     {
       "clue": "Роль человека в обществе",
@@ -160,7 +160,7 @@
       "clue_url": "https://сканворд.рф/dictionary/оливье"
     },
     {
-      "clue": "Философия, ставящая под сомнения общепринятые ценности",
+      "clue": "Скептицизм Базарова",
       "answer": "НИГИЛИЗМ",
       "display": "Нигилизм",
       "cells": [
@@ -173,9 +173,9 @@
         78,
         75
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q80968"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Философия, ставящая под сомнения общепринятые ценности",
+      "clue_url": "https://sinonim.org/sc/92072/19"
     },
     {
       "clue": "Явление, приводящее какой-либо процесс в действие",

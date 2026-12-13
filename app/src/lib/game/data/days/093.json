@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Школа буддизма Махаяны",
+      "clue": "Школа буддизма, название которой восходит к санскритскому «дхьяна» -- созерцание",
       "answer": "ДЗЕН",
       "display": "Дзен",
       "cells": [
@@ -30,9 +30,9 @@
         24,
         12
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q7953"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Школа буддизма Махаяны",
+      "clue_url": "https://ru.wikipedia.org/wiki/Дзэн"
     },
     {
       "clue": "Сознательное отклонение от общепринятого вероучения",
@@ -137,7 +137,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%BE%D0%BB%D0%B8%D1%82%D0%B0"
     },
     {
-      "clue": "Сленг нечто плохое, низкокачественное",
+      "clue": "Осадок в сосуде",
       "answer": "ОТСТОЙ",
       "display": "отстой",
       "cells": [
@@ -148,9 +148,9 @@
         62,
         36
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D1%81%D1%82%D0%BE%D0%B9"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Сленг нечто плохое, низкокачественное",
+      "clue_url": "https://sinonim.org/sc/52715/32"
     },
     {
       "clue": "Внесистемная единица измерения напряжённости магнитного поля",
@@ -168,7 +168,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L99450"
     },
     {
-      "clue": "Разновидности атомов химического элемента",
+      "clue": "Разновидности одного и того же химического элемента, отличающиеся атомной массой",
       "answer": "ИЗОТОПЫ",
       "display": "Изотопы",
       "cells": [
@@ -180,9 +180,9 @@
         57,
         9
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q25276"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Разновидности атомов химического элемента",
+      "clue_url": "https://sinonim.org/sc/19562/4"
     },
     {
       "clue": "Поисковая система по адресу yandex.ru",

@@ -161,7 +161,7 @@
       "clue_url": "https://sinonim.org/sc/22929/240"
     },
     {
-      "clue": "Однократное действие, один случай в ряду однородных случаев",
+      "clue": "Вальс -- это танец на счёт …, 2, 3",
       "answer": "РАЗ",
       "display": "раз",
       "cells": [
@@ -169,12 +169,12 @@
         14,
         15
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Однократное действие, один случай в ряду однородных случаев",
+      "clue_url": "https://sinonim.org/sc/42733/0"
     },
     {
-      "clue": "Класс электронных устройств",
+      "clue": "Электронное устройство с двумя устойчивыми состояниями",
       "answer": "ТРИГГЕР",
       "display": "Триггер",
       "cells": [
@@ -186,9 +186,9 @@
         32,
         60
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q183406"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Класс электронных устройств",
+      "clue_url": "https://ru.wikipedia.org/wiki/Триггер"
     },
     {
       "clue": "Результат такого действия; уход, отход, отъезд",

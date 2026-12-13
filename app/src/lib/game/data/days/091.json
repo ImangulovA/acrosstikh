@@ -98,7 +98,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%BD%D0%B4%D0%B5%D0%B5%D1%86"
     },
     {
-      "clue": "Российский певец, рэпер, автор песен и актёр",
+      "clue": "Заслуженный артист Республики Башкортостан с 2025 года",
       "answer": "ЕГОРКРИД",
       "display": "Егор Крид",
       "cells": [
@@ -111,9 +111,9 @@
         21,
         62
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q20483301"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Российский певец, рэпер, автор песен и актёр",
+      "clue_url": "https://ru.wikipedia.org/wiki/Крид,_Егор"
     },
     {
       "clue": "Знаменитый амфитеатр в Риме",
@@ -149,7 +149,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1414171"
     },
     {
-      "clue": "Река на Северо-Западе США, приток Миссури",
+      "clue": "Мега-вулкан в США",
       "answer": "ЙЕЛЛОУСТОН",
       "display": "Йеллоустон",
       "cells": [
@@ -164,10 +164,9 @@
         29,
         66
       ],
-      "clue_src": "ruwiktionary",
+      "clue_src": "crossword:sinonim.org",
       "clue_prev": "Национальный парк США",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B9%D0%B5%D0%BB%D0%BB%D0%BE%D1%83%D1%81%D1%82%D0%BE%D0%BD"
+      "clue_url": "https://sinonim.org/sc/49659/1"
     },
     {
       "clue": "Линия сгиба на картоне или обложечной бумаге",
@@ -183,7 +182,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D0%B8%D0%B3"
     },
     {
-      "clue": "Город в России, областной центр в Западной Сибири",
+      "clue": "Аэропорт этого города носит имя генерала Карбышева",
       "answer": "ОМСК",
       "display": "Омск",
       "cells": [
@@ -192,9 +191,9 @@
         9,
         37
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BC%D1%81%D0%BA"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Город в России, областной центр в Западной Сибири",
+      "clue_url": "https://sinonim.org/sc/38174/113"
     },
     {
       "clue": "Архитектурный ансамбль в Агре, Индия",

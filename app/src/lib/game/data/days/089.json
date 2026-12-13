@@ -87,7 +87,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L144531"
     },
     {
-      "clue": "Крепкий спиртной напиток из сахарного тростника",
+      "clue": "Пиратский напиток",
       "answer": "РОМ",
       "display": "Ром",
       "cells": [
@@ -95,9 +95,9 @@
         61,
         41
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q83376"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Крепкий спиртной напиток из сахарного тростника",
+      "clue_url": "https://sinonim.org/sc/6579/55"
     },
     {
       "clue": "Официальная резиденция президента США в Вашингтоне",
@@ -133,7 +133,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L184008"
     },
     {
-      "clue": "Государство в Западной Азии",
+      "clue": "Государство со столицей в Багдаде",
       "answer": "ИРАК",
       "display": "Ирак",
       "cells": [
@@ -142,9 +142,9 @@
         75,
         77
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q796"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Государство в Западной Азии",
+      "clue_url": "https://ru.wikipedia.org/wiki/Ирак"
     },
     {
       "clue": "Семейство двукрылых из подотряда короткоусых",

@@ -201,7 +201,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%B0%D1%82%D1%83"
     },
     {
-      "clue": "Российская певица",
+      "clue": "Имя этой певицы в переводе с татарского означает \"розовая вода\"",
       "answer": "АЛСУ",
       "display": "Алсу",
       "cells": [
@@ -210,9 +210,9 @@
         57,
         17
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q270951"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Российская певица",
+      "clue_url": "https://sinonim.org/sc/53632/13"
     }
   ]
 }

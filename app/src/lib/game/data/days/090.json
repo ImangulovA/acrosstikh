@@ -55,7 +55,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q3700722"
     },
     {
-      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "clue": "Японский аниме-сериал про огромных пилотируемых роботов",
       "answer": "ЕВАНГЕЛИОН",
       "display": "Евангелион",
       "cells": [
@@ -70,9 +70,9 @@
         64,
         76
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q662"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "clue_url": "https://sinonim.org/sc/194331/2"
     },
     {
       "clue": "Фильм Пола Томаса Андерсона 2025 года",
@@ -98,7 +98,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q117085614"
     },
     {
-      "clue": "Американский актёр",
+      "clue": "Американский актёр, у которого есть сестра-близнец",
       "answer": "НОАШНАПП",
       "display": "Ноа Шнапп",
       "cells": [
@@ -111,9 +111,9 @@
         18,
         80
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q26926633"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Американский актёр",
+      "clue_url": "https://ru.wikipedia.org/wiki/Шнапп,_Ноа"
     },
     {
       "clue": "Фильм Стэнли Кубрика «2001 год: Космическая ...»",
@@ -197,7 +197,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q339193"
     },
     {
-      "clue": "Часть суток между вечером и утром",
+      "clue": "Пора глядеть на звёзды",
       "answer": "НОЧЬ",
       "display": "ночь",
       "cells": [
@@ -206,9 +206,9 @@
         31,
         35
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L310766"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Часть суток между вечером и утром",
+      "clue_url": "https://sinonim.org/sc/6013/267"
     },
     {
       "clue": "Живое существо, отдельная особь",

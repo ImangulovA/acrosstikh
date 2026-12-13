@@ -34,7 +34,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q185152"
     },
     {
-      "clue": "Крепкий алкогольный напиток, распространённый в Турции",
+      "clue": "Турецкий аналог греческого узо и французского пастиса",
       "answer": "РАКЫ",
       "display": "Ракы",
       "cells": [
@@ -43,9 +43,9 @@
         60,
         48
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%BA%D1%8B"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Крепкий алкогольный напиток, распространённый в Турции",
+      "clue_url": "https://ru.wikipedia.org/wiki/Ракы"
     },
     {
       "clue": "Ч. то же, что госбезопасность",
@@ -191,7 +191,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q658"
     },
     {
-      "clue": "Химический элемент с порядковым номером 54",
+      "clue": "Газ, название которого по-гречески значит «чужой»",
       "answer": "КСЕНОН",
       "display": "Ксенон",
       "cells": [
@@ -202,9 +202,9 @@
         30,
         54
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1106"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Химический элемент с порядковым номером 54",
+      "clue_url": "https://ru.wikipedia.org/wiki/Ксенон"
     },
     {
       "clue": "Название латинской буквы X",

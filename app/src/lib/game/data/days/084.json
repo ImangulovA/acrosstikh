@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Коктейль на основе игристого вина",
+      "clue": "Венецианский слабоалкогольный коктейль",
       "answer": "СПРИТЦ",
       "display": "Спритц",
       "cells": [
@@ -32,9 +32,9 @@
         67,
         30
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q668635"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Коктейль на основе игристого вина",
+      "clue_url": "https://sinonim.org/sc/44114/0"
     },
     {
       "clue": "Минерал",
@@ -105,7 +105,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q39010"
     },
     {
-      "clue": "Полуостров в бассейне Чёрного и Азовского морей",
+      "clue": "Полуостров Евпатории и Севастополя",
       "answer": "КРЫМ",
       "display": "Крым",
       "cells": [
@@ -114,9 +114,9 @@
         43,
         19
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q7835"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Полуостров в бассейне Чёрного и Азовского морей",
+      "clue_url": "https://sinonim.org/sc/2298/12"
     },
     {
       "clue": "Мировая религия, название которой переводится с арабского как «послушание»",
@@ -134,7 +134,7 @@
       "clue_url": "https://сканворд.рф/dictionary/ислам"
     },
     {
-      "clue": "Национальный парк США",
+      "clue": "И национальный парк в США, и телесериал 2018 г",
       "answer": "ЙЕЛЛОУСТОН",
       "display": "Йеллоустон",
       "cells": [
@@ -149,9 +149,9 @@
         22,
         4
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q351"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Национальный парк США",
+      "clue_url": "https://sinonim.org/sc/49659/6"
     },
     {
       "clue": "Защитник чьих-либо интересов, взглядов; сторонник кого-либо",
@@ -187,7 +187,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L95544"
     },
     {
-      "clue": "Экваториальное созвездие",
+      "clue": "Мифический охотник, ставший созвездием",
       "answer": "ОРИОН",
       "display": "Орион",
       "cells": [
@@ -197,9 +197,9 @@
         28,
         82
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%80%D0%B8%D0%BE%D0%BD"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Экваториальное созвездие",
+      "clue_url": "https://sinonim.org/sc/14295/126"
     },
     {
       "clue": "Один из параметров, характеризующих размер одежды",

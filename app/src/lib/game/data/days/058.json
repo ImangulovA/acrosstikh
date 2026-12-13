@@ -185,7 +185,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q79015"
     },
     {
-      "clue": "Американский предприниматель и политик",
+      "clue": "Основатель SpaceX и The Boring Company",
       "answer": "ИЛОНМАСК",
       "display": "Илон Маск",
       "cells": [
@@ -198,9 +198,9 @@
         9,
         23
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q317521"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Американский предприниматель и политик",
+      "clue_url": "https://ru.wikipedia.org/wiki/Маск,_Илон"
     },
     {
       "clue": "Разновидность объекта",

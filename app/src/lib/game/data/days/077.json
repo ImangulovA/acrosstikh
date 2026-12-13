@@ -60,7 +60,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B7"
     },
     {
-      "clue": "Разновидности атомов химического элемента",
+      "clue": "Атомы одного химического элемента с разной массой",
       "answer": "ИЗОТОПЫ",
       "display": "Изотопы",
       "cells": [
@@ -72,9 +72,9 @@
         29,
         60
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q25276"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Разновидности атомов химического элемента",
+      "clue_url": "https://sinonim.org/sc/19562/8"
     },
     {
       "clue": "Достаточно продолжительный эмоциональный процесс невысокой интенсивности",
@@ -134,7 +134,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q2623548"
     },
     {
-      "clue": "Государство на Ближнем Востоке",
+      "clue": "Северный сосед Израиля",
       "answer": "ЛИВАН",
       "display": "Ливан",
       "cells": [
@@ -144,9 +144,9 @@
         58,
         13
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q822"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Государство на Ближнем Востоке",
+      "clue_url": "https://sinonim.org/sc/4704/38"
     },
     {
       "clue": "Требование",

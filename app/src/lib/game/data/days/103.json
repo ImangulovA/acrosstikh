@@ -53,7 +53,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q624083"
     },
     {
-      "clue": "Французский кинорежиссёр, сценарист, продюсер и писатель",
+      "clue": "Режиссёр, в детстве мечтавший изучать дельфинов",
       "answer": "ЛЮКБЕССОН",
       "display": "Люк Бессон",
       "cells": [
@@ -67,9 +67,9 @@
         59,
         15
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q484779"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Французский кинорежиссёр, сценарист, продюсер и писатель",
+      "clue_url": "https://ru.wikipedia.org/wiki/Бессон,_Люк"
     },
     {
       "clue": "Этого героя Троянской войны дома поначалу узнал лишь верный пёс Аргус",

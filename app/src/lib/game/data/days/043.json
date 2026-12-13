@@ -66,7 +66,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q873072"
     },
     {
-      "clue": "Мужское имя древнегерманского происхождения",
+      "clue": "Приз для ди Каприо",
       "answer": "ОСКАР",
       "display": "Оскар",
       "cells": [
@@ -76,9 +76,9 @@
         30,
         6
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%81%D0%BA%D0%B0%D1%80"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Мужское имя древнегерманского происхождения",
+      "clue_url": "https://sinonim.org/sc/4023/181"
     },
     {
       "clue": "Стиль американской графики середины XX века",
@@ -96,7 +96,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q151092"
     },
     {
-      "clue": "Восточнославянский народ, самый многочисленный в России и Европе",
+      "clue": "Соседи украинцев и белорусов",
       "answer": "РУССКИЕ",
       "display": "Русские",
       "cells": [
@@ -108,12 +108,12 @@
         42,
         37
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q49542"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Восточнославянский народ, самый многочисленный в России и Европе",
+      "clue_url": "https://sinonim.org/sc/585/8"
     },
     {
-      "clue": "Разновидности атомов химического элемента",
+      "clue": "Протий, дейтерий, тритий по отношению друг к другу",
       "answer": "ИЗОТОПЫ",
       "display": "Изотопы",
       "cells": [
@@ -125,9 +125,9 @@
         55,
         58
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q25276"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Разновидности атомов химического элемента",
+      "clue_url": "https://sinonim.org/sc/19562/6"
     },
     {
       "clue": "Млекопитающее семейства дельфинов",

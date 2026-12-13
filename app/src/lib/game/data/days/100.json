@@ -38,7 +38,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BF%D0%B0%D1%81%D0%B8%D0%B1%D0%BE"
     },
     {
-      "clue": "Время суток",
+      "clue": "Он глупее утра",
       "answer": "ВЕЧЕР",
       "display": "вечер",
       "cells": [
@@ -48,9 +48,9 @@
         58,
         22
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L95517"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Время суток",
+      "clue_url": "https://sinonim.org/sc/7600/138"
     },
     {
       "clue": "Роман английского писателя Р. Сабатини «… капитана Блада»",

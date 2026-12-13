@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Время суток",
+      "clue": "Прелюдия ночи",
       "answer": "ВЕЧЕР",
       "display": "вечер",
       "cells": [
@@ -31,9 +31,9 @@
         15,
         13
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L95517"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Время суток",
+      "clue_url": "https://sinonim.org/sc/7600/140"
     },
     {
       "clue": "Куда «прорубил» окно Пётр I",
@@ -129,7 +129,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L96432"
     },
     {
-      "clue": "Повесть-притча Джорджа Оруэлла",
+      "clue": "Повесть, где власть на ферме захватывает свинья по кличке Наполеон",
       "answer": "СКОТНЫЙДВОР",
       "display": "Скотный двор",
       "cells": [
@@ -145,9 +145,9 @@
         4,
         68
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1396889"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Повесть-притча Джорджа Оруэлла",
+      "clue_url": "https://ru.wikipedia.org/wiki/Скотный_двор"
     },
     {
       "clue": "Царица эллинистического Египта из македонской династии Птолемеев",
@@ -169,7 +169,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q635"
     },
     {
-      "clue": "Страна в Южной Азии",
+      "clue": "Страна йогов",
       "answer": "ИНДИЯ",
       "display": "Индия",
       "cells": [
@@ -179,9 +179,9 @@
         47,
         48
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q668"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Страна в Южной Азии",
+      "clue_url": "https://sinonim.org/sc/4123/70"
     },
     {
       "clue": "В какой стране находится порт Моха, давший название сорту кофе?",

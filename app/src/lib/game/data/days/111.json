@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Город в России",
+      "clue": "Город России, основанный шведами",
       "answer": "ВЫБОРГ",
       "display": "Выборг",
       "cells": [
@@ -32,9 +32,9 @@
         3,
         82
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%B3"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Город в России",
+      "clue_url": "https://sinonim.org/sc/40680/5"
     },
     {
       "clue": "Крепкий заострённый стержень или шип из твёрдого материала",
@@ -137,7 +137,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L34893"
     },
     {
-      "clue": "Единица плоского угла",
+      "clue": "Единица СИ, в которой полный угол равен 2π",
       "answer": "РАДИАН",
       "display": "Радиан",
       "cells": [
@@ -148,12 +148,12 @@
         28,
         43
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q33680"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Единица плоского угла",
+      "clue_url": "https://ru.wikipedia.org/wiki/Радиан"
     },
     {
-      "clue": "Большая часть света с маленькими Люксембургами.",
+      "clue": "\"Старая\" соседка Азии",
       "answer": "ЕВРОПА",
       "display": "Европа",
       "cells": [
@@ -164,8 +164,9 @@
         47,
         84
       ],
-      "clue_src": "owner",
-      "clue_prev": "Часть света, где лежат Франция и Италия"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Часть света, где лежат Франция и Италия",
+      "clue_url": "https://sinonim.org/sc/4609/168"
     },
     {
       "clue": "Справочно-информационный интернет-портал России",
@@ -187,7 +188,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q4373230"
     },
     {
-      "clue": "Антоним слова «внутри»",
+      "clue": "Сериал о затерянном в лесу городке, из которого невозможно уехать",
       "answer": "ИЗВНЕ",
       "display": "Извне",
       "cells": [
@@ -197,12 +198,12 @@
         71,
         39
       ],
-      "clue_src": "crossword:sinonim.org",
+      "clue_src": "crossword:ru.wikipedia.org",
       "clue_prev": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
-      "clue_url": "https://sinonim.org/sc/14861/0"
+      "clue_url": "https://ru.wikipedia.org/wiki/Извне_(телесериал)"
     },
     {
-      "clue": "Сленг нечто плохое, низкокачественное",
+      "clue": "Нечто устаревшее, не модное, в устах молодёжи",
       "answer": "ОТСТОЙ",
       "display": "отстой",
       "cells": [
@@ -213,12 +214,12 @@
         62,
         73
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D1%81%D1%82%D0%BE%D0%B9"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Сленг нечто плохое, низкокачественное",
+      "clue_url": "https://sinonim.org/sc/52715/41"
     },
     {
-      "clue": "Часть суток между вечером и утром",
+      "clue": "День и … -- сутки прочь",
       "answer": "НОЧЬ",
       "display": "ночь",
       "cells": [
@@ -227,9 +228,9 @@
         27,
         58
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L310766"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Часть суток между вечером и утром",
+      "clue_url": "https://sinonim.org/sc/6013/187"
     },
     {
       "clue": "Государство в Южной Америке",

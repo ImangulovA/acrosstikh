@@ -157,7 +157,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q497819"
     },
     {
-      "clue": "Река в Закавказье",
+      "clue": "Крупнейший правый приток Куры",
       "answer": "АРАКС",
       "display": "Аракс",
       "cells": [
@@ -167,9 +167,9 @@
         80,
         55
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q179751"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Река в Закавказье",
+      "clue_url": "https://ru.wikipedia.org/wiki/Аракс"
     },
     {
       "clue": "Внутренний голос человека",
@@ -189,7 +189,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L164450"
     },
     {
-      "clue": "Английский физик, математик и астроном, один из создателей классической физики",
+      "clue": "Автор «Математических начал натуральной философии»",
       "answer": "ИСААКНЬЮТОН",
       "display": "Исаак Ньютон",
       "cells": [
@@ -205,9 +205,9 @@
         36,
         67
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q935"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Английский физик, математик и астроном, один из создателей классической физики",
+      "clue_url": "https://ru.wikipedia.org/wiki/Ньютон,_Исаак"
     },
     {
       "clue": "· всеобщая закономерность",

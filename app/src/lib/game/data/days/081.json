@@ -38,7 +38,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%80%D1%8B%D0%B2"
     },
     {
-      "clue": "Сайт бесплатных объявлений",
+      "clue": "Самая большая площадка ресейла в России",
       "answer": "АВИТО",
       "display": "Авито",
       "cells": [
@@ -48,9 +48,9 @@
         11,
         51
       ],
-      "clue_src": "crossword:sinonim.org",
+      "clue_src": "crossword:ru.wikipedia.org",
       "clue_prev": "Российский интернет-сервис объявлений",
-      "clue_url": "https://sinonim.org/sc/139091/1"
+      "clue_url": "https://ru.wikipedia.org/wiki/Авито"
     },
     {
       "clue": "Часть тела от шеи до руки",
@@ -100,7 +100,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q4830453"
     },
     {
-      "clue": "Женское имя",
+      "clue": "Девочка, провалившаяся в кроличью нору",
       "answer": "АЛИСА",
       "display": "Алиса",
       "cells": [
@@ -110,9 +110,9 @@
         1,
         57
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BB%D0%B8%D1%81%D0%B0"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Женское имя",
+      "clue_url": "https://ru.wikipedia.org/wiki/Алиса_в_Стране_чудес"
     },
     {
       "clue": "Заплечный мешок с лямками для ношения за спиной",
@@ -145,7 +145,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q28692"
     },
     {
-      "clue": "Пивной бренд",
+      "clue": "Ирландский пивной бренд, принадлежащий Diageo",
       "answer": "ГИННЕСС",
       "display": "Гиннесс",
       "cells": [
@@ -157,9 +157,9 @@
         49,
         42
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q194297"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Пивной бренд",
+      "clue_url": "https://ru.wikipedia.org/wiki/Гиннесс"
     },
     {
       "clue": "Кислородное голодание",

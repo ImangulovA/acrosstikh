@@ -85,7 +85,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D0%B5%D1%80%D1%91%D0%B7%D0%BA%D0%B0"
     },
     {
-      "clue": "Элемент одежды, надевается на ноги",
+      "clue": "Её история начинается примерно с верхнего палеолита",
       "answer": "ОБУВЬ",
       "display": "обувь",
       "cells": [
@@ -95,12 +95,12 @@
         37,
         14
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L136191"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Элемент одежды, надевается на ноги",
+      "clue_url": "https://ru.wikipedia.org/wiki/Обувь"
     },
     {
-      "clue": "Политическая партия в Российской Федерации",
+      "clue": "Партия, учреждённая 31 марта 1990 года",
       "answer": "ЛДПР",
       "display": "ЛДПР",
       "cells": [
@@ -109,9 +109,9 @@
         6,
         26
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q212115"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Политическая партия в Российской Федерации",
+      "clue_url": "https://ru.wikipedia.org/wiki/ЛДПР"
     },
     {
       "clue": "Химический элемент с порядковым номером 53",
@@ -144,7 +144,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2"
     },
     {
-      "clue": "Религиозно-этическое общественное течение в России",
+      "clue": "Учение, изложенное в «Исповеди» и «В чём моя вера?»",
       "answer": "ТОЛСТОВСТВО",
       "display": "Толстовство",
       "cells": [
@@ -160,9 +160,9 @@
         54,
         44
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q657907"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Религиозно-этическое общественное течение в России",
+      "clue_url": "https://ru.wikipedia.org/wiki/Толстовство"
     },
     {
       "clue": "Какой месяц в древнерусском календаре назывался серпень?",

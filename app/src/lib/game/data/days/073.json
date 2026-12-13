@@ -71,7 +71,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B3%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE"
     },
     {
-      "clue": "Площадка для бесплатных объявлений",
+      "clue": "Сервис объявлений, основанный шведами Йонасом Нордландером и Филипом Энгельбертом",
       "answer": "АВИТО",
       "display": "Авито",
       "cells": [
@@ -81,12 +81,12 @@
         40,
         30
       ],
-      "clue_src": "crossword:sinonim.org",
+      "clue_src": "crossword:ru.wikipedia.org",
       "clue_prev": "Российский интернет-сервис объявлений",
-      "clue_url": "https://sinonim.org/sc/139091/0"
+      "clue_url": "https://ru.wikipedia.org/wiki/Авито"
     },
     {
-      "clue": "Бразильский футболист",
+      "clue": "Нападающий сборной Бразилии по футболу",
       "answer": "НЕЙМАР",
       "display": "Неймар",
       "cells": [
@@ -97,9 +97,9 @@
         42,
         2
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q142794"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Бразильский футболист",
+      "clue_url": "https://sinonim.org/sc/30458/3"
     },
     {
       "clue": "Борьба за власть, сопровождаемая интригами участвующих в ней людей",

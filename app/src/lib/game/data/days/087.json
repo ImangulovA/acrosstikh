@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Город в России",
+      "clue": "Город в Томской области, до 1989 года известный как Томск-7",
       "answer": "СЕВЕРСК",
       "display": "Северск",
       "cells": [
@@ -33,12 +33,12 @@
         72,
         32
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q193909"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Город в России",
+      "clue_url": "https://ru.wikipedia.org/wiki/Северск"
     },
     {
-      "clue": "Сервис онлайн-объявлений, запущенный в 2007 году",
+      "clue": "Сайт, занимающий первое место в мире среди сайтов объявлений",
       "answer": "АВИТО",
       "display": "Авито",
       "cells": [
@@ -48,9 +48,9 @@
         27,
         33
       ],
-      "clue_src": "crossword:сканворд.рф",
+      "clue_src": "crossword:ru.wikipedia.org",
       "clue_prev": "Российский интернет-сервис объявлений",
-      "clue_url": "https://сканворд.рф/dictionary/авито"
+      "clue_url": "https://ru.wikipedia.org/wiki/Авито"
     },
     {
       "clue": "Порода декоративных собак с короткой тупой мордой",

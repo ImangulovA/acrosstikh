@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Советский и российский автор-исполнитель и композитор",
+      "clue": "Певец, родившийся в 1964 году в Караганде",
       "answer": "КАЙМЕТОВ",
       "display": "Кай Метов",
       "cells": [
@@ -34,12 +34,12 @@
         14,
         4
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4291812"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Советский и российский автор-исполнитель и композитор",
+      "clue_url": "https://ru.wikipedia.org/wiki/Метов,_Кай"
     },
     {
-      "clue": "Российский тиктокер, стример и музыкант",
+      "clue": "Блогер, со школы занимающийся стрельбой из лука",
       "answer": "ИВАНЗОЛО",
       "display": "Иван Золо",
       "cells": [
@@ -52,9 +52,9 @@
         55,
         50
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q127608367"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Российский тиктокер, стример и музыкант",
+      "clue_url": "https://ru.wikipedia.org/wiki/Иван_Золо"
     },
     {
       "clue": "Химический элемент с порядковым номером 41",
@@ -140,7 +140,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D0%B0%D0%BC%D0%B0%D1%88%D0%B0"
     },
     {
-      "clue": "Континент, подаривший миру Бетховена и ABBA.",
+      "clue": "Между Уралом и Атлантическим океаном",
       "answer": "ЕВРОПА",
       "display": "Европа",
       "cells": [
@@ -151,8 +151,9 @@
         54,
         39
       ],
-      "clue_src": "owner",
-      "clue_prev": "Часть света, где лежат Франция и Италия"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Часть света, где лежат Франция и Италия",
+      "clue_url": "https://sinonim.org/sc/4609/200"
     },
     {
       "clue": "Ребёнок женского пола",
@@ -172,7 +173,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L103836"
     },
     {
-      "clue": "Эпическая поэма Гомера",
+      "clue": "Древнейший сохранившийся памятник древнегреческой литературы",
       "answer": "ИЛИАДА",
       "display": "Илиада",
       "cells": [
@@ -183,9 +184,9 @@
         21,
         68
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q8275"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Эпическая поэма Гомера",
+      "clue_url": "https://ru.wikipedia.org/wiki/Илиада"
     },
     {
       "clue": "Крупное озеро на территории Киргизии",

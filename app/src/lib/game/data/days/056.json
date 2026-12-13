@@ -95,7 +95,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L115376"
     },
     {
-      "clue": "Российский криминальный сериал 2024 года",
+      "clue": "Сериал Okko и Start по сценарию Олега Маловичко (название во мн. ч.)",
       "answer": "ЛИХИЕ",
       "display": "Лихие",
       "cells": [
@@ -105,9 +105,9 @@
         29,
         60
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q123956512"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Российский криминальный сериал 2024 года",
+      "clue_url": "https://ru.wikipedia.org/wiki/Лихие"
     },
     {
       "clue": "Месяц с Медовым Спасом",
@@ -199,7 +199,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D1%80%D1%8B%D0%BC"
     },
     {
-      "clue": "Российский электронный хип-хоп-дуэт",
+      "clue": "Электронный хип-хоп-дуэт из Набережных Челнов и Петербурга",
       "answer": "АИГЕЛ",
       "display": "Аигел",
       "cells": [
@@ -209,9 +209,9 @@
         31,
         45
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q48948631"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Российский электронный хип-хоп-дуэт",
+      "clue_url": "https://ru.wikipedia.org/wiki/Аигел"
     }
   ]
 }

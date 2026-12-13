@@ -53,7 +53,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L108191"
     },
     {
-      "clue": "Бразильский футболист",
+      "clue": "Переход какого бразильца в клуб \"Пари Сен-Жермен\" в 2017 году отметили подсветкой Эйфелевой башни?",
       "answer": "НЕЙМАР",
       "display": "Неймар",
       "cells": [
@@ -64,9 +64,9 @@
         77,
         80
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q142794"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Бразильский футболист",
+      "clue_url": "https://sinonim.org/sc/30458/2"
     },
     {
       "clue": "Повесть-притча Джорджа Оруэлла",

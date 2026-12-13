@@ -38,7 +38,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q48875"
     },
     {
-      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "clue": "Японский аниме-сериал про гигантских биороботов",
       "answer": "ЕВАНГЕЛИОН",
       "display": "Евангелион",
       "cells": [
@@ -53,9 +53,9 @@
         34,
         47
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q662"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "clue_url": "https://sinonim.org/sc/194331/1"
     },
     {
       "clue": "Высота стоящего человека или животного",

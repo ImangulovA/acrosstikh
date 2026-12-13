@@ -72,7 +72,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B0%D0%BB%D0%B0%D0%B3%D0%B0"
     },
     {
-      "clue": "Российский телесериал",
+      "clue": "Молодые врачи, проходящие практику",
       "answer": "ИНТЕРНЫ",
       "display": "Интерны",
       "cells": [
@@ -84,9 +84,9 @@
         30,
         48
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1668081"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Российский телесериал",
+      "clue_url": "https://sinonim.org/sc/158573/18"
     },
     {
       "clue": "Сорт итальянского сыра",

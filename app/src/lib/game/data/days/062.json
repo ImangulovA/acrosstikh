@@ -67,7 +67,7 @@
       "clue_url": "https://сканворд.рф/dictionary/август"
     },
     {
-      "clue": "Специалист, занимающийся медициной",
+      "clue": "Врач, чьё латинское название значит «учитель»",
       "answer": "ДОКТОР",
       "display": "доктор",
       "cells": [
@@ -78,9 +78,9 @@
         44,
         12
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q39631"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Специалист, занимающийся медициной",
+      "clue_url": "https://ru.wikipedia.org/wiki/Врач"
     },
     {
       "clue": "Российский интернет-сервис объявлений",

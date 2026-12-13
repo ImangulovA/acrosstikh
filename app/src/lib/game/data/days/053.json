@@ -37,7 +37,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BB"
     },
     {
-      "clue": "Тяговое транспортное средство",
+      "clue": "Железнодорожный \"поводырь\"",
       "answer": "ЛОКОМОТИВ",
       "display": "Локомотив",
       "cells": [
@@ -51,9 +51,9 @@
         68,
         7
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q93301"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Тяговое транспортное средство",
+      "clue_url": "https://sinonim.org/sc/28535/3"
     },
     {
       "clue": "Специалист в области права",

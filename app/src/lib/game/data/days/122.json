@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Философия, ставящая под сомнения общепринятые ценности",
+      "clue": "Кредо Базарова",
       "answer": "НИГИЛИЗМ",
       "display": "Нигилизм",
       "cells": [
@@ -34,9 +34,9 @@
         37,
         61
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q80968"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Философия, ставящая под сомнения общепринятые ценности",
+      "clue_url": "https://sinonim.org/sc/92072/24"
     },
     {
       "clue": "Большой естественный водоём, замкнутый в берегах",
@@ -73,7 +73,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q743"
     },
     {
-      "clue": "Шишкина мать",
+      "clue": "Зелёный центр новогоднего хоровода",
       "answer": "ЕЛКА",
       "display": "Ёлка",
       "cells": [
@@ -82,9 +82,9 @@
         32,
         69
       ],
-      "clue_src": "crossword:сканворд.рф",
+      "clue_src": "crossword:sinonim.org",
       "clue_prev": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
-      "clue_url": "https://сканворд.рф/dictionary/ёлка"
+      "clue_url": "https://sinonim.org/sc/19573/212"
     },
     {
       "clue": "Государство в Европе",
@@ -104,7 +104,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B0%D1%82%D0%B2%D0%B8%D1%8F"
     },
     {
-      "clue": "Российский криминальный сериал 2024 года",
+      "clue": "Сериал с Артёмом Быстровым и Евгением Ткачуком (название во мн. ч.)",
       "answer": "ЛИХИЕ",
       "display": "Лихие",
       "cells": [
@@ -114,9 +114,9 @@
         8,
         14
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q123956512"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Российский криминальный сериал 2024 года",
+      "clue_url": "https://ru.wikipedia.org/wiki/Лихие"
     },
     {
       "clue": "Древнегреческий философ, ученик Платона",
@@ -187,7 +187,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7%D1%80%D1%8B%D0%B2"
     },
     {
-      "clue": "Химический элемент",
+      "clue": "Галоген с атомным номером 85",
       "answer": "АСТАТ",
       "display": "Астат",
       "cells": [
@@ -197,9 +197,9 @@
         38,
         33
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q999"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Химический элемент",
+      "clue_url": "https://ru.wikipedia.org/wiki/Астат"
     },
     {
       "clue": "Мифологические персонажи",
@@ -218,7 +218,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q163709"
     },
     {
-      "clue": "Почётный титул в ряде стран",
+      "clue": "Приставку к имени английского рыцаря ставят так: «... Пол», но не «... Маккартни»",
       "answer": "СЭР",
       "display": "сэр",
       "cells": [
@@ -226,9 +226,9 @@
         60,
         23
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L168305"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Почётный титул в ряде стран",
+      "clue_url": "https://ru.wikipedia.org/wiki/Сэр"
     },
     {
       "clue": "Решение задачи или загадки",

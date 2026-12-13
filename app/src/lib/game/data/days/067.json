@@ -112,7 +112,7 @@
       "clue_url": "https://sinonim.org/sc/41959/22"
     },
     {
-      "clue": "Американский физик, руководитель Манхэттенского проекта",
+      "clue": "Герой Сергея Юрского в фильме \"Выбор цели\"",
       "answer": "ОППЕНГЕЙМЕР",
       "display": "Оппенгеймер",
       "cells": [
@@ -128,9 +128,9 @@
         43,
         9
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q132537"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Американский физик, руководитель Манхэттенского проекта",
+      "clue_url": "https://sinonim.org/sc/8986/3"
     },
     {
       "clue": "Украинская женская поп-группа",

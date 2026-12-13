@@ -170,7 +170,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L94883"
     },
     {
-      "clue": "Восклицание во время кавказского танца",
+      "clue": "В каком фильме Борис Гребенщиков исполняет песню \"Город золотой\"?",
       "answer": "АССА",
       "display": "Асса",
       "cells": [
@@ -179,9 +179,9 @@
         58,
         3
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D1%81%D1%81%D0%B0"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Восклицание во время кавказского танца",
+      "clue_url": "https://sinonim.org/sc/38484/0"
     },
     {
       "clue": "Столица Великобритании",

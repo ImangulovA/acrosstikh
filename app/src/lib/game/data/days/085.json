@@ -160,7 +160,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q37079"
     },
     {
-      "clue": "Город в России",
+      "clue": "Город, в котором проходит кинофестиваль \"Окно в Европу\"",
       "answer": "ВЫБОРГ",
       "display": "Выборг",
       "cells": [
@@ -171,9 +171,9 @@
         29,
         48
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%B3"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Город в России",
+      "clue_url": "https://sinonim.org/sc/40680/49"
     },
     {
       "clue": "Рим -- это Италия, а Каир?",

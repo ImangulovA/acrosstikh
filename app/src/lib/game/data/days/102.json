@@ -148,7 +148,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q300920"
     },
     {
-      "clue": "Город в Казахстане, столица страны до 1998 года",
+      "clue": "Крупнейший по населению город Казахстана",
       "answer": "АЛМААТА",
       "display": "Алма-Ата",
       "cells": [
@@ -160,9 +160,9 @@
         28,
         43
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BB%D0%BC%D0%B0-%D0%B0%D1%82%D0%B0"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Город в Казахстане, столица страны до 1997 года",
+      "clue_url": "https://ru.wikipedia.org/wiki/Алма-Ата"
     },
     {
       "clue": "Библейские персонажи, упоминаемые в Пятикнижии",
@@ -226,7 +226,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D1%83%D1%87"
     },
     {
-      "clue": "Химический элемент с порядковым номером 50",
+      "clue": "Металл лудильщиков",
       "answer": "ОЛОВО",
       "display": "Олово",
       "cells": [
@@ -236,9 +236,9 @@
         18,
         93
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1096"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Химический элемент с порядковым номером 50",
+      "clue_url": "https://sinonim.org/sc/7971/41"
     },
     {
       "clue": "Командная спортивная игра",

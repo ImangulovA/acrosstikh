@@ -57,7 +57,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q100602910"
     },
     {
-      "clue": "Взаимная зависимость или механическая соединённость каких-либо объектов",
+      "clue": "Причинно-следственная …",
       "answer": "СВЯЗЬ",
       "display": "связь",
       "cells": [
@@ -67,12 +67,12 @@
         9,
         64
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B2%D1%8F%D0%B7%D1%8C"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Взаимная зависимость или механическая соединённость каких-либо объектов",
+      "clue_url": "https://sinonim.org/sc/26192/22"
     },
     {
-      "clue": "Тип спортивного автомобиля со складной крышей первой трети XX века",
+      "clue": "Команда Эдуарда Стрельцова",
       "answer": "ТОРПЕДО",
       "display": "Торпедо",
       "cells": [
@@ -84,12 +84,12 @@
         45,
         42
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%BE%D1%80%D0%BF%D0%B5%D0%B4%D0%BE"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Тип спортивного автомобиля со складной крышей первой трети XX века",
+      "clue_url": "https://sinonim.org/sc/1808/11"
     },
     {
-      "clue": "Государство в Южной Азии",
+      "clue": "Страна со столицей Катманду",
       "answer": "НЕПАЛ",
       "display": "Непал",
       "cells": [
@@ -99,12 +99,12 @@
         76,
         14
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q837"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Государство в Южной Азии",
+      "clue_url": "https://ru.wikipedia.org/wiki/Непал"
     },
     {
-      "clue": "Царица эллинистического Египта из македонской династии Птолемеев",
+      "clue": "Египетская царица, возлюбленная Марка Антония",
       "answer": "КЛЕОПАТРА",
       "display": "Клеопатра",
       "cells": [
@@ -118,9 +118,9 @@
         33,
         4
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q635"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Царица эллинистического Египта из македонской династии Птолемеев",
+      "clue_url": "https://ru.wikipedia.org/wiki/Клеопатра"
     },
     {
       "clue": "Зодиакальное созвездие, находящееся между Водолеем и Стрельцом",
@@ -170,7 +170,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D0%BF%D0%B0%D0%B4%D0%BE%D0%BA"
     },
     {
-      "clue": "Повелитель демонов ветров",
+      "clue": "Ассиро-вавилонский повелитель демонов ветров, сын бога Ханби",
       "answer": "ПАЗУЗУ",
       "display": "Пазузу",
       "cells": [
@@ -181,12 +181,12 @@
         87,
         25
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q732551"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Повелитель демонов ветров",
+      "clue_url": "https://ru.wikipedia.org/wiki/Пазузу"
     },
     {
-      "clue": "Ячейка под экипировку у персонажа; место для установки камня в экипировке",
+      "clue": "Разъем в компьютере",
       "answer": "СЛОТ",
       "display": "Слот",
       "cells": [
@@ -195,12 +195,12 @@
         86,
         22
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BB%D0%BE%D1%82"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Ячейка под экипировку у персонажа; место для установки камня в экипировке",
+      "clue_url": "https://sinonim.org/sc/37573/10"
     },
     {
-      "clue": "Государство в Центральной Азии",
+      "clue": "Государство со столицей в Бишкеке",
       "answer": "КЫРГЫЗСТАН",
       "display": "Кыргызстан",
       "cells": [
@@ -215,12 +215,12 @@
         55,
         83
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q813"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Государство в Центральной Азии",
+      "clue_url": "https://ru.wikipedia.org/wiki/Кыргызстан"
     },
     {
-      "clue": "Аллотропная модификация химического элемента-кислорода",
+      "clue": "Газ, чьё название происходит от греческого «пахну»",
       "answer": "ОЗОН",
       "display": "Озон",
       "cells": [
@@ -229,12 +229,12 @@
         50,
         7
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q36933"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Аллотропная модификация химического элемента-кислорода",
+      "clue_url": "https://ru.wikipedia.org/wiki/Озон"
     },
     {
-      "clue": "Еврейский праздник",
+      "clue": "Судный день в иудаизме",
       "answer": "ЙОМКИПУР",
       "display": "Йом-кипур",
       "cells": [
@@ -247,9 +247,9 @@
         66,
         80
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q132994"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Еврейский праздник",
+      "clue_url": "https://ru.wikipedia.org/wiki/Йом-кипур"
     }
   ]
 }

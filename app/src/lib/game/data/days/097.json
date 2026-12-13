@@ -37,7 +37,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B8%D0%BA%D1%82%D0%BE"
     },
     {
-      "clue": "Российский интернет-сервис объявлений",
+      "clue": "Площадка, где в апреле 2023 года было больше 150 миллионов активных объявлений",
       "answer": "АВИТО",
       "display": "Авито",
       "cells": [
@@ -47,9 +47,9 @@
         55,
         39
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4034642"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Российский интернет-сервис объявлений",
+      "clue_url": "https://ru.wikipedia.org/wiki/Авито"
     },
     {
       "clue": "Надкогорта млекопитающих животных",
@@ -82,7 +82,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B7%D0%B4%D0%BE%D1%85"
     },
     {
-      "clue": "Мультипликационная культура Японии",
+      "clue": "Японские мультфильмы, рассчитанные в основном на подростков и взрослых",
       "answer": "АНИМЕ",
       "display": "Аниме",
       "cells": [
@@ -92,9 +92,9 @@
         3,
         21
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1107"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Мультипликационная культура Японии",
+      "clue_url": "https://ru.wikipedia.org/wiki/Аниме"
     },
     {
       "clue": "Выступающая часть лица или морды",
@@ -188,7 +188,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B5%D0%BB%D0%BE"
     },
     {
-      "clue": "Российский драматический сериал Душана Глигорова 2025 года",
+      "clue": "Сериал Душана Глигорова по рассказу Дениса Драгунского «Дочь военного пенсионера»",
       "answer": "АУТСОРС",
       "display": "Аутсорс",
       "cells": [
@@ -200,9 +200,9 @@
         43,
         48
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q132769188"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Российский драматический сериал Душана Глигорова 2025 года",
+      "clue_url": "https://ru.wikipedia.org/wiki/Аутсорс"
     }
   ]
 }

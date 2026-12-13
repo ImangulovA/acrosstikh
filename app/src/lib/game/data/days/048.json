@@ -193,7 +193,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%86%D0%B8%D1%80%D0%BA%D0%BE%D0%BD"
     },
     {
-      "clue": "Крупное хищное млекопитающее семейства кошачьих",
+      "clue": "Барс снежной национальности",
       "answer": "ИРБИС",
       "display": "Ирбис",
       "cells": [
@@ -203,9 +203,9 @@
         33,
         12
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q30197"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Крупное хищное млекопитающее семейства кошачьих",
+      "clue_url": "https://sinonim.org/sc/7689/3"
     },
     {
       "clue": "Жидкое горючее ископаемое",

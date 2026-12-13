@@ -135,7 +135,7 @@
       "clue_url": "https://sinonim.org/sc/4609/159"
     },
     {
-      "clue": "Государство в Юго-Восточной Азии",
+      "clue": "Государство со столицей во Вьентьяне",
       "answer": "ЛАОС",
       "display": "Лаос",
       "cells": [
@@ -144,9 +144,9 @@
         53,
         36
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q819"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Государство в Юго-Восточной Азии",
+      "clue_url": "https://ru.wikipedia.org/wiki/Лаос"
     },
     {
       "clue": "Дерево в мишуре",
@@ -163,7 +163,7 @@
       "clue_url": "https://sinonim.org/sc/19573/9"
     },
     {
-      "clue": "Американский актёр, кинорежиссёр, сценарист, продюсер и крунер",
+      "clue": "Исполнитель роли Джона Доу в «Семи» Финчера",
       "answer": "КЕВИНСПЕЙСИ",
       "display": "Кевин Спейси",
       "cells": [
@@ -179,9 +179,9 @@
         55,
         42
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q25144"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Американский актёр, кинорежиссёр, сценарист, продюсер и крунер",
+      "clue_url": "https://ru.wikipedia.org/wiki/Спейси,_Кевин"
     }
   ]
 }

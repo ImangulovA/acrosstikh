@@ -38,7 +38,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q380436"
     },
     {
-      "clue": "Русский боярский род, затем царская и императорская династия",
+      "clue": "Какая династия воцарилась после Смутного времени на русском престоле (название во мн. ч.)",
       "answer": "РОМАНОВЫ",
       "display": "Романовы",
       "cells": [
@@ -51,9 +51,9 @@
         59,
         69
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q112707"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Русский боярский род, затем царская и императорская династия",
+      "clue_url": "https://sinonim.org/sc/30309/17"
     },
     {
       "clue": "Австралийский актёр",
@@ -133,7 +133,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q305561"
     },
     {
-      "clue": "Античный город",
+      "clue": "Город, руины которого Генрих Шлиман нашёл на холме Гиссарлык",
       "answer": "ТРОЯ",
       "display": "Троя",
       "cells": [
@@ -142,9 +142,9 @@
         7,
         38
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q22647"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Античный город",
+      "clue_url": "https://ru.wikipedia.org/wiki/Троя"
     },
     {
       "clue": "Стереотипное, унаследованное действие, поведение",
@@ -178,7 +178,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D1%81%D1%82"
     },
     {
-      "clue": "Американский физик, руководитель Манхэттенского проекта",
+      "clue": "Фильм Кристофера Нолана 2023 года с Киллианом Мерфи",
       "answer": "ОППЕНГЕЙМЕР",
       "display": "Оппенгеймер",
       "cells": [
@@ -194,9 +194,9 @@
         75,
         16
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q132537"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Американский физик, руководитель Манхэттенского проекта",
+      "clue_url": "https://ru.wikipedia.org/wiki/Оппенгеймер_(фильм)"
     },
     {
       "clue": "Фильм Мартина Скорсезе",

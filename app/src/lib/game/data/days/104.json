@@ -37,7 +37,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q208758"
     },
     {
-      "clue": "Глубокая горная долина с отвесными неприступными склонами",
+      "clue": "Горная долина, которую река промыла в массиве",
       "answer": "УЩЕЛЬЕ",
       "display": "Ущелье",
       "cells": [
@@ -48,12 +48,12 @@
         7,
         46
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q2042028"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Глубокая горная долина с отвесными неприступными склонами",
+      "clue_url": "https://ru.wikipedia.org/wiki/Ущелье"
     },
     {
-      "clue": "Британская актриса",
+      "clue": "Британская актриса, сыгравшая Сару в «Суспирии» 2018 года",
       "answer": "МИАГОТ",
       "display": "Миа Гот",
       "cells": [
@@ -64,9 +64,9 @@
         51,
         20
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q20974095"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Британская актриса",
+      "clue_url": "https://ru.wikipedia.org/wiki/Гот,_Миа"
     },
     {
       "clue": "Механическая характеристика системы",
@@ -130,7 +130,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q120"
     },
     {
-      "clue": "Часть суток между вечером и утром",
+      "clue": "Любимое вампирами время суток",
       "answer": "НОЧЬ",
       "display": "ночь",
       "cells": [
@@ -139,9 +139,9 @@
         45,
         70
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L310766"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Часть суток между вечером и утром",
+      "clue_url": "https://sinonim.org/sc/6013/40"
     },
     {
       "clue": "Единица счёта в волейболе",
@@ -189,7 +189,7 @@
       "clue_url": "https://сканворд.рф/dictionary/абсент"
     },
     {
-      "clue": "Плюшевый мишка, персонаж повестей и стихов Алана Александра Милна",
+      "clue": "Медвежонок, впервые появившийся в печати 14 октября 1926 года",
       "answer": "ВИННИПУХ",
       "display": "Винни-Пух",
       "cells": [
@@ -202,9 +202,9 @@
         9,
         49
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q188574"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Плюшевый мишка, персонаж повестей и стихов Алана Александра Милна",
+      "clue_url": "https://ru.wikipedia.org/wiki/Винни-Пух"
     },
     {
       "clue": "Князь Новгородский",
@@ -222,7 +222,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q7990"
     },
     {
-      "clue": "Российская певица",
+      "clue": "Певица, занявшая второе место на \"Евровидении\" 2000 года",
       "answer": "АЛСУ",
       "display": "Алсу",
       "cells": [
@@ -231,9 +231,9 @@
         11,
         44
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q270951"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Российская певица",
+      "clue_url": "https://sinonim.org/sc/53632/100"
     }
   ]
 }

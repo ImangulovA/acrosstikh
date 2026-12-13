@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Российский тиктокер, стример и музыкант",
+      "clue": "Тиктокер, прославившийся совместными стримами с Некоглаем",
       "answer": "ИВАНЗОЛО",
       "display": "Иван Золо",
       "cells": [
@@ -34,9 +34,9 @@
         48,
         37
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q127608367"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Российский тиктокер, стример и музыкант",
+      "clue_url": "https://ru.wikipedia.org/wiki/Иван_Золо"
     },
     {
       "clue": "Индивидуально выраженное явление",

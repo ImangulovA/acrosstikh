@@ -113,7 +113,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q25391"
     },
     {
-      "clue": "Русский боярский род, затем царская и императорская династия",
+      "clue": "Династия, пришедшая на смену Рюриковичам (название во мн. ч.)",
       "answer": "РОМАНОВЫ",
       "display": "Романовы",
       "cells": [
@@ -126,9 +126,9 @@
         54,
         14
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q112707"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Русский боярский род, затем царская и императорская династия",
+      "clue_url": "https://sinonim.org/sc/30309/10"
     },
     {
       "clue": "Повесть Александра Грина",

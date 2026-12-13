@@ -38,7 +38,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q38959"
     },
     {
-      "clue": "Восточнославянский народ, самый многочисленный в России и Европе",
+      "clue": "Аборигены Пензы, Рязани и Ярославля",
       "answer": "РУССКИЕ",
       "display": "Русские",
       "cells": [
@@ -50,9 +50,9 @@
         73,
         10
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q49542"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Восточнославянский народ, самый многочисленный в России и Европе",
+      "clue_url": "https://sinonim.org/sc/585/0"
     },
     {
       "clue": "Вид растений семейства Тыквенные",
@@ -118,7 +118,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%B1%D1%81%D0%BE%D0%BB%D1%8E%D1%82"
     },
     {
-      "clue": "Народно-христианский праздник восточных славян",
+      "clue": "19 августа, праздник",
       "answer": "ЯБЛОЧНЫЙСПАС",
       "display": "Яблочный Спас",
       "cells": [
@@ -135,9 +135,9 @@
         23,
         45
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1969422"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Народно-христианский праздник восточных славян",
+      "clue_url": "https://sinonim.org/sc/18316/54"
     },
     {
       "clue": "Философ",

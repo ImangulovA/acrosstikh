@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Американский и израильский физик-теоретик, писатель, космолог",
+      "clue": "Основатель гарвардской Инициативы по изучению чёрных дыр",
       "answer": "АВИЛОУБ",
       "display": "Ави Лоуб",
       "cells": [
@@ -33,9 +33,9 @@
         67,
         39
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q2821842"
+      "clue_src": "crossword:ru.wikipedia.org",
+      "clue_prev": "Американский и израильский физик-теоретик, писатель, космолог",
+      "clue_url": "https://ru.wikipedia.org/wiki/Лоуб,_Ави"
     },
     {
       "clue": "Чистый, ровный и протяжный звук, издаваемый ударом по твёрдому телу",
@@ -95,7 +95,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L104656"
     },
     {
-      "clue": "Крупное хищное млекопитающее семейства кошачьих",
+      "clue": "Любитель снега среди кошачьих",
       "answer": "ИРБИС",
       "display": "Ирбис",
       "cells": [
@@ -105,9 +105,9 @@
         28,
         8
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q30197"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Крупное хищное млекопитающее семейства кошачьих",
+      "clue_url": "https://sinonim.org/sc/7689/62"
     },
     {
       "clue": "Русское женское имя; уменьш.-ласк. к Анна",
@@ -140,7 +140,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%B5%D1%87%D1%8C"
     },
     {
-      "clue": "Режим работы реактивных двигателей",
+      "clue": "Серия фильмов о гонках с Вином Дизелем",
       "answer": "ФОРСАЖ",
       "display": "Форсаж",
       "cells": [
@@ -151,9 +151,9 @@
         22,
         50
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q29426"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Режим работы реактивных двигателей",
+      "clue_url": "https://sinonim.org/sc/38499/21"
     },
     {
       "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
@@ -217,7 +217,7 @@
       "clue_url": "https://сканворд.рф/dictionary/аполлон"
     },
     {
-      "clue": "Государство на Ближнем Востоке",
+      "clue": "На государственном флаге какой страны изображен кедр",
       "answer": "ЛИВАН",
       "display": "Ливан",
       "cells": [
@@ -227,9 +227,9 @@
         18,
         21
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q822"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Государство на Ближнем Востоке",
+      "clue_url": "https://sinonim.org/sc/4704/59"
     }
   ]
 }
