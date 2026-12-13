@@ -3,218 +3,206 @@
   "id": "dyk-60",
   "title": "Знаете ли вы 60",
   "date": null,
-  "fact": "Канцлер Англии пытался не пустить архиепископа Йоркского в его стольный город.",
-  "key": "Канцлер Англии",
+  "fact": "Название рекордного электромобиля отражало характер жены его создателя.",
+  "key": "его создателя",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Роберт де Гант",
-    "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B1%D0%B5%D1%80%D1%82_%D0%B4%D0%B5_%D0%93%D0%B0%D0%BD%D1%82"
+    "title": "Википедия: Женатзи, Камиль",
+    "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D0%BD%D0%B0%D1%82%D0%B7%D0%B8%2C_%D0%9A%D0%B0%D0%BC%D0%B8%D0%BB%D1%8C"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-10#10%E2%80%9413_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-02#9%E2%80%9412_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 9.6,
-    "ui_lab_id": "dyk-58"
+    "subject_pv_monthly": 51.9,
+    "ui_lab_id": "dyk-102",
+    "reorder_src": "day-103"
   },
   "clues": [
     {
-      "clue": "Этноцентрированная постапокалиптическая антиутопия Т. Н. Толстой",
-      "answer": "КЫСЬ",
-      "display": "Кысь",
+      "clue": "Российский певец, рэпер, автор песен и актёр",
+      "answer": "ЕГОРКРИД",
+      "display": "Егор Крид",
       "cells": [
-        38,
-        61,
-        37,
-        29
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4250991"
-    },
-    {
-      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
-      "answer": "АВГУСТ",
-      "display": "Август",
-      "cells": [
-        2,
-        51,
-        63,
-        24,
-        25,
-        16
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q122"
-    },
-    {
-      "clue": "Государство в Южной Азии",
-      "answer": "НЕПАЛ",
-      "display": "Непал",
-      "cells": [
-        21,
+        52,
+        17,
+        54,
         34,
-        14,
-        8,
+        44,
+        13,
+        7,
         58
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q837"
+      "clue_url": "https://www.wikidata.org/wiki/Q20483301"
     },
     {
-      "clue": "В древнегреческой мифологии группы персонажей",
-      "answer": "ЦИКЛОПЫ",
-      "display": "Циклопы",
+      "clue": "Род растений",
+      "answer": "ГЕРБЕРА",
+      "display": "Гербера",
       "cells": [
-        4,
-        36,
-        1,
-        18,
-        48,
-        40,
-        15
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q128430"
-    },
-    {
-      "clue": "Часть рукава одежды, облегающая это место",
-      "answer": "ЛОКОТЬ",
-      "display": "локоть",
-      "cells": [
-        11,
-        43,
-        45,
-        50,
-        56,
-        59
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%BE%D0%BA%D0%BE%D1%82%D1%8C"
-    },
-    {
-      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
-      "answer": "ЕГИПЕТ",
-      "display": "Египет",
-      "cells": [
-        52,
-        10,
-        33,
-        35,
-        6,
-        26
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q79"
-    },
-    {
-      "clue": "Твёрдый, заострённый на конце вырост на голове некоторых животных",
-      "answer": "РОГ",
-      "display": "рог",
-      "cells": [
-        7,
-        64,
-        49
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D0%B3"
-    },
-    {
-      "clue": "Творческое объединение",
-      "answer": "АНТИХАЙП",
-      "display": "Антихайп",
-      "cells": [
-        30,
-        9,
-        28,
-        27,
-        32,
-        17,
+        53,
+        49,
         42,
-        23
+        28,
+        61,
+        9,
+        5
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q120281557"
+      "clue_url": "https://www.wikidata.org/wiki/Q310654"
     },
     {
-      "clue": "Выступающая часть лица или морды",
-      "answer": "НОС",
-      "display": "нос",
+      "clue": "Простое вещество, металл",
+      "answer": "ОЛОВО",
+      "display": "Олово",
       "cells": [
-        60,
-        54,
-        55
+        25,
+        30,
+        32,
+        4,
+        27
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_prev": "Химический элемент с порядковым номером 50",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137284"
+    },
+    {
+      "clue": "Почётный титул в ряде стран",
+      "answer": "СЭР",
+      "display": "сэр",
+      "cells": [
+        55,
+        19,
+        24
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1144303"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L168305"
     },
     {
-      "clue": "Человек, совершивший подвиги мужества, доблести, самоотверженности",
-      "answer": "ГЕРОЙ",
-      "display": "герой",
+      "clue": "Страшная история про Пеннивайза",
+      "answer": "ОНО",
+      "display": "Оно",
       "cells": [
-        53,
-        22,
-        31,
         39,
-        62
+        6,
+        16
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Употребляется при обозначении предмета речи",
+      "clue_url": "https://sinonim.org/sc/825/72"
+    },
+    {
+      "clue": "Наружная часть туши животного над филе; сорт мяса",
+      "answer": "ЗАТЫЛОК",
+      "display": "затылок",
+      "cells": [
+        57,
+        41,
+        45,
+        51,
+        38,
+        56,
+        11
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B3%D0%B5%D1%80%D0%BE%D0%B9"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D1%82%D1%8B%D0%BB%D0%BE%D0%BA"
     },
     {
-      "clue": "Командный игровой вид спорта",
-      "answer": "ЛЯКРОСС",
-      "display": "Лякросс",
+      "clue": "Турецкий актёр",
+      "answer": "ДЖАНЯМАН",
+      "display": "Джан Яман",
       "cells": [
-        5,
-        20,
+        14,
+        48,
+        43,
+        15,
+        63,
+        26,
+        59,
+        50
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q31190494"
+    },
+    {
+      "clue": "«Безжизненный» газ",
+      "answer": "АЗОТ",
+      "display": "Азот",
+      "cells": [
+        37,
+        3,
+        18,
+        33
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Химический элемент с порядковым номером 7",
+      "clue_url": "https://sinonim.org/sc/22929/200"
+    },
+    {
+      "clue": "Сила, препятствующая движению одного тела по поверхности другого",
+      "answer": "ТРЕНИЕ",
+      "display": "Трение",
+      "cells": [
+        23,
         47,
-        65,
-        66,
-        19,
-        46
+        10,
+        1,
+        29,
+        21
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q185851"
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D0%B5"
     },
     {
-      "clue": "Химический элемент с порядковым номером 53",
-      "answer": "ИОД",
-      "display": "Иод",
+      "clue": "Под неё Дед Мороз кладёт подарки",
+      "answer": "ЕЛКА",
+      "display": "Ёлка",
       "cells": [
-        13,
-        57,
-        67
+        46,
+        20,
+        22,
+        35
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1103"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
+      "clue_url": "https://sinonim.org/sc/19573/194"
     },
     {
-      "clue": "Государство в Юго-Западной Азии",
-      "answer": "ИРАН",
-      "display": "Иран",
+      "clue": "Место для лежания, постель",
+      "answer": "ЛОЖЕ",
+      "display": "ложе",
       "cells": [
+        62,
         12,
-        44,
-        41,
-        3
+        36,
+        8
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q794"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L145057"
+    },
+    {
+      "clue": "Лёгкое быстрое судно",
+      "answer": "ЯХТА",
+      "display": "яхта",
+      "cells": [
+        31,
+        40,
+        60,
+        2
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L183749"
     }
   ]
 }

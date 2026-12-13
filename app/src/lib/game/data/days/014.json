@@ -3,242 +3,229 @@
   "id": "dyk-14",
   "title": "Знаете ли вы 14",
   "date": null,
-  "fact": "Греческие богини соперничали из-за яблока раздора, каталонские архитекторы — в квартале раздора.",
-  "key": "Квартал раздора",
-  "key_src": "article_title",
+  "fact": "Европейские страны, поддержавшие правительство Камеруна в англоязычном кризисе, были франкоязычными.",
+  "key": "поддержавшие",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Квартал раздора",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB_%D1%80%D0%B0%D0%B7%D0%B4%D0%BE%D1%80%D0%B0"
+    "title": "Википедия: Международная реакция на англоязычный кризис в Камеруне",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D1%80%D0%B5%D0%B0%D0%BA%D1%86%D0%B8%D1%8F_%D0%BD%D0%B0_%D0%B0%D0%BD%D0%B3%D0%BB%D0%BE%D1%8F%D0%B7%D1%8B%D1%87%D0%BD%D1%8B%D0%B9_%D0%BA%D1%80%D0%B8%D0%B7%D0%B8%D1%81_%D0%B2_%D0%9A%D0%B0%D0%BC%D0%B5%D1%80%D1%83%D0%BD%D0%B5"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-08#6%E2%80%949_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-04#13%E2%80%9416_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 108.5,
-    "ui_lab_id": "dyk-11"
+    "subject_pv_monthly": 20,
+    "ui_lab_id": "dyk-94",
+    "reorder_src": "day-096"
   },
   "clues": [
     {
-      "clue": "Совокупность проявлений болезни",
-      "answer": "КЛИНИКА",
-      "display": "Клиника",
+      "clue": "Отдельное движение в серии однородных действий, часть более сложного действия",
+      "answer": "ПРИЕМ",
+      "display": "приём",
       "cells": [
-        67,
-        33,
-        13,
-        21,
-        15,
-        52,
-        69
+        18,
+        47,
+        66,
+        11,
+        87
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B0"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D1%91%D0%BC"
     },
     {
-      "clue": "Время суток",
-      "answer": "ВЕЧЕР",
-      "display": "вечер",
+      "clue": "Государство на Аравийском полуострове",
+      "answer": "ОМАН",
+      "display": "Оман",
       "cells": [
-        68,
-        74,
-        23,
-        5,
-        20
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L95517"
-    },
-    {
-      "clue": "Российский интернет-сервис объявлений",
-      "answer": "АВИТО",
-      "display": "Авито",
-      "cells": [
-        38,
-        66,
-        8,
-        59,
-        63
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4034642"
-    },
-    {
-      "clue": "Система обнаружения",
-      "answer": "РАДАР",
-      "display": "Радар",
-      "cells": [
-        56,
-        45,
-        78,
-        76,
-        2
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q47528"
-    },
-    {
-      "clue": "Класс электронных устройств",
-      "answer": "ТРИГГЕР",
-      "display": "Триггер",
-      "cells": [
-        71,
         42,
-        27,
+        45,
+        15,
+        16
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q842"
+    },
+    {
+      "clue": "Американский телесериал",
+      "answer": "ДЕКСТЕР",
+      "display": "Декстер",
+      "cells": [
+        20,
         1,
+        9,
         12,
-        3,
-        64
+        40,
+        70,
+        3
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q183406"
+      "clue_url": "https://www.wikidata.org/wiki/Q23577"
     },
     {
-      "clue": "Химический элемент с порядковым номером 7",
-      "answer": "АЗОТ",
-      "display": "Азот",
+      "clue": "Богатырь русского народного эпоса",
+      "answer": "ДОБРЫНЯНИКИТИЧ",
+      "display": "Добрыня Никитич",
       "cells": [
-        81,
-        28,
-        17,
-        62
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q627"
-    },
-    {
-      "clue": "Российский криминальный сериал 2024 года",
-      "answer": "ЛИХИЕ",
-      "display": "Лихие",
-      "cells": [
-        48,
-        26,
+        21,
+        56,
+        71,
+        31,
+        59,
+        61,
         57,
         53,
-        19
+        74,
+        64,
+        34,
+        35,
+        10,
+        60
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q123956512"
+      "clue_url": "https://www.wikidata.org/wiki/Q779966"
     },
     {
-      "clue": "Крепкий алкогольный напиток, распространённый в Турции",
-      "answer": "РАКЫ",
-      "display": "Ракы",
+      "clue": "Большая часть света с маленькими Люксембургами.",
+      "answer": "ЕВРОПА",
+      "display": "Европа",
       "cells": [
-        75,
-        47,
-        44,
-        65
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%BA%D1%8B"
-    },
-    {
-      "clue": "Женское имя",
-      "answer": "АЛИСА",
-      "display": "Алиса",
-      "cells": [
-        55,
-        73,
-        22,
-        51,
-        36
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BB%D0%B8%D1%81%D0%B0"
-    },
-    {
-      "clue": "Указание воздержаться от действия",
-      "answer": "ЗАПРЕТ",
-      "display": "запрет",
-      "cells": [
-        39,
-        24,
-        18,
-        37,
-        54,
-        46
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L110286"
-    },
-    {
-      "clue": "Ребёнок женского пола",
-      "answer": "ДОЧКА",
-      "display": "дочка",
-      "cells": [
-        40,
-        41,
-        4,
-        61,
-        30
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L107503"
-    },
-    {
-      "clue": "Английский рок-музыкант",
-      "answer": "ОЗЗИОСБОРН",
-      "display": "Оззи Осборн",
-      "cells": [
-        11,
-        29,
-        77,
-        58,
-        34,
-        6,
-        32,
-        49,
+        36,
+        33,
+        65,
         80,
+        30,
         50
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q133151"
+      "clue_src": "owner",
+      "clue_prev": "Часть света, где лежат Франция и Италия"
     },
     {
-      "clue": "Мальчик или девочка в раннем возрасте",
-      "answer": "РЕБЕНОК",
-      "display": "ребёнок",
+      "clue": "Намерение, предположение",
+      "answer": "РАСЧЕТ",
+      "display": "расчёт",
       "cells": [
-        70,
-        60,
-        10,
-        9,
-        14,
-        79,
-        7
+        23,
+        77,
+        69,
+        84,
+        22,
+        13
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82"
+    },
+    {
+      "clue": "Сериал 2022 года",
+      "answer": "ЖИЗНЬПОВЫЗОВУ",
+      "display": "Жизнь по вызову",
+      "cells": [
+        24,
+        28,
+        82,
+        85,
+        38,
+        5,
+        4,
+        51,
+        17,
+        67,
+        62,
+        26,
+        48
+      ],
+      "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1117215"
+      "clue_url": "https://www.wikidata.org/wiki/Q114953709"
     },
     {
       "clue": "Штат США",
       "answer": "АЛЯСКА",
       "display": "Аляска",
       "cells": [
-        72,
-        25,
-        31,
-        16,
-        35,
-        43
+        32,
+        55,
+        81,
+        8,
+        43,
+        44
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q797"
+    },
+    {
+      "clue": "То, что придумано, порождено воображением",
+      "answer": "ВЫМЫСЕЛ",
+      "display": "вымысел",
+      "cells": [
+        41,
+        83,
+        63,
+        86,
+        39,
+        46,
+        37
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L98481"
+    },
+    {
+      "clue": "В Англии -- представитель государственной судебной власти на территории графства",
+      "answer": "ШЕРИФ",
+      "display": "шериф",
+      "cells": [
+        27,
+        6,
+        14,
+        68,
+        75
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%88%D0%B5%D1%80%D0%B8%D1%84"
+    },
+    {
+      "clue": "Царь всея Руси, великий князь Московский и всея Руси",
+      "answer": "ИВАНГРОЗНЫЙ",
+      "display": "Иван Грозный",
+      "cells": [
+        88,
+        2,
+        52,
+        49,
+        54,
+        76,
+        19,
+        58,
+        78,
+        72,
+        7
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q7996"
+    },
+    {
+      "clue": "Шишкина мать",
+      "answer": "ЕЛКА",
+      "display": "Ёлка",
+      "cells": [
+        29,
+        73,
+        79,
+        25
+      ],
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
+      "clue_url": "https://сканворд.рф/dictionary/ёлка"
     }
   ]
 }

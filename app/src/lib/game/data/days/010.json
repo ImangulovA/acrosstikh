@@ -3,247 +3,226 @@
   "id": "dyk-10",
   "title": "Знаете ли вы 10",
   "date": null,
-  "fact": "Бургундский герцог положил начало винному региону, запретив сажать высокоурожайный сорт винограда.",
-  "key": "винному региону",
+  "fact": "В сцене у фонтана художник своеобразно раскрывает сюжет поиска невесты для сына Авраама.",
+  "key": "сцене у фонтана",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Божоле (аппелласьон)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%B6%D0%BE%D0%BB%D0%B5_%28%D0%B0%D0%BF%D0%BF%D0%B5%D0%BB%D0%BB%D0%B0%D1%81%D1%8C%D0%BE%D0%BD%29"
+    "title": "Википедия: Ревекка и Элиезер (картина Мурильо)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B2%D0%B5%D0%BA%D0%BA%D0%B0_%D0%B8_%D0%AD%D0%BB%D0%B8%D0%B5%D0%B7%D0%B5%D1%80_%28%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B0_%D0%9C%D1%83%D1%80%D0%B8%D0%BB%D1%8C%D0%BE%29"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-09#30_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_%E2%80%94_2_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-05#5%E2%80%948_%D0%BC%D0%B0%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 252,
-    "ui_lab_id": "dyk-07"
+    "subject_pv_monthly": 34.7,
+    "ui_lab_id": "dyk-31",
+    "reorder_src": "day-034"
   },
   "clues": [
     {
-      "clue": "Город в России",
-      "answer": "ВЫБОРГ",
-      "display": "Выборг",
+      "clue": "Город в России, столица Республики Коми",
+      "answer": "СЫКТЫВКАР",
+      "display": "Сыктывкар",
       "cells": [
-        59,
-        60,
+        23,
+        39,
+        22,
+        48,
+        61,
         1,
-        75,
-        3,
-        82
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%B3"
-    },
-    {
-      "clue": "Инструмент шитья",
-      "answer": "ИГЛА",
-      "display": "Игла",
-      "cells": [
-        10,
-        12,
-        29,
-        86
+        53,
+        54,
+        34
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q142690"
+      "clue_url": "https://www.wikidata.org/wiki/Q2143"
     },
     {
-      "clue": "Американский актёр",
-      "answer": "НИКОЛАСКЕЙДЖ",
-      "display": "Николас Кейдж",
+      "clue": "Мультиспортивная организация в Москве",
+      "answer": "ЦСКА",
+      "display": "ЦСКА",
       "cells": [
-        34,
-        23,
-        63,
-        35,
-        20,
-        69,
-        8,
-        9,
-        13,
-        70,
-        7,
+        3,
+        59,
+        37,
         68
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q42869"
+      "clue_url": "https://www.wikidata.org/wiki/Q32140"
     },
     {
-      "clue": "Бытовой режущий инструмент",
-      "answer": "НОЖНИЦЫ",
-      "display": "ножницы",
-      "cells": [
-        80,
-        67,
-        22,
-        6,
-        79,
-        15,
-        72
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L9436"
-    },
-    {
-      "clue": "Отражение нападения",
-      "answer": "ОТПОР",
-      "display": "отпор",
-      "cells": [
-        21,
-        50,
-        18,
-        16,
-        66
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BF%D0%BE%D1%80"
-    },
-    {
-      "clue": "Музыкальное качество",
-      "answer": "МАЖОР",
-      "display": "Мажор",
-      "cells": [
-        36,
-        56,
-        55,
-        81,
-        83
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q58795659"
-    },
-    {
-      "clue": "Химический элемент",
-      "answer": "УРАН",
-      "display": "Уран",
-      "cells": [
-        37,
-        38,
-        54,
-        25
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L34893"
-    },
-    {
-      "clue": "Единица плоского угла",
-      "answer": "РАДИАН",
-      "display": "Радиан",
-      "cells": [
-        48,
-        46,
-        85,
-        32,
-        28,
-        43
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q33680"
-    },
-    {
-      "clue": "Часть света, где лежат Франция и Италия",
+      "clue": "То, что у Азии по соседству",
       "answer": "ЕВРОПА",
       "display": "Европа",
       "cells": [
+        56,
+        57,
+        71,
+        33,
         49,
-        52,
-        76,
-        42,
-        47,
-        84
+        75
       ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
+      "clue_src": "owner",
+      "clue_prev": "Часть света, где лежат Франция и Италия"
     },
     {
-      "clue": "Справочно-информационный интернет-портал России",
-      "answer": "ГОСУСЛУГИ",
-      "display": "Госуслуги",
+      "clue": "Иранский Новый год",
+      "answer": "НАВРУЗ",
+      "display": "Навруз",
       "cells": [
-        4,
-        19,
-        74,
-        5,
-        61,
-        24,
-        44,
+        10,
+        35,
+        70,
+        29,
+        7,
+        31
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q483236"
+    },
+    {
+      "clue": "Семейство млекопитающих из отряда однопроходных",
+      "answer": "ЕХИДНА",
+      "display": "Ехидна",
+      "cells": [
+        6,
+        15,
+        51,
         17,
+        67,
+        14
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q21824"
+    },
+    {
+      "clue": "Чувство большого страха",
+      "answer": "УЖАС",
+      "display": "ужас",
+      "cells": [
+        16,
+        19,
+        72,
+        2
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L172735"
+    },
+    {
+      "clue": "Чувственно постигаемое явление",
+      "answer": "ФЕНОМЕН",
+      "display": "феномен",
+      "cells": [
+        8,
+        58,
+        32,
+        9,
+        74,
+        4,
+        20
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%84%D0%B5%D0%BD%D0%BE%D0%BC%D0%B5%D0%BD"
+    },
+    {
+      "clue": "Приключения мужа Пенелопы",
+      "answer": "ОДИССЕЯ",
+      "display": "Одиссея",
+      "cells": [
+        50,
+        62,
+        21,
+        65,
+        52,
+        26,
+        64
+      ],
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Древнегреческая эпическая поэма",
+      "clue_url": "https://сканворд.рф/dictionary/одиссея"
+    },
+    {
+      "clue": "Девушка или женщина, вступающая в брак",
+      "answer": "НЕВЕСТА",
+      "display": "невеста",
+      "cells": [
+        13,
+        42,
+        24,
+        47,
+        36,
+        11,
+        73
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L132139"
+    },
+    {
+      "clue": "Субъект Российской Федерации",
+      "answer": "ТЫВА",
+      "display": "Тыва",
+      "cells": [
+        60,
+        66,
+        40,
+        69
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q960"
+    },
+    {
+      "clue": "Нечто самодовлеющее, независимое от каких-либо условий, отношений и т. п",
+      "answer": "АБСОЛЮТ",
+      "display": "Абсолют",
+      "cells": [
+        30,
+        28,
+        44,
+        27,
+        63,
+        45,
+        43
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%B1%D1%81%D0%BE%D0%BB%D1%8E%D1%82"
+    },
+    {
+      "clue": "Режущий инструмент",
+      "answer": "НОЖ",
+      "display": "нож",
+      "cells": [
+        55,
+        18,
+        46
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L134803"
+    },
+    {
+      "clue": "Комедийная драма Шона Бейкера 2024 года",
+      "answer": "АНОРА",
+      "display": "Анора",
+      "cells": [
+        12,
+        5,
+        25,
+        38,
         41
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4373230"
-    },
-    {
-      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
-      "answer": "ИЗВНЕ",
-      "display": "Извне",
-      "cells": [
-        51,
-        45,
-        31,
-        71,
-        39
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
-    },
-    {
-      "clue": "Сленг нечто плохое, низкокачественное",
-      "answer": "ОТСТОЙ",
-      "display": "отстой",
-      "cells": [
-        30,
-        77,
-        53,
-        57,
-        62,
-        73
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D1%81%D1%82%D0%BE%D0%B9"
-    },
-    {
-      "clue": "Часть суток между вечером и утром",
-      "answer": "НОЧЬ",
-      "display": "ночь",
-      "cells": [
-        33,
-        64,
-        27,
-        58
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L310766"
-    },
-    {
-      "clue": "Государство в Южной Америке",
-      "answer": "УРУГВАЙ",
-      "display": "Уругвай",
-      "cells": [
-        2,
-        14,
-        65,
-        40,
-        78,
-        26,
-        11
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q77"
+      "clue_url": "https://www.wikidata.org/wiki/Q123185887"
     }
   ]
 }

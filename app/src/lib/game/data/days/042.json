@@ -3,245 +3,216 @@
   "id": "dyk-42",
   "title": "Знаете ли вы 42",
   "date": null,
-  "fact": "В Санкт-Петербурге, помимо дворцов царских и золотых, существовал дворец пролетарский и преступный.",
-  "key": "Скобский дворец",
-  "key_src": "article_title",
+  "fact": "Младшего брата будущего Героя Труда порицали за то, что он играл женские роли.",
+  "key": "Младшего брата",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Скобский дворец",
-    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BE%D0%B1%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86"
+    "title": "Википедия: Мурадов, Гафлан Мамедрза оглы",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%2C_%D0%93%D0%B0%D1%84%D0%BB%D0%B0%D0%BD_%D0%9C%D0%B0%D0%BC%D0%B5%D0%B4%D1%80%D0%B7%D0%B0_%D0%BE%D0%B3%D0%BB%D1%8B"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-03#24%E2%80%9427_%D0%BC%D0%B0%D1%80%D1%82%D0%B0",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-05#28_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F_%E2%80%94_1_%D0%BC%D0%B0%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 83.2,
-    "ui_lab_id": "dyk-40"
+    "subject_pv_monthly": 19.6,
+    "ui_lab_id": "dyk-89",
+    "reorder_src": "day-091"
   },
   "clues": [
     {
-      "clue": "Коктейль на основе игристого вина",
-      "answer": "СПРИТЦ",
-      "display": "Спритц",
+      "clue": "Музыкальное качество",
+      "answer": "МАЖОР",
+      "display": "Мажор",
       "cells": [
-        78,
-        7,
-        63,
-        35,
-        67,
-        30
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q668635"
-    },
-    {
-      "clue": "Минерал",
-      "answer": "КВАРЦ",
-      "display": "Кварц",
-      "cells": [
-        71,
-        51,
-        68,
-        76,
-        61
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q43010"
-    },
-    {
-      "clue": "Практическое приобретение знаний",
-      "answer": "ОПЫТ",
-      "display": "опыт",
-      "cells": [
-        39,
-        62,
-        83,
-        50
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137812"
-    },
-    {
-      "clue": "Американский сериал Apple TV",
-      "answer": "БУХТАВДОВ",
-      "display": "Бухта вдов",
-      "cells": [
-        12,
-        80,
-        36,
-        6,
-        3,
-        53,
-        23,
-        58,
-        1
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q136498700"
-    },
-    {
-      "clue": "Порода собак",
-      "answer": "СХИППЕРКЕ",
-      "display": "Схипперке",
-      "cells": [
-        33,
-        44,
-        74,
-        17,
-        81,
-        77,
-        26,
-        5,
-        60
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q39010"
-    },
-    {
-      "clue": "Полуостров в бассейне Чёрного и Азовского морей",
-      "answer": "КРЫМ",
-      "display": "Крым",
-      "cells": [
-        34,
-        14,
-        43,
-        19
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q7835"
-    },
-    {
-      "clue": "Монотеистическая авраамическая религия",
-      "answer": "ИСЛАМ",
-      "display": "Ислам",
-      "cells": [
-        37,
-        70,
-        40,
+        1,
+        11,
         54,
+        33,
+        10
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q58795659"
+    },
+    {
+      "clue": "Передняя часть головы человека",
+      "answer": "ЛИЦО",
+      "display": "лицо",
+      "cells": [
+        2,
+        35,
+        36,
         21
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q432"
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B8%D1%86%D0%BE"
     },
     {
-      "clue": "Национальный парк США",
-      "answer": "ЙЕЛЛОУСТОН",
-      "display": "Йеллоустон",
+      "clue": "Газ, из которого на 78% состоит воздух",
+      "answer": "АЗОТ",
+      "display": "Азот",
       "cells": [
-        84,
-        66,
-        65,
-        55,
-        52,
-        46,
-        49,
-        79,
-        22,
-        4
+        13,
+        40,
+        43,
+        42
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q351"
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Химический элемент с порядковым номером 7",
+      "clue_url": "https://сканворд.рф/dictionary/азот"
     },
     {
-      "clue": "Тот, кто связан с кем-либо дружбой",
+      "clue": "Тот, кто тесно связан с кем-либо дружбой",
       "answer": "ДРУГ",
       "display": "друг",
       "cells": [
-        56,
-        59,
-        13,
-        15
+        4,
+        34,
+        15,
+        50
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1414230"
+      "clue_src": "ruwiktionary",
+      "clue_prev": "Тот, кто связан с кем-либо дружбой",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D1%80%D1%83%D0%B3"
     },
     {
-      "clue": "Вид материи, состоящий из частиц",
-      "answer": "ВЕЩЕСТВО",
-      "display": "вещество",
+      "clue": "Английское мужское имя",
+      "answer": "ШЕРЛОК",
+      "display": "Шерлок",
       "cells": [
-        57,
-        8,
-        47,
-        10,
-        45,
-        9,
-        24,
-        64
+        5,
+        23,
+        51,
+        53,
+        62,
+        58
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L95544"
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%88%D0%B5%D1%80%D0%BB%D0%BE%D0%BA"
     },
     {
-      "clue": "Экваториальное созвездие",
-      "answer": "ОРИОН",
-      "display": "Орион",
+      "clue": "Родина Омара Шарифа из \"Лоуренса Аравийского\"",
+      "answer": "ЕГИПЕТ",
+      "display": "Египет",
       "cells": [
-        41,
+        6,
+        22,
+        39,
         32,
-        20,
-        28,
-        82
+        60,
+        45
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%80%D0%B8%D0%BE%D0%BD"
+      "clue_src": "owner",
+      "clue_prev": "Государство в Северной Африке и на Синайском полуострове Азии"
     },
     {
-      "clue": "Высота стоящего человека или животного",
-      "answer": "РОСТ",
-      "display": "рост",
+      "clue": "Женщина, выполняющая работу по хозяйству в доме работодателя",
+      "answer": "ГОРНИЧНАЯ",
+      "display": "Горничная",
       "cells": [
-        11,
-        25,
-        2,
-        42
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D1%81%D1%82"
-    },
-    {
-      "clue": "Часть света, где лежат Франция и Италия",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
-      "cells": [
+        7,
+        8,
+        61,
         48,
-        29,
-        69,
-        18,
-        75,
-        31
-      ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
-    },
-    {
-      "clue": "Химический элемент с атомным номером 55",
-      "answer": "ЦЕЗИЙ",
-      "display": "Цезий",
-      "cells": [
-        27,
-        16,
-        38,
-        72,
-        73
+        49,
+        44,
+        56,
+        3,
+        26
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1108"
+      "clue_url": "https://www.wikidata.org/wiki/Q833860"
+    },
+    {
+      "clue": "Основной, обычно дневной, приём пищи",
+      "answer": "ОБЕД",
+      "display": "обед",
+      "cells": [
+        25,
+        9,
+        55,
+        16
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L135334"
+    },
+    {
+      "clue": "Восточноевропейский суп на основе свёклы",
+      "answer": "БОРЩ",
+      "display": "Борщ",
+      "cells": [
+        14,
+        47,
+        24,
+        18
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q4551"
+    },
+    {
+      "clue": "Передача электромагнитных сигналов на расстоянии",
+      "answer": "РАДИО",
+      "display": "радио",
+      "cells": [
+        28,
+        52,
+        30,
+        64,
+        46
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B4%D0%B8%D0%BE"
+    },
+    {
+      "clue": "Российский электронный хип-хоп-дуэт",
+      "answer": "АИГЕЛ",
+      "display": "Аигел",
+      "cells": [
+        31,
+        59,
+        20,
+        19,
+        38
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q48948631"
+    },
+    {
+      "clue": "Мужское и женское имя",
+      "answer": "ТАТУ",
+      "display": "Тату",
+      "cells": [
+        27,
+        41,
+        12,
+        29
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%B0%D1%82%D1%83"
+    },
+    {
+      "clue": "Российская певица",
+      "answer": "АЛСУ",
+      "display": "Алсу",
+      "cells": [
+        37,
+        63,
+        57,
+        17
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q270951"
     }
   ]
 }

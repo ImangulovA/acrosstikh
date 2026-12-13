@@ -3,200 +3,242 @@
   "id": "dyk-29",
   "title": "Знаете ли вы 29",
   "date": null,
-  "fact": "Пегасы и драконы летают в сказочных небесах, а пегас-драконы — плавают у морского дна.",
-  "key": "Пегас-дракон",
-  "key_src": "article_title",
+  "fact": "Легенда гласит, что призрак архитектора-неудачника бродит по подвалам главного здания Финэка.",
+  "key": "главного здания",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Пегас-дракон",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D0%B3%D0%B0%D1%81-%D0%B4%D1%80%D0%B0%D0%BA%D0%BE%D0%BD"
+    "title": "Википедия: Здание ассигнационного банка (Санкт-Петербург)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D1%81%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B1%D0%B0%D0%BD%D0%BA%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%29"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-05#23%E2%80%9426_%D0%BC%D0%B0%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2023-11#30_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_%E2%80%94_2_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 14.6,
-    "ui_lab_id": "dyk-26"
+    "subject_pv_monthly": 246.5,
+    "proposal_id": "new-17",
+    "reorder_src": "new-17"
   },
   "clues": [
     {
-      "clue": "Скрытое препятствие; незаметная неприятная особенность чего-либо",
-      "answer": "ПОДВОХ",
-      "display": "подвох",
+      "clue": "Мифический герой, сын бога Зевса и Алкмены",
+      "answer": "ГЕРАКЛ",
+      "display": "Геракл",
       "cells": [
-        51,
-        64,
-        44,
-        21,
+        3,
+        29,
+        33,
+        22,
+        43,
+        62
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q122248"
+    },
+    {
+      "clue": "Единица измерения объёма",
+      "answer": "ЛИТР",
+      "display": "Литр",
+      "cells": [
+        9,
+        12,
+        50,
+        21
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q11582"
+    },
+    {
+      "clue": "Современный раздел математики",
+      "answer": "АНАЛИЗ",
+      "display": "анализ",
+      "cells": [
+        24,
+        65,
+        80,
+        58,
+        49,
+        20
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L86242"
+    },
+    {
+      "clue": "Пластичное вещество, вырабатываемое пчёлами",
+      "answer": "ВОСК",
+      "display": "воск",
+      "cells": [
+        56,
+        54,
+        11,
+        23
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L97499"
+    },
+    {
+      "clue": "Внезапное появление кого-либо где-либо, неожиданный приход кого-либо куда-либо",
+      "answer": "НАБЕГ",
+      "display": "набег",
+      "cells": [
+        77,
+        59,
+        45,
+        2,
+        67
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B1%D0%B5%D0%B3"
+    },
+    {
+      "clue": "Американская рождественская комедия 1990 года режиссёра Криса Коламбуса",
+      "answer": "ОДИНДОМА",
+      "display": "Один дома",
+      "cells": [
+        16,
+        55,
+        42,
+        41,
+        38,
+        47,
+        60,
+        71
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q105031"
+    },
+    {
+      "clue": "Итальянский виноградный алкогольный напиток",
+      "answer": "ГРАППА",
+      "display": "Граппа",
+      "cells": [
+        61,
+        18,
+        63,
+        53,
+        17,
+        34
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q693078"
+    },
+    {
+      "clue": "Изображение, оставшееся на чём-либо от надавливания другого предмета; след",
+      "answer": "ОТПЕЧАТОК",
+      "display": "отпечаток",
+      "cells": [
         66,
+        28,
+        51,
+        4,
+        40,
+        7,
+        13,
+        32,
         30
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B2%D0%BE%D1%85"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%BE%D0%BA"
     },
     {
-      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
-      "answer": "ЕГИПЕТ",
-      "display": "Египет",
+      "clue": "Мужское германское имя",
+      "answer": "ЗИГФРИД",
+      "display": "Зигфрид",
       "cells": [
-        16,
-        3,
-        7,
-        1,
-        34,
-        57
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q79"
-    },
-    {
-      "clue": "Небольшая ядовитая змея",
-      "answer": "ГАДЮКА",
-      "display": "гадюка",
-      "cells": [
-        41,
-        4,
-        67,
-        56,
-        11,
-        55
+        69,
+        19,
+        8,
+        75,
+        25,
+        27,
+        48
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B3%D0%B0%D0%B4%D1%8E%D0%BA%D0%B0"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B8%D0%B3%D1%84%D1%80%D0%B8%D0%B4"
     },
     {
-      "clue": "Крепкий алкогольный напиток, приготовленный с использованием полыни или мяты",
-      "answer": "АБСЕНТ",
-      "display": "Абсент",
+      "clue": "Русскоязычный имиджборд и анонимный веб-форум",
+      "answer": "ДВАЧ",
+      "display": "Двач",
       "cells": [
-        53,
-        33,
-        5,
-        32,
-        13,
-        20
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q170210"
-    },
-    {
-      "clue": "Сфера, связанная с продолжением рода",
-      "answer": "СЕКС",
-      "display": "секс",
-      "cells": [
-        22,
-        2,
-        47,
-        62
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L161731"
-    },
-    {
-      "clue": "Песчаный холм",
-      "answer": "ДЮНА",
-      "display": "Дюна",
-      "cells": [
-        8,
-        19,
-        49,
-        18
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q25391"
-    },
-    {
-      "clue": "Русский боярский род, затем царская и императорская династия",
-      "answer": "РОМАНОВЫ",
-      "display": "Романовы",
-      "cells": [
-        9,
-        12,
-        59,
-        38,
-        31,
-        48,
-        54,
+        6,
+        64,
+        39,
         14
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q112707"
+      "clue_url": "https://www.wikidata.org/wiki/Q60455989"
     },
     {
-      "clue": "Повесть Александра Грина",
-      "answer": "АЛЫЕПАРУСА",
-      "display": "Алые паруса",
+      "clue": "Роман Алексея Николаевича Толстого",
+      "answer": "АЭЛИТА",
+      "display": "Аэлита",
       "cells": [
-        24,
-        52,
-        29,
-        40,
-        39,
         10,
-        61,
-        58,
-        35,
-        42
+        78,
+        1,
+        73,
+        15,
+        44
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1277317"
+      "clue_url": "https://www.wikidata.org/wiki/Q2604167"
     },
     {
-      "clue": "Государство в Центральной Азии",
-      "answer": "КЫРГЫЗСТАН",
-      "display": "Кыргызстан",
+      "clue": "Химический элемент с атомным номером 10",
+      "answer": "НЕОН",
+      "display": "Неон",
       "cells": [
-        23,
-        50,
-        45,
-        65,
-        6,
-        25,
-        43,
-        17,
-        46,
-        28
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q813"
-    },
-    {
-      "clue": "Ячея сети",
-      "answer": "ОЧКО",
-      "display": "Очко",
-      "cells": [
-        60,
-        27,
-        63,
-        26
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%87%D0%BA%D0%BE"
-    },
-    {
-      "clue": "Беззастенчивый, грубо бесцеремонный человек",
-      "answer": "НАХАЛ",
-      "display": "нахал",
-      "cells": [
-        68,
-        69,
-        37,
+        72,
         36,
-        15
+        68,
+        35
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D1%85%D0%B0%D0%BB"
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q654"
+    },
+    {
+      "clue": "Американский актёр и писатель",
+      "answer": "ИТАНХОУК",
+      "display": "Итан Хоук",
+      "cells": [
+        76,
+        31,
+        57,
+        5,
+        26,
+        52,
+        37,
+        79
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q484615"
+    },
+    {
+      "clue": "Англоамериканская единица измерения расстояния",
+      "answer": "ЯРД",
+      "display": "Ярд",
+      "cells": [
+        74,
+        46,
+        70
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q482798"
     }
   ]
 }

@@ -3,190 +3,262 @@
   "id": "dyk-110",
   "title": "Знаете ли вы 110",
   "date": null,
-  "fact": "В борьбе за историческое наследие между «белорусами» и «литовцами» побеждает «дружба».",
-  "key": "белорусами",
+  "fact": "Амбициозный английский лорд, скупавший окрестные земли, сетовал, что сделал своим ближайшим соседом датского короля.",
+  "key": "английский лорд",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Белорусская концепция образования Великого княжества Литовского",
-    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D0%BF%D1%86%D0%B8%D1%8F_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BA%D0%BD%D1%8F%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B0_%D0%9B%D0%B8%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE"
+    "title": "Википедия: Кук, Томас, граф Лестер",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BA%2C_%D0%A2%D0%BE%D0%BC%D0%B0%D1%81%2C_%D0%B3%D1%80%D0%B0%D1%84_%D0%9B%D0%B5%D1%81%D1%82%D0%B5%D1%80"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-01#4%E2%80%947_%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-08#18%E2%80%9421_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 105.5,
-    "ui_lab_id": "dyk-109"
+    "subject_pv_monthly": 46.2,
+    "ui_lab_id": "dyk-10",
+    "reorder_src": "day-013"
   },
   "clues": [
     {
-      "clue": "Французская актриса, певица и активистка",
-      "answer": "БРИЖИТБАРДО",
-      "display": "Брижит Бардо",
+      "clue": "Скопление свободной жидкости в брюшной полости",
+      "answer": "АСЦИТ",
+      "display": "Асцит",
       "cells": [
-        6,
-        14,
-        15,
-        67,
-        45,
-        12,
-        57,
-        69,
-        65,
-        64,
-        3
+        63,
+        89,
+        5,
+        4,
+        40
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q36268"
+      "clue_url": "https://www.wikidata.org/wiki/Q193889"
     },
     {
-      "clue": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
-      "answer": "ЕЛКА",
-      "display": "Ёлка",
+      "clue": "Повесть Гоголя «… проспект»",
+      "answer": "НЕВСКИЙ",
+      "display": "Невский",
       "cells": [
-        36,
-        25,
-        19,
-        9
+        9,
+        50,
+        66,
+        81,
+        27,
+        72,
+        34
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Русская фамилия",
+      "clue_url": "https://sinonim.org/sc/41959/47"
+    },
+    {
+      "clue": "Химический элемент с порядковым номером 31",
+      "answer": "ГАЛЛИЙ",
+      "display": "Галлий",
+      "cells": [
+        14,
+        1,
+        47,
+        22,
+        16,
+        75
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q861"
+    },
+    {
+      "clue": "Остров в составе Виргинских островов",
+      "answer": "ЛИТЛСЕНТДЖЕЙМС",
+      "display": "Литл-Сент-Джеймс",
+      "cells": [
+        98,
+        77,
+        88,
+        62,
+        49,
+        61,
+        13,
+        51,
+        83,
+        73,
+        45,
+        11,
+        46,
+        79
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q6651815"
+    },
+    {
+      "clue": "Эмблемой какой религии является лунный серп?",
+      "answer": "ИСЛАМ",
+      "display": "Ислам",
+      "cells": [
+        6,
+        18,
+        64,
+        54,
+        78
+      ],
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Монотеистическая авраамическая религия",
+      "clue_url": "https://сканворд.рф/dictionary/ислам"
+    },
+    {
+      "clue": "Страна в Азии без ж/д",
+      "answer": "ЙЕМЕН",
+      "display": "Йемен",
+      "cells": [
+        21,
+        82,
+        85,
+        38,
+        41
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Государство в Юго-Западной Азии",
+      "clue_url": "https://sinonim.org/sc/4623/62"
+    },
+    {
+      "clue": "Совокупность и порядок действий, используемых для решения какой-либо задачи",
+      "answer": "СПОСОБ",
+      "display": "способ",
+      "cells": [
+        39,
+        29,
+        35,
+        65,
+        93,
+        3
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%91%D0%BB%D0%BA%D0%B0"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1"
     },
     {
-      "clue": "Государство в Юго-Восточной Азии",
-      "answer": "ЛАОС",
-      "display": "Лаос",
+      "clue": "Персонаж одноимённой народной сказки",
+      "answer": "КОЛОБОК",
+      "display": "Колобок",
       "cells": [
-        46,
-        42,
-        13,
-        18
+        90,
+        67,
+        15,
+        80,
+        70,
+        91,
+        19
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q819"
-    },
-    {
-      "clue": "Реакция, вызванная на запрос",
-      "answer": "ОТВЕТ",
-      "display": "ответ",
-      "cells": [
-        38,
-        63,
-        50,
-        21,
-        48
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L138713"
-    },
-    {
-      "clue": "Государственный строй, образ правления",
-      "answer": "РЕЖИМ",
-      "display": "режим",
-      "cells": [
-        39,
-        58,
-        32,
-        54,
-        30
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L157457"
-    },
-    {
-      "clue": "Уверенность в своих взглядах на мир, знаниях и оценках реальной действительности",
-      "answer": "УБЕЖДЕНИЕ",
-      "display": "убеждение",
-      "cells": [
-        40,
-        68,
-        31,
-        59,
-        33,
-        29,
-        22,
-        44,
-        62
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L172381"
-    },
-    {
-      "clue": "Повесть Михаила Булгакова",
-      "answer": "СОБАЧЬЕСЕРДЦЕ",
-      "display": "Собачье сердце",
-      "cells": [
-        41,
-        49,
-        2,
-        52,
-        16,
-        5,
-        7,
-        24,
-        26,
-        4,
-        60,
-        51,
-        17
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1345004"
-    },
-    {
-      "clue": "Американский и израильский физик-теоретик, писатель, космолог",
-      "answer": "АВИЛОУБ",
-      "display": "Ави Лоуб",
-      "cells": [
-        61,
-        1,
-        28,
-        37,
-        56,
-        34,
-        35
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q2821842"
-    },
-    {
-      "clue": "Порода декоративных собак",
-      "answer": "МОПС",
-      "display": "Мопс",
-      "cells": [
-        43,
-        20,
-        55,
-        11
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q38698"
+      "clue_url": "https://www.wikidata.org/wiki/Q2092708"
     },
     {
       "clue": "Монотеистическая авраамическая религия, этническая религия еврейского народа",
       "answer": "ИУДАИЗМ",
       "display": "Иудаизм",
       "cells": [
-        47,
-        66,
-        27,
-        23,
-        10,
-        8,
-        53
+        68,
+        28,
+        86,
+        87,
+        48,
+        44,
+        69
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q9268"
+    },
+    {
+      "clue": "Город в России, столица Республики Марий Эл",
+      "answer": "ЙОШКАРОЛА",
+      "display": "Йошкар-Ола",
+      "cells": [
+        17,
+        97,
+        32,
+        36,
+        30,
+        24,
+        95,
+        71,
+        74
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q5449"
+    },
+    {
+      "clue": "Тяговое транспортное средство",
+      "answer": "ЛОКОМОТИВ",
+      "display": "Локомотив",
+      "cells": [
+        55,
+        84,
+        94,
+        52,
+        2,
+        7,
+        57,
+        33,
+        31
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q93301"
+    },
+    {
+      "clue": "Подводное путешествие команды Кусто",
+      "answer": "ОДИССЕЯ",
+      "display": "Одиссея",
+      "cells": [
+        23,
+        25,
+        20,
+        59,
+        26,
+        43,
+        99
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Древнегреческая эпическая поэма",
+      "clue_url": "https://sinonim.org/sc/26910/41"
+    },
+    {
+      "clue": "Ничейный результат игры",
+      "answer": "РОЗЫГРЫШ",
+      "display": "розыгрыш",
+      "cells": [
+        37,
+        58,
+        8,
+        10,
+        92,
+        96,
+        42,
+        76
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D0%B7%D1%8B%D0%B3%D1%80%D1%8B%D1%88"
+    },
+    {
+      "clue": "Анонимный имиджборд 2ch.ru",
+      "answer": "ДВАЧ",
+      "display": "Двач",
+      "cells": [
+        60,
+        53,
+        12,
+        56
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_prev": "Русскоязычный имиджборд и анонимный веб-форум",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B2%D0%B0%D1%87"
     }
   ]
 }

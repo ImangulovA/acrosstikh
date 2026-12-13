@@ -3,129 +3,150 @@
   "id": "dyk-84",
   "title": "Знаете ли вы 84",
   "date": null,
-  "fact": "Песня Джона Леннона сделала детский приют достопримечательностью Ливерпуля.",
-  "key": "детский приют",
-  "key_src": "bold_link_text",
+  "fact": "В Санкт-Петербурге, помимо дворцов царских и золотых, существовал дворец пролетарский и преступный.",
+  "key": "Скобский дворец",
+  "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Земляничная поляна (Ливерпуль)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%BB%D1%8F%D0%BD%D0%B8%D1%87%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE%D0%BB%D1%8F%D0%BD%D0%B0_%28%D0%9B%D0%B8%D0%B2%D0%B5%D1%80%D0%BF%D1%83%D0%BB%D1%8C%29"
+    "title": "Википедия: Скобский дворец",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BE%D0%B1%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-06#31_%D0%BC%D0%B0%D1%8F_%E2%80%94_3_%D0%B8%D1%8E%D0%BD%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-03#24%E2%80%9427_%D0%BC%D0%B0%D1%80%D1%82%D0%B0",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 93.1,
-    "ui_lab_id": "dyk-82"
+    "subject_pv_monthly": 83.2,
+    "ui_lab_id": "dyk-40",
+    "reorder_src": "day-042"
   },
   "clues": [
     {
-      "clue": "Американский актёр, режиссёр, музыкант, сценарист и продюсер",
-      "answer": "ДЖОННИДЕПП",
-      "display": "Джонни Депп",
+      "clue": "Коктейль на основе игристого вина",
+      "answer": "СПРИТЦ",
+      "display": "Спритц",
       "cells": [
-        25,
+        78,
         7,
-        8,
-        9,
-        13,
-        44,
-        19,
-        62,
-        32,
-        64
+        63,
+        35,
+        67,
+        30
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q37175"
+      "clue_url": "https://www.wikidata.org/wiki/Q668635"
     },
     {
-      "clue": "Часть света, где лежат Франция и Италия",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
+      "clue": "Минерал",
+      "answer": "КВАРЦ",
+      "display": "Кварц",
       "cells": [
-        12,
-        61,
-        43,
-        41,
-        42,
-        17
+        71,
+        51,
+        68,
+        76,
+        61
       ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q43010"
     },
     {
-      "clue": "Перемещать свои воды в каком-либо направлении",
-      "answer": "ТЕЧЬ",
-      "display": "течь",
-      "cells": [
-        49,
-        50,
-        47,
-        57
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%B5%D1%87%D1%8C"
-    },
-    {
-      "clue": "Ячейка под экипировку у персонажа; место для установки камня в экипировке",
-      "answer": "СЛОТ",
-      "display": "Слот",
+      "clue": "Совокупность знаний и навыков, являющаяся результатом деятельности",
+      "answer": "ОПЫТ",
+      "display": "опыт",
       "cells": [
         39,
-        11,
-        54,
-        56
+        62,
+        83,
+        50
       ],
       "clue_src": "ruwiktionary",
+      "clue_prev": "Практическое приобретение знаний",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BB%D0%BE%D1%82"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BF%D1%8B%D1%82"
     },
     {
-      "clue": "Группа объектов с общими характеристиками",
-      "answer": "КЛАСС",
-      "display": "класс",
+      "clue": "Американский сериал Apple TV",
+      "answer": "БУХТАВДОВ",
+      "display": "Бухта вдов",
       "cells": [
-        29,
-        59,
-        22,
-        55,
-        28
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L117139"
-    },
-    {
-      "clue": "Государство в Юго-Западной Азии",
-      "answer": "ИРАН",
-      "display": "Иран",
-      "cells": [
-        30,
-        33,
-        24,
-        53
+        12,
+        80,
+        36,
+        6,
+        3,
+        53,
+        23,
+        58,
+        1
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q794"
+      "clue_url": "https://www.wikidata.org/wiki/Q136498700"
+    },
+    {
+      "clue": "Порода собак",
+      "answer": "СХИППЕРКЕ",
+      "display": "Схипперке",
+      "cells": [
+        33,
+        44,
+        74,
+        17,
+        81,
+        77,
+        26,
+        5,
+        60
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q39010"
+    },
+    {
+      "clue": "Полуостров в бассейне Чёрного и Азовского морей",
+      "answer": "КРЫМ",
+      "display": "Крым",
+      "cells": [
+        34,
+        14,
+        43,
+        19
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q7835"
+    },
+    {
+      "clue": "Мировая религия, название которой переводится с арабского как «послушание»",
+      "answer": "ИСЛАМ",
+      "display": "Ислам",
+      "cells": [
+        37,
+        70,
+        40,
+        54,
+        21
+      ],
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Монотеистическая авраамическая религия",
+      "clue_url": "https://сканворд.рф/dictionary/ислам"
     },
     {
       "clue": "Национальный парк США",
       "answer": "ЙЕЛЛОУСТОН",
       "display": "Йеллоустон",
       "cells": [
-        31,
-        20,
-        23,
-        51,
-        38,
+        84,
+        66,
         65,
-        3,
-        36,
-        15,
+        55,
+        52,
+        46,
+        49,
+        79,
+        22,
         4
       ],
       "clue_src": "wikidata_desc",
@@ -133,78 +154,99 @@
       "clue_url": "https://www.wikidata.org/wiki/Q351"
     },
     {
-      "clue": "Бразильский футболист",
-      "answer": "ПЕЛЕ",
-      "display": "Пеле",
+      "clue": "Защитник чьих-либо интересов, взглядов; сторонник кого-либо",
+      "answer": "ДРУГ",
+      "display": "друг",
       "cells": [
-        1,
+        56,
+        59,
+        13,
+        15
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_prev": "Тот, кто связан с кем-либо дружбой",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D1%80%D1%83%D0%B3"
+    },
+    {
+      "clue": "Вид материи, состоящий из частиц",
+      "answer": "ВЕЩЕСТВО",
+      "display": "вещество",
+      "cells": [
+        57,
+        8,
+        47,
+        10,
+        45,
+        9,
+        24,
+        64
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L95544"
+    },
+    {
+      "clue": "Экваториальное созвездие",
+      "answer": "ОРИОН",
+      "display": "Орион",
+      "cells": [
+        41,
+        32,
+        20,
+        28,
+        82
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%80%D0%B8%D0%BE%D0%BD"
+    },
+    {
+      "clue": "Один из параметров, характеризующих размер одежды",
+      "answer": "РОСТ",
+      "display": "рост",
+      "cells": [
+        11,
+        25,
         2,
-        21,
-        26
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q12897"
-    },
-    {
-      "clue": "Несколько объектов, расположенных в линию или следующих один за другим",
-      "answer": "РЯД",
-      "display": "ряд",
-      "cells": [
-        63,
-        5,
-        37
+        42
       ],
       "clue_src": "ruwiktionary",
+      "clue_prev": "Высота стоящего человека или животного",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D1%8F%D0%B4"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D1%81%D1%82"
     },
     {
-      "clue": "Островное государство в Северной Европе",
-      "answer": "ИСЛАНДИЯ",
-      "display": "Исландия",
+      "clue": "Место обитания призрака Карла Маркса",
+      "answer": "ЕВРОПА",
+      "display": "Европа",
       "cells": [
-        34,
-        18,
-        66,
         48,
-        14,
-        6,
-        60,
-        67
+        29,
+        69,
+        18,
+        75,
+        31
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q189"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Часть света, где лежат Франция и Италия",
+      "clue_url": "https://sinonim.org/sc/4609/46"
     },
     {
-      "clue": "Штат на западе США",
-      "answer": "ЮТА",
-      "display": "Юта",
-      "cells": [
-        35,
-        40,
-        10
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%8E%D1%82%D0%B0"
-    },
-    {
-      "clue": "Город в России",
-      "answer": "ТЮМЕНЬ",
-      "display": "Тюмень",
+      "clue": "Химический элемент с атомным номером 55, обозначается химическим символом Cs",
+      "answer": "ЦЕЗИЙ",
+      "display": "Цезий",
       "cells": [
         27,
-        58,
-        45,
-        46,
         16,
-        52
+        38,
+        72,
+        73
       ],
       "clue_src": "ruwiktionary",
+      "clue_prev": "Химический элемент с атомным номером 55",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D1%8E%D0%BC%D0%B5%D0%BD%D1%8C"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%86%D0%B5%D0%B7%D0%B8%D0%B9"
     }
   ]
 }

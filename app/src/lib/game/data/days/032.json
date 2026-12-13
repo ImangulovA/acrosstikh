@@ -3,226 +3,198 @@
   "id": "dyk-32",
   "title": "Знаете ли вы 32",
   "date": null,
-  "fact": "Репейник, увиденный на прогулке по усадьбе сестры, подарил Льву Толстому идею для повести.",
-  "key": "Малое Пирогово",
-  "key_src": "article_title",
+  "fact": "Мясной рулет назван в честь принцессы, которая должна была стать императрицей.",
+  "key": "Мясной рулет",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Малое Пирогово (усадьба)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D0%BE%D0%B5_%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE_%28%D1%83%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%29"
+    "title": "Википедия: Стефания (рулет)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD%D0%B8%D1%8F_%28%D1%80%D1%83%D0%BB%D0%B5%D1%82%29"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-05#11%E2%80%9414_%D0%BC%D0%B0%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-06#3%E2%80%946_%D0%B8%D1%8E%D0%BD%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 90.5,
-    "ui_lab_id": "dyk-29"
+    "subject_pv_monthly": 63.7,
+    "ui_lab_id": "dyk-79",
+    "reorder_src": "day-081"
   },
   "clues": [
     {
-      "clue": "Порода кошек",
-      "answer": "МЕЙНКУН",
-      "display": "Мейн-кун",
+      "clue": "Послушник в грузинском монастыре",
+      "answer": "МЦЫРИ",
+      "display": "Мцыри",
       "cells": [
-        60,
-        4,
-        17,
-        6,
-        26,
-        24,
-        14
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q42659"
-    },
-    {
-      "clue": "Злые духи в индуизме",
-      "answer": "АСУРЫ",
-      "display": "Асуры",
-      "cells": [
-        32,
-        37,
-        61,
         1,
-        16
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q624083"
-    },
-    {
-      "clue": "Французский кинорежиссёр, сценарист, продюсер и писатель",
-      "answer": "ЛЮКБЕССОН",
-      "display": "Люк Бессон",
-      "cells": [
-        56,
-        65,
-        8,
-        35,
-        36,
-        39,
-        31,
-        59,
-        15
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q484779"
-    },
-    {
-      "clue": "Древнегреческое мужское имя",
-      "answer": "ОДИССЕЙ",
-      "display": "Одиссей",
-      "cells": [
-        29,
-        66,
-        75,
-        73,
-        57,
-        13,
-        5
+        64,
+        47,
+        37,
+        26
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B4%D0%B8%D1%81%D1%81%D0%B5%D0%B9"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D1%86%D1%8B%D1%80%D0%B8"
     },
     {
-      "clue": "Часть света, где лежат Франция и Италия",
+      "clue": "Народно-христианский праздник восточных славян",
+      "answer": "ЯБЛОЧНЫЙСПАС",
+      "display": "Яблочный Спас",
+      "cells": [
+        39,
+        46,
+        48,
+        5,
+        19,
+        27,
+        32,
+        66,
+        30,
+        24,
+        52,
+        21
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1969422"
+    },
+    {
+      "clue": "Ч. наличие высокопоставленных знакомых, покровителей; знакомство",
+      "answer": "СВЯЗЬ",
+      "display": "связь",
+      "cells": [
+        3,
+        15,
+        2,
+        14,
+        23
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_prev": "Взаимная зависимость или механическая соединённость каких-либо объектов",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B2%D1%8F%D0%B7%D1%8C"
+    },
+    {
+      "clue": "Собирательное название для всех типов персонажей-мертвецов в фольклоре",
+      "answer": "НЕЖИТЬ",
+      "display": "Нежить",
+      "cells": [
+        12,
+        65,
+        43,
+        55,
+        35,
+        54
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q239872"
+    },
+    {
+      "clue": "Зевс для Афины",
+      "answer": "ОТЕЦ",
+      "display": "отец",
+      "cells": [
+        41,
+        51,
+        10,
+        28
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Родитель мужского рода",
+      "clue_url": "https://sinonim.org/sc/3615/164"
+    },
+    {
+      "clue": "Рим -- это Италия, а Сана?",
+      "answer": "ЙЕМЕН",
+      "display": "Йемен",
+      "cells": [
+        6,
+        20,
+        56,
+        58,
+        4
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Государство в Юго-Западной Азии",
+      "clue_url": "https://sinonim.org/sc/4623/32"
+    },
+    {
+      "clue": "Соотношение, расположение сил, средств и т. п",
+      "answer": "РАСКЛАД",
+      "display": "расклад",
+      "cells": [
+        25,
+        60,
+        50,
+        33,
+        42,
+        45,
+        40
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D1%81%D0%BA%D0%BB%D0%B0%D0%B4"
+    },
+    {
+      "clue": "Часть суток между ночью и днём",
+      "answer": "УТРО",
+      "display": "утро",
+      "cells": [
+        8,
+        11,
+        59,
+        36
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L173779"
+    },
+    {
+      "clue": "В древнегреческой мифологии имя нескольких персонажей",
+      "answer": "ЛИН",
+      "display": "Лин",
+      "cells": [
+        9,
+        63,
+        44
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q30315253"
+    },
+    {
+      "clue": "Дочь финикийского царя, которую похитил Зевс",
       "answer": "ЕВРОПА",
       "display": "Европа",
       "cells": [
-        27,
-        71,
-        21,
-        44,
-        3,
-        46
-      ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
-    },
-    {
-      "clue": "Устаревшая единица измерения массы русской системы мер",
-      "answer": "ПУД",
-      "display": "Пуд",
-      "cells": [
-        43,
-        53,
-        63
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q923539"
-    },
-    {
-      "clue": "Мысль, понятие",
-      "answer": "ИДЕЯ",
-      "display": "идея",
-      "cells": [
+        29,
+        18,
         62,
-        33,
-        64,
-        68
+        34,
+        57,
+        13
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L111832"
+      "clue_src": "owner",
+      "clue_prev": "Часть света, где лежат Франция и Италия"
     },
     {
-      "clue": "Химический элемент с атомным номером 80",
-      "answer": "РТУТЬ",
-      "display": "Ртуть",
+      "clue": "Субъект в составе Российской Федерации",
+      "answer": "ТАТАРСТАН",
+      "display": "Татарстан",
       "cells": [
-        41,
-        74,
-        30,
-        40,
-        34
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q925"
-    },
-    {
-      "clue": "Закусочный салат в русской кухне",
-      "answer": "ОЛИВЬЕ",
-      "display": "Оливье",
-      "cells": [
-        70,
-        25,
-        48,
-        10,
-        51,
-        2
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137232"
-    },
-    {
-      "clue": "Инфекционное заболевание дыхательных путей",
-      "answer": "ГРИПП",
-      "display": "грипп",
-      "cells": [
-        23,
-        47,
-        7,
-        28,
-        69
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L102865"
-    },
-    {
-      "clue": "Практическое приобретение знаний",
-      "answer": "ОПЫТ",
-      "display": "опыт",
-      "cells": [
-        55,
-        20,
-        42,
-        54
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137812"
-    },
-    {
-      "clue": "Американский кинорежиссёр, актёр-комик, продюсер",
-      "answer": "ВУДИАЛЛЕН",
-      "display": "Вуди Аллен",
-      "cells": [
-        52,
-        9,
-        45,
-        11,
-        19,
-        50,
+        61,
         49,
+        22,
+        16,
+        7,
+        31,
+        53,
         38,
-        18
+        17
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q25089"
-    },
-    {
-      "clue": "Таксономический ранг в ботанике, аналог типа в зоологии",
-      "answer": "ОТДЕЛ",
-      "display": "отдел",
-      "cells": [
-        22,
-        58,
-        12,
-        72,
-        67
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L138817"
+      "clue_url": "https://www.wikidata.org/wiki/Q5481"
     }
   ]
 }

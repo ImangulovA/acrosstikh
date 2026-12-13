@@ -3,240 +3,198 @@
   "id": "dyk-69",
   "title": "Знаете ли вы 69",
   "date": null,
-  "fact": "В знаменитой сцене из «Великого диктатора» вместо танца с глобусом могла быть перекройка карты.",
-  "key": "Сцена с глобусом",
-  "key_src": "article_title",
+  "fact": "Литературоведы установили, что пушкинский биф был направлен на неправильного адресата.",
+  "key": "пушкинский",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Сцена с глобусом",
-    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%86%D0%B5%D0%BD%D0%B0_%D1%81_%D0%B3%D0%BB%D0%BE%D0%B1%D1%83%D1%81%D0%BE%D0%BC"
+    "title": "Википедия: Ex ungue leonem (эпиграмма)",
+    "url": "https://ru.wikipedia.org/wiki/Ex_ungue_leonem_%28%D1%8D%D0%BF%D0%B8%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%29"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-08#26%E2%80%9429_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2024-07#8%E2%80%9411_%D0%B8%D1%8E%D0%BB%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 95.6,
-    "ui_lab_id": "dyk-67"
+    "subject_pv_monthly": 34.9,
+    "proposal_id": "new-10",
+    "reorder_src": "new-10"
   },
   "clues": [
     {
-      "clue": "Вид борьбы, самозащита без оружия",
-      "answer": "САМБО",
-      "display": "Самбо",
+      "clue": "Вид спорта или спортивная дисциплина",
+      "answer": "ПЛАВАНИЕ",
+      "display": "плавание",
       "cells": [
-        47,
-        74,
-        37,
-        61,
-        26
+        46,
+        62,
+        68,
+        60,
+        75,
+        53,
+        36,
+        51
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B0%D0%BC%D0%B1%D0%BE"
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q31920"
     },
     {
-      "clue": "Химический элемент с атомным номером 55",
-      "answer": "ЦЕЗИЙ",
-      "display": "Цезий",
+      "clue": "Река в России, на Урале, правый приток Белой",
+      "answer": "УФА",
+      "display": "Уфа",
       "cells": [
-        13,
+        29,
+        40,
+        45
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_prev": "Город в России, столица Республики Башкортостан",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D1%84%D0%B0"
+    },
+    {
+      "clue": "Американский актёр и кинорежиссёр",
+      "answer": "ШОНПЕНН",
+      "display": "Шон Пенн",
+      "cells": [
+        30,
+        20,
+        44,
+        57,
+        4,
+        33,
+        55
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q44221"
+    },
+    {
+      "clue": "Советский и российский писатель-фантаст, учёный-востоковед, фалерист, сценарист",
+      "answer": "КИРБУЛЫЧЕВ",
+      "display": "Кир Булычёв",
+      "cells": [
+        31,
+        2,
+        5,
+        41,
+        15,
+        1,
         14,
-        18,
-        28,
+        25,
+        56,
         11
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1108"
+      "clue_url": "https://www.wikidata.org/wiki/Q360292"
     },
     {
-      "clue": "Часть света, где лежат Франция и Италия",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
+      "clue": "Роман Германа Гессе",
+      "answer": "ИГРАВБИСЕР",
+      "display": "Игра в бисер",
       "cells": [
-        20,
-        1,
-        67,
-        50,
-        65,
-        43
-      ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
-    },
-    {
-      "clue": "Бразильский футболист",
-      "answer": "НЕЙМАР",
-      "display": "Неймар",
-      "cells": [
-        44,
-        68,
-        72,
-        56,
-        46,
+        22,
+        66,
+        58,
+        59,
+        49,
+        38,
+        32,
+        16,
+        12,
         70
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q142794"
+      "clue_url": "https://www.wikidata.org/wiki/Q836841"
     },
     {
-      "clue": "Сущность, которая может производить действия",
-      "answer": "АГЕНТ",
-      "display": "агент",
+      "clue": "Государство в Западной Европе",
+      "answer": "НИДЕРЛАНДЫ",
+      "display": "Нидерланды",
       "cells": [
-        35,
-        58,
-        6,
-        7,
-        40
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L104456"
-    },
-    {
-      "clue": "Российско-украинский сериал",
-      "answer": "СВАТЫ",
-      "display": "Сваты",
-      "cells": [
-        12,
-        36,
-        31,
-        63,
-        62
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4410005"
-    },
-    {
-      "clue": "Специальный административный район КНР",
-      "answer": "ГОНКОНГ",
-      "display": "Гонконг",
-      "cells": [
-        25,
-        41,
-        15,
-        69,
-        10,
-        3,
-        48
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q8646"
-    },
-    {
-      "clue": "Тяговое транспортное средство",
-      "answer": "ЛОКОМОТИВ",
-      "display": "Локомотив",
-      "cells": [
-        59,
-        33,
-        29,
-        24,
-        5,
+        52,
+        61,
+        13,
         71,
-        42,
-        17,
-        19
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q93301"
-    },
-    {
-      "clue": "Мужское имя древнегерманского происхождения",
-      "answer": "ОСКАР",
-      "display": "Оскар",
-      "cells": [
-        54,
-        39,
+        9,
         23,
-        60,
-        34
+        73,
+        64,
+        69,
+        42
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%81%D0%BA%D0%B0%D1%80"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B"
     },
     {
-      "clue": "Британская рок-группа",
-      "answer": "БИТЛЗ",
-      "display": "Битлз",
+      "clue": "Название Тольятти в период c 1780 по 1964 годы",
+      "answer": "СТАВРОПОЛЬ",
+      "display": "Ставрополь",
       "cells": [
-        51,
-        8,
-        9,
-        49,
-        2
+        34,
+        7,
+        48,
+        21,
+        47,
+        65,
+        28,
+        10,
+        43,
+        63
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D1%82%D0%B0%D0%B2%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C"
+    },
+    {
+      "clue": "Вид австралийских сумчатых млекопитающих",
+      "answer": "КОАЛА",
+      "display": "Коала",
+      "cells": [
+        35,
+        67,
+        6,
+        50,
+        18
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1299"
+      "clue_url": "https://www.wikidata.org/wiki/Q36101"
     },
     {
-      "clue": "Здание или сооружение, защищающее от неприятных или опасных внешних явлений",
-      "answer": "УКРЫТИЕ",
-      "display": "Укрытие",
+      "clue": "Организация, созданная для специальных нужд",
+      "answer": "ИНСТИТУТ",
+      "display": "институт",
       "cells": [
-        52,
-        75,
-        77,
-        79,
-        30,
-        22,
-        16
+        24,
+        19,
+        72,
+        3,
+        39,
+        17,
+        8,
+        74
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L172922"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L113164"
     },
     {
-      "clue": "Соглашение между субъектами права",
-      "answer": "СДЕЛКА",
-      "display": "сделка",
+      "clue": "Буква греческого алфавита",
+      "answer": "ЙОТА",
+      "display": "йота",
       "cells": [
-        53,
+        37,
         27,
-        66,
-        21,
-        73,
-        4
+        26,
+        54
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L161515"
-    },
-    {
-      "clue": "Родитель мужского рода",
-      "answer": "ОТЕЦ",
-      "display": "отец",
-      "cells": [
-        57,
-        78,
-        38,
-        45
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L57779"
-    },
-    {
-      "clue": "Родитель женского пола",
-      "answer": "МАТЬ",
-      "display": "мать",
-      "cells": [
-        55,
-        76,
-        32,
-        64
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L57777"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L144703"
     }
   ]
 }

@@ -3,182 +3,230 @@
   "id": "dyk-90",
   "title": "Знаете ли вы 90",
   "date": null,
-  "fact": "Тевтонский орден так утомился при осаде Ковно, что год на Литву не нападал.",
-  "key": "Осада Ковно",
-  "key_src": "article_title",
+  "fact": "Учебное судно ВМС Испании названо в честь штурмана одного из кораблей первого кругосветного плавания.",
+  "key": "Учебное судно",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Осада Ковно (1362)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%B0%D0%B4%D0%B0_%D0%9A%D0%BE%D0%B2%D0%BD%D0%BE_%281362%29"
+    "title": "Википедия: Juan Sebastián de Elcano",
+    "url": "https://ru.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_de_Elcano"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-05#28_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F_%E2%80%94_1_%D0%BC%D0%B0%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-05#16%E2%80%9419_%D0%BC%D0%B0%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 43.7,
-    "ui_lab_id": "dyk-88"
+    "subject_pv_monthly": 97.6,
+    "ui_lab_id": "dyk-84",
+    "reorder_src": "day-086"
   },
   "clues": [
     {
-      "clue": "Демон-людоед в японской мифологии",
-      "answer": "ОНИ",
-      "display": "Они",
+      "clue": "Взаимное соглашение",
+      "answer": "УГОВОР",
+      "display": "уговор",
       "cells": [
-        11,
         38,
-        23
+        48,
+        29,
+        30,
+        77,
+        54
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137403"
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B3%D0%BE%D0%B2%D0%BE%D1%80"
     },
     {
-      "clue": "Явление или проявление чего-либо",
-      "answer": "СЛУЧАЙ",
-      "display": "случай",
+      "clue": "Роман Андрея Платонова",
+      "answer": "ЧЕВЕНГУР",
+      "display": "Чевенгур",
+      "cells": [
+        2,
+        61,
+        13,
+        32,
+        20,
+        78,
+        1,
+        62
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q3700722"
+    },
+    {
+      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "answer": "ЕВАНГЕЛИОН",
+      "display": "Евангелион",
       "cells": [
         7,
-        61,
+        83,
+        41,
+        28,
+        65,
+        58,
+        81,
+        50,
+        64,
+        76
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q662"
+    },
+    {
+      "clue": "Фильм Пола Томаса Андерсона 2025 года",
+      "answer": "БИТВАЗАБИТВОЙ",
+      "display": "Битва за битвой",
+      "cells": [
+        56,
+        16,
+        37,
+        73,
+        24,
+        25,
+        27,
+        4,
+        86,
+        75,
+        63,
+        6,
+        59
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q117085614"
+    },
+    {
+      "clue": "Американский актёр",
+      "answer": "НОАШНАПП",
+      "display": "Ноа Шнапп",
+      "cells": [
+        23,
+        66,
+        82,
+        36,
+        42,
+        55,
+        18,
+        80
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q26926633"
+    },
+    {
+      "clue": "Фильм Стэнли Кубрика «2001 год: Космическая ...»",
+      "answer": "ОДИССЕЯ",
+      "display": "Одиссея",
+      "cells": [
+        12,
+        10,
+        21,
+        8,
+        15,
+        74,
+        87
+      ],
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Древнегреческая эпическая поэма",
+      "clue_url": "https://сканворд.рф/dictionary/одиссея"
+    },
+    {
+      "clue": "Фильм Ларса фон Триера",
+      "answer": "ЕВРОПА",
+      "display": "Европа",
+      "cells": [
+        3,
+        26,
+        39,
+        71,
+        60,
+        43
+      ],
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Часть света, где лежат Франция и Италия",
+      "clue_url": "https://сканворд.рф/dictionary/европа"
+    },
+    {
+      "clue": "Мех такого зверька",
+      "answer": "СКУНС",
+      "display": "скунс",
+      "cells": [
+        72,
         52,
-        40,
-        32,
-        10
+        9,
+        85,
+        33
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B9"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BA%D1%83%D0%BD%D1%81"
     },
     {
-      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
-      "answer": "АВГУСТ",
-      "display": "Август",
+      "clue": "Водоплавающее сумчатое млекопитающее отряда однопроходных",
+      "answer": "УТКОНОС",
+      "display": "Утконос",
       "cells": [
-        58,
-        3,
-        43,
-        19,
-        25,
-        20
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q122"
-    },
-    {
-      "clue": "Специалист, занимающийся медициной",
-      "answer": "ДОКТОР",
-      "display": "доктор",
-      "cells": [
-        33,
-        39,
-        18,
-        4,
+        69,
+        34,
+        67,
         44,
-        12
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q39631"
-    },
-    {
-      "clue": "Российский интернет-сервис объявлений",
-      "answer": "АВИТО",
-      "display": "Авито",
-      "cells": [
-        56,
-        51,
-        9,
-        16,
-        36
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4034642"
-    },
-    {
-      "clue": "Химический элемент с порядковым номером 54",
-      "answer": "КСЕНОН",
-      "display": "Ксенон",
-      "cells": [
-        8,
-        31,
-        2,
         46,
-        42,
-        15
+        79,
+        17
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_prev": "Вид примитивных млекопитающих",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L173735"
+    },
+    {
+      "clue": "Блюдо народов Ближнего Востока",
+      "answer": "ДОЛМА",
+      "display": "Долма",
+      "cells": [
+        45,
+        47,
+        57,
+        14,
+        84
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1106"
+      "clue_url": "https://www.wikidata.org/wiki/Q339193"
     },
     {
-      "clue": "Таксономический ранг в ботанике, аналог типа в зоологии",
-      "answer": "ОТДЕЛ",
-      "display": "отдел",
+      "clue": "Часть суток между вечером и утром",
+      "answer": "НОЧЬ",
+      "display": "ночь",
       "cells": [
-        30,
-        1,
-        13,
-        14,
-        48
+        5,
+        49,
+        31,
+        35
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L138817"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L310766"
     },
     {
-      "clue": "Российский певец, актёр кино",
-      "answer": "ВАНЯДМИТРИЕНКО",
-      "display": "Ваня Дмитриенко",
+      "clue": "Живое существо, отдельная особь",
+      "answer": "ОРГАНИЗМ",
+      "display": "организм",
       "cells": [
-        37,
-        47,
         53,
-        26,
-        45,
+        68,
+        70,
+        19,
+        11,
         22,
-        49,
-        50,
-        28,
-        29,
-        34,
-        6,
-        35,
-        21
+        51,
+        40
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q113331799"
-    },
-    {
-      "clue": "Государство в Южной Азии",
-      "answer": "НЕПАЛ",
-      "display": "Непал",
-      "cells": [
-        55,
-        54,
-        57,
-        17,
-        24
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q837"
-    },
-    {
-      "clue": "Оценочная характеристика чего-либо как потрясающего",
-      "answer": "ОТПАД",
-      "display": "отпад",
-      "cells": [
-        5,
-        41,
-        27,
-        60,
-        59
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BF%D0%B0%D0%B4"
+      "clue_src": "manual",
+      "clue_license": null,
+      "clue_url": null
     }
   ]
 }

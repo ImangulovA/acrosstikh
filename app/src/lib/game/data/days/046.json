@@ -3,239 +3,197 @@
   "id": "dyk-46",
   "title": "Знаете ли вы 46",
   "date": null,
-  "fact": "Спустя годы после исчезновения, портрет Пушкина был случайно обнаружен в антикварной лавке.",
-  "key": "портрет Пушкина",
-  "key_src": "bold_link_text",
+  "fact": "«Глаз Мексики» показывает видеоролики, созданные искусственным интеллектом.",
+  "key": "Глаз Мексики",
+  "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Портрет А. С. Пушкина (Тропинин)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%90._%D0%A1._%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_%28%D0%A2%D1%80%D0%BE%D0%BF%D0%B8%D0%BD%D0%B8%D0%BD%29"
+    "title": "Википедия: Глаз Мексики",
+    "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BB%D0%B0%D0%B7_%D0%9C%D0%B5%D0%BA%D1%81%D0%B8%D0%BA%D0%B8"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-02#25%E2%80%9428_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2023-12#26%E2%80%9429_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 928.5,
-    "ui_lab_id": "dyk-44"
+    "subject_pv_monthly": 21.2,
+    "proposal_id": "new-16",
+    "reorder_src": "new-16"
   },
   "clues": [
     {
-      "clue": "Модель будущего",
-      "answer": "ПЛАН",
-      "display": "план",
+      "clue": "Немецкий тип пива",
+      "answer": "ГОЗЕ",
+      "display": "Гозе",
       "cells": [
-        11,
-        44,
-        56,
-        25
+        1,
+        26,
+        16,
+        20
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L143814"
+      "clue_url": "https://www.wikidata.org/wiki/Q561987"
     },
     {
-      "clue": "Ячея сети",
-      "answer": "ОЧКО",
-      "display": "Очко",
+      "clue": "Нагромождение поваленных деревьев или сплавляемых бревен на реке",
+      "answer": "ЛОМ",
+      "display": "лом",
       "cells": [
-        52,
-        48,
-        77,
-        29
+        59,
+        28,
+        54
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%87%D0%BA%D0%BE"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%BE%D0%BC"
     },
     {
-      "clue": "Государство в Восточной Европе и Северной Азии, крупнейшее по площади в мире",
-      "answer": "РОССИЯ",
-      "display": "Россия",
+      "clue": "Мультипликационная культура Японии",
+      "answer": "АНИМЕ",
+      "display": "Аниме",
       "cells": [
-        70,
-        22,
-        17,
-        1,
+        19,
+        56,
+        55,
+        65,
+        58
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1107"
+    },
+    {
+      "clue": "Направление, указывающее непосредственно вверх над конкретным местом",
+      "answer": "ЗЕНИТ",
+      "display": "Зенит",
+      "cells": [
+        4,
+        61,
+        38,
+        32,
+        63
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q82806"
+    },
+    {
+      "clue": "Элемент, материал, проводник тока и электричества",
+      "answer": "МЕТАЛЛЫ",
+      "display": "Металлы",
+      "cells": [
+        5,
+        6,
+        57,
+        15,
+        29,
+        60,
+        40
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q11426"
+    },
+    {
+      "clue": "Совпадение, общность, солидарность",
+      "answer": "ЕДИНСТВО",
+      "display": "единство",
+      "cells": [
+        50,
+        36,
+        9,
         39,
+        47,
+        21,
+        22,
+        64
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B5%D0%B4%D0%B8%D0%BD%D1%81%D1%82%D0%B2%D0%BE"
+    },
+    {
+      "clue": "Возглас, которым подзывают кошку",
+      "answer": "КИСКИС",
+      "display": "Кис-кис",
+      "cells": [
+        14,
+        30,
+        43,
+        10,
+        11,
+        8
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%B8%D1%81-%D0%BA%D0%B8%D1%81"
+    },
+    {
+      "clue": "Город в России, столица Республики Коми",
+      "answer": "СЫКТЫВКАР",
+      "display": "Сыктывкар",
+      "cells": [
+        46,
+        17,
+        62,
+        48,
+        53,
+        49,
+        7,
+        3,
         27
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q159"
+      "clue_url": "https://www.wikidata.org/wiki/Q2143"
     },
     {
-      "clue": "Мужское и женское имя",
-      "answer": "ТАТУ",
-      "display": "Тату",
+      "clue": "Российский тиктокер, стример и музыкант",
+      "answer": "ИВАНЗОЛО",
+      "display": "Иван Золо",
       "cells": [
-        5,
-        63,
-        65,
-        36
+        23,
+        18,
+        37,
+        52,
+        35,
+        34,
+        2,
+        13
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%B0%D1%82%D1%83"
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q127608367"
     },
     {
-      "clue": "Комбинация костей в домино",
-      "answer": "РЫБА",
-      "display": "рыба",
+      "clue": "Часть железнодорожного вагона",
+      "answer": "КУПЕ",
+      "display": "купе",
       "cells": [
-        57,
-        43,
-        42,
-        69
+        31,
+        45,
+        12,
+        25
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L309315"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L121750"
     },
     {
-      "clue": "Часть света, где лежат Франция и Италия",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
+      "clue": "Цифровой или буквенный показатель",
+      "answer": "ИНДЕКС",
+      "display": "индекс",
       "cells": [
-        60,
-        62,
-        30,
-        72,
-        35,
-        75
-      ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
-    },
-    {
-      "clue": "Государство на севере Африки",
-      "answer": "ТУНИС",
-      "display": "Тунис",
-      "cells": [
-        31,
-        3,
+        42,
         51,
-        16,
-        45
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q948"
-    },
-    {
-      "clue": "Город в России",
-      "answer": "ПОЛЯРНЫЙ",
-      "display": "Полярный",
-      "cells": [
-        2,
-        8,
-        14,
-        6,
-        32,
-        64,
-        10,
-        73
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q182935"
-    },
-    {
-      "clue": "Передача знаний и навыков",
-      "answer": "УЧЕБА",
-      "display": "учёба",
-      "cells": [
-        47,
-        18,
-        15,
-        54,
-        41
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q352842"
-    },
-    {
-      "clue": "Американский актёр и кинорежиссёр",
-      "answer": "ШОНПЕНН",
-      "display": "Шон Пенн",
-      "cells": [
-        37,
-        12,
-        71,
-        28,
         24,
-        55,
-        21
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q44221"
-    },
-    {
-      "clue": "Город в США",
-      "answer": "КОЛЛЕДЖ",
-      "display": "колледж",
-      "cells": [
-        67,
-        53,
-        46,
-        74,
-        19,
-        9,
-        59
+        41,
+        44,
+        33
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6"
-    },
-    {
-      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
-      "answer": "ИЗВНЕ",
-      "display": "Извне",
-      "cells": [
-        26,
-        20,
-        23,
-        61,
-        78
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
-    },
-    {
-      "clue": "Русская фамилия",
-      "answer": "НЕВСКИЙ",
-      "display": "Невский",
-      "cells": [
-        40,
-        33,
-        68,
-        4,
-        38,
-        66,
-        50
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9"
-    },
-    {
-      "clue": "Восьмой месяц года в юлианском и григорианском календарях",
-      "answer": "АВГУСТ",
-      "display": "Август",
-      "cells": [
-        49,
-        76,
-        7,
-        58,
-        13,
-        34
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q122"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%BD%D0%B4%D0%B5%D0%BA%D1%81"
     }
   ]
 }

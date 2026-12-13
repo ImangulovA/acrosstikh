@@ -3,229 +3,227 @@
   "id": "dyk-71",
   "title": "Знаете ли вы 71",
   "date": null,
-  "fact": "Жители в защиту своих деревенских домов от сноса устраивали в городе митинг с мешками навоза.",
-  "key": "Новогрудинина",
-  "key_src": "article_title",
+  "fact": "Простолюдинка была женой внука легендарного завоевателя и правительницей империи.",
+  "key": "Простолюдинка",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Новогрудинина",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%BE%D0%B3%D1%80%D1%83%D0%B4%D0%B8%D0%BD%D0%B8%D0%BD%D0%B0"
+    "title": "Википедия: Шад-Мульк",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B4-%D0%9C%D1%83%D0%BB%D1%8C%D0%BA"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-08#8%E2%80%9411_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2021-03#17%E2%80%9420_%D0%BC%D0%B0%D1%80%D1%82%D0%B0",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 57,
-    "ui_lab_id": "dyk-69"
+    "subject_pv_monthly": 159.5,
+    "proposal_id": "new-26",
+    "reorder_src": "new-26"
   },
   "clues": [
     {
-      "clue": "Женское имя",
-      "answer": "НАТАЛИ",
-      "display": "Натали",
+      "clue": "Понижение в гребне горного хребта или массива",
+      "answer": "ПЕРЕВАЛ",
+      "display": "Перевал",
       "cells": [
-        63,
-        41,
-        44,
-        74,
-        50,
-        2
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D1%82%D0%B0%D0%BB%D0%B8"
-    },
-    {
-      "clue": "Город в России, областной центр в Западной Сибири",
-      "answer": "ОМСК",
-      "display": "Омск",
-      "cells": [
-        16,
-        32,
-        43,
-        69
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BC%D1%81%D0%BA"
-    },
-    {
-      "clue": "Появление небесного тела над горизонтом",
-      "answer": "ВОСХОД",
-      "display": "восход",
-      "cells": [
-        7,
-        76,
-        14,
-        18,
-        56,
-        30
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BE%D1%81%D1%85%D0%BE%D0%B4"
-    },
-    {
-      "clue": "Русская фамилия",
-      "answer": "ОРЕХОВ",
-      "display": "Орехов",
-      "cells": [
-        31,
-        45,
-        58,
-        29,
-        54,
-        34
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%80%D0%B5%D1%85%D0%BE%D0%B2"
-    },
-    {
-      "clue": "Страна в Северной Америке",
-      "answer": "ГАИТИ",
-      "display": "Гаити",
-      "cells": [
-        53,
-        70,
-        6,
-        61,
-        11
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q790"
-    },
-    {
-      "clue": "Крепкий спиртной напиток из сахарного тростника",
-      "answer": "РОМ",
-      "display": "Ром",
-      "cells": [
-        21,
-        35,
-        59
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q83376"
-    },
-    {
-      "clue": "Хорватская фашистская организация",
-      "answer": "УСТАШИ",
-      "display": "Усташи",
-      "cells": [
-        42,
-        37,
-        36,
-        78,
         68,
-        72
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q151179"
-    },
-    {
-      "clue": "Второй царь Израиля, персонаж Библии",
-      "answer": "ДАВИД",
-      "display": "Давид",
-      "cells": [
         19,
-        9,
-        23,
-        28,
-        57
+        35,
+        44,
+        42,
+        46,
+        16
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q41370"
+      "clue_url": "https://www.wikidata.org/wiki/Q133056"
     },
     {
-      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
-      "answer": "ИЗВНЕ",
-      "display": "Извне",
+      "clue": "Громкий, беспорядочный крик",
+      "answer": "РЕВ",
+      "display": "рёв",
       "cells": [
-        60,
-        77,
+        70,
+        48,
+        23
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_prev": "Протяжный, громкий и напряжённый крик животного",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D1%91%D0%B2"
+    },
+    {
+      "clue": "Самка такого животного, самка барана",
+      "answer": "ОВЦА",
+      "display": "овца",
+      "cells": [
+        6,
+        55,
+        63,
+        27
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B2%D1%86%D0%B0"
+    },
+    {
+      "clue": "Химический элемент с порядковым номером 34",
+      "answer": "СЕЛЕН",
+      "display": "Селен",
+      "cells": [
+        4,
+        58,
+        49,
+        31,
+        32
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q876"
+    },
+    {
+      "clue": "Река в Западной Сибири, приток Оби",
+      "answer": "ТЫМ",
+      "display": "Тым",
+      "cells": [
+        57,
         15,
-        73,
+        67
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1346382"
+    },
+    {
+      "clue": "Штат на востоке Среднего Запада США",
+      "answer": "ОГАЙО",
+      "display": "Огайо",
+      "cells": [
+        37,
+        30,
+        41,
+        65,
+        3
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B3%D0%B0%D0%B9%D0%BE"
+    },
+    {
+      "clue": "Химический элемент с атомным номером 3",
+      "answer": "ЛИТИЙ",
+      "display": "Литий",
+      "cells": [
+        28,
+        71,
+        47,
+        51,
         22
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q568"
     },
     {
-      "clue": "Отсутствие знаний, необразованность",
-      "answer": "НЕВЕЖЕСТВО",
-      "display": "невежество",
+      "clue": "Немецкий футболист и футбольный тренер",
+      "answer": "ЮРГЕНКЛОПП",
+      "display": "Юрген Клопп",
       "cells": [
-        38,
-        24,
-        75,
-        4,
-        1,
-        20,
-        40,
-        12,
-        48,
-        33
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B5%D0%B2%D0%B5%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%BE"
-    },
-    {
-      "clue": "Материальные объекты, находящиеся в чьей-либо собственности",
-      "answer": "ИМУЩЕСТВО",
-      "display": "имущество",
-      "cells": [
-        47,
-        71,
-        13,
-        10,
-        67,
-        26,
-        3,
-        52,
-        39
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE"
-    },
-    {
-      "clue": "Философия, ставящая под сомнения общепринятые ценности",
-      "answer": "НИГИЛИЗМ",
-      "display": "Нигилизм",
-      "cells": [
-        25,
-        17,
-        64,
-        62,
-        5,
-        51,
         8,
+        2,
+        38,
+        29,
+        24,
+        12,
+        7,
+        21,
+        1,
+        52
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q83106"
+    },
+    {
+      "clue": "Главный индуистский праздник",
+      "answer": "ДИВАЛИ",
+      "display": "Дивали",
+      "cells": [
+        9,
+        72,
+        45,
+        13,
+        59,
         66
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q80968"
+      "clue_url": "https://www.wikidata.org/wiki/Q10244"
     },
     {
-      "clue": "Река в Закавказье",
-      "answer": "АРАКС",
-      "display": "Аракс",
+      "clue": "Страна в Юго-Восточной Азии",
+      "answer": "ИНДОНЕЗИЯ",
+      "display": "Индонезия",
       "cells": [
-        46,
-        55,
-        49,
-        27,
-        65
+        10,
+        20,
+        33,
+        39,
+        36,
+        64,
+        40,
+        62,
+        50
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q179751"
+      "clue_url": "https://www.wikidata.org/wiki/Q252"
+    },
+    {
+      "clue": "Держать в неге; баловать и ласкать, доставлять удовольствие",
+      "answer": "НЕЖИТЬ",
+      "display": "Нежить",
+      "cells": [
+        11,
+        69,
+        18,
+        56,
+        5,
+        60
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_prev": "Собирательное название для всех типов персонажей-мертвецов в фольклоре",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B5%D0%B6%D0%B8%D1%82%D1%8C"
+    },
+    {
+      "clue": "Село в России",
+      "answer": "КУБА",
+      "display": "Куба",
+      "cells": [
+        26,
+        25,
+        14,
+        54
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_prev": "Страна в Северной Америке",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D1%83%D0%B1%D0%B0"
+    },
+    {
+      "clue": "Комедийная драма Шона Бейкера 2024 года",
+      "answer": "АНОРА",
+      "display": "Анора",
+      "cells": [
+        34,
+        61,
+        43,
+        53,
+        17
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q123185887"
     }
   ]
 }

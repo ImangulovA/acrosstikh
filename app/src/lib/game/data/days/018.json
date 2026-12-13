@@ -3,221 +3,211 @@
   "id": "dyk-18",
   "title": "Знаете ли вы 18",
   "date": null,
-  "fact": "Врач-самоучка, разработавший эффективный способ лечения дифтерии, стал отцом-основателем США.",
-  "key": "Врач-самоучка",
-  "key_src": "bold_link_text",
+  "fact": "Чемпионка мира по гиревому спорту научилась обращению с гирей в сельхозакадемии.",
+  "key": "Александрова",
+  "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Бартлетт, Джозайя",
-    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%80%D1%82%D0%BB%D0%B5%D1%82%D1%82%2C_%D0%94%D0%B6%D0%BE%D0%B7%D0%B0%D0%B9%D1%8F"
+    "title": "Википедия: Александрова, Анастасия Николаевна",
+    "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B0%2C_%D0%90%D0%BD%D0%B0%D1%81%D1%82%D0%B0%D1%81%D0%B8%D1%8F_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%BD%D0%B0"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-07#19%E2%80%9422_%D0%B8%D1%8E%D0%BB%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-07#7%E2%80%9410_%D0%B8%D1%8E%D0%BB%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 81.9,
-    "ui_lab_id": "dyk-15"
+    "subject_pv_monthly": 38.3,
+    "ui_lab_id": "dyk-18",
+    "reorder_src": "day-021"
   },
   "clues": [
     {
-      "clue": "Титул членов царствующего дома, принцев и герцогов; лицо, имеющее такой титул",
-      "answer": "ВЫСОЧЕСТВО",
-      "display": "высочество",
+      "clue": "Американский актёр",
+      "answer": "АЛЬПАЧИНО",
+      "display": "Аль Пачино",
       "cells": [
-        22,
-        35,
-        40,
-        65,
-        10,
-        74,
-        58,
-        20,
-        1,
-        19
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D1%81%D0%BE%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE"
-    },
-    {
-      "clue": "Поджаренный кусок говядины, вырезанный из филейной части туши",
-      "answer": "РОСТБИФ",
-      "display": "ростбиф",
-      "cells": [
-        13,
-        39,
-        78,
-        59,
         42,
-        51,
-        52
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D1%81%D1%82%D0%B1%D0%B8%D1%84"
-    },
-    {
-      "clue": "Государство в Центральной Европе",
-      "answer": "АВСТРИЯ",
-      "display": "Австрия",
-      "cells": [
-        3,
-        33,
-        37,
-        53,
-        2,
-        24,
-        49
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q40"
-    },
-    {
-      "clue": "Собирательное обиходное название растений",
-      "answer": "ЧЕРЕМША",
-      "display": "Черемша",
-      "cells": [
-        45,
-        29,
-        16,
+        35,
+        58,
+        4,
+        64,
+        1,
         46,
         7,
-        79,
-        12
+        21
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q130465374"
+      "clue_url": "https://www.wikidata.org/wiki/Q41163"
     },
     {
-      "clue": "Вид борьбы, самозащита без оружия",
-      "answer": "САМБО",
-      "display": "Самбо",
+      "clue": "Российский криминальный сериал 2024 года",
+      "answer": "ЛИХИЕ",
+      "display": "Лихие",
       "cells": [
-        5,
-        60,
-        66,
-        18,
-        62
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B0%D0%BC%D0%B1%D0%BE"
-    },
-    {
-      "clue": "Австралийская актриса",
-      "answer": "АЙЛАФИШЕР",
-      "display": "Айла Фишер",
-      "cells": [
-        21,
-        25,
-        43,
-        72,
-        27,
         57,
-        23,
-        54,
-        55
+        34,
+        59,
+        17,
+        2
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q228638"
+      "clue_url": "https://www.wikidata.org/wiki/Q123956512"
     },
     {
-      "clue": "Правительство Советского Союза или Российской Федерации",
-      "answer": "МОСКВА",
-      "display": "Москва",
+      "clue": "Каир — столица чего?",
+      "answer": "ЕГИПЕТ",
+      "display": "Египет",
       "cells": [
-        77,
-        41,
-        68,
-        30,
-        71,
-        6
+        52,
+        16,
+        11,
+        14,
+        44,
+        28
+      ],
+      "clue_src": "owner",
+      "clue_prev": "Государство в Северной Африке и на Синайском полуострове Азии"
+    },
+    {
+      "clue": "Мир, вселенная",
+      "answer": "КОСМОС",
+      "display": "космос",
+      "cells": [
+        63,
+        39,
+        48,
+        67,
+        15,
+        37
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D0%BE%D1%81%D0%BA%D0%B2%D0%B0"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D1%81"
     },
     {
-      "clue": "Служащий в предприятии общепита, подносящий еду",
-      "answer": "ОФИЦИАНТ",
-      "display": "официант",
+      "clue": "Время года",
+      "answer": "СЕЗОН",
+      "display": "сезон",
       "cells": [
-        8,
-        28,
-        56,
-        64,
-        48,
-        80,
-        34,
-        31
+        55,
+        66,
+        61,
+        6,
+        45
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L139576"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L161626"
     },
     {
-      "clue": "Телесериал Netflix Тима Бёртона",
-      "answer": "УЭНЗДЕЙ",
-      "display": "Уэнздей",
+      "clue": "Смолистое ароматическое вещество",
+      "answer": "АМБРА",
+      "display": "Амбра",
       "cells": [
-        9,
-        26,
-        69,
-        15,
-        50,
-        44,
+        13,
+        22,
+        40,
+        27,
         36
       ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L85948"
+    },
+    {
+      "clue": "Страна в Океании",
+      "answer": "НАУРУ",
+      "display": "Науру",
+      "cells": [
+        30,
+        9,
+        32,
+        12,
+        29
+      ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q105553568"
+      "clue_url": "https://www.wikidata.org/wiki/Q697"
     },
     {
-      "clue": "И поэт. два человека, пара",
-      "answer": "ЧЕТА",
-      "display": "чета",
+      "clue": "Часть кривой линии",
+      "answer": "ДУГА",
+      "display": "дуга",
       "cells": [
-        4,
-        76,
-        63,
-        14
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%87%D0%B5%D1%82%D0%B0"
-    },
-    {
-      "clue": "Морское млекопитающее",
-      "answer": "КИТ",
-      "display": "Кит",
-      "cells": [
-        11,
-        32,
-        73
+        65,
+        23,
+        49,
+        62
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L117011"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L107825"
     },
     {
-      "clue": "Бог из древнегреческой мифологии",
-      "answer": "АПОЛЛОН",
-      "display": "Аполлон",
+      "clue": "Правящая династия в Киевской Руси",
+      "answer": "РЮРИКОВИЧИ",
+      "display": "Рюриковичи",
       "cells": [
-        17,
-        38,
-        67,
-        61,
-        75,
-        70,
-        47
+        18,
+        47,
+        51,
+        50,
+        8,
+        60,
+        54,
+        68,
+        33,
+        5
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q37340"
+      "clue_url": "https://www.wikidata.org/wiki/Q210398"
+    },
+    {
+      "clue": "Химический элемент",
+      "answer": "ОСМИЙ",
+      "display": "Осмий",
+      "cells": [
+        26,
+        24,
+        10,
+        69,
+        53
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q751"
+    },
+    {
+      "clue": "Любой предмет обихода",
+      "answer": "ВЕЩЬ",
+      "display": "вещь",
+      "cells": [
+        20,
+        56,
+        43,
+        38
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L95554"
+    },
+    {
+      "clue": "Единица измерения тока",
+      "answer": "АМПЕР",
+      "display": "Ампер",
+      "cells": [
+        31,
+        3,
+        25,
+        19,
+        41
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_prev": "Основная единица электрического тока в СИ",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L740107"
     }
   ]
 }

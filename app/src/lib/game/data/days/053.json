@@ -3,186 +3,225 @@
   "id": "dyk-53",
   "title": "Знаете ли вы 53",
   "date": null,
-  "fact": "Память своего национального героя албанцы почтили возведением небоскрёба.",
-  "key": "небоскрёба",
+  "fact": "В ключевой главе «Властелина колец» Толкин предстаёт экологом и антииндустриалистом.",
+  "key": "ключевой главе",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Скала Тираны",
-    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%B0%D0%BB%D0%B0_%D0%A2%D0%B8%D1%80%D0%B0%D0%BD%D1%8B"
+    "title": "Википедия: Очищение Шира",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%87%D0%B8%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D0%A8%D0%B8%D1%80%D0%B0"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-01#8%E2%80%9411_%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-05#13%E2%80%9416_%D0%BC%D0%B0%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 68.9,
-    "ui_lab_id": "dyk-51"
+    "subject_pv_monthly": 243.5,
+    "ui_lab_id": "dyk-85",
+    "reorder_src": "day-087"
   },
   "clues": [
     {
-      "clue": "Государство, страна",
-      "answer": "НАЦИЯ",
-      "display": "нация",
+      "clue": "Мужское имя",
+      "answer": "КИРИЛЛ",
+      "display": "Кирилл",
       "cells": [
-        13,
+        33,
+        58,
+        64,
         34,
-        15,
-        16,
-        30
+        67,
+        48
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D1%86%D0%B8%D1%8F"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BB"
     },
     {
-      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
-      "answer": "ЕВАНГЕЛИОН",
-      "display": "Евангелион",
+      "clue": "Тяговое транспортное средство",
+      "answer": "ЛОКОМОТИВ",
+      "display": "Локомотив",
       "cells": [
-        57,
-        45,
-        65,
-        35,
-        26,
-        27,
-        20,
-        44,
-        39,
-        18
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q662"
-    },
-    {
-      "clue": "Государство в Западной Европе",
-      "answer": "БЕЛЬГИЯ",
-      "display": "Бельгия",
-      "cells": [
-        64,
+        16,
         49,
-        32,
-        21,
-        11,
-        53,
-        4
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q31"
-    },
-    {
-      "clue": "Фильм 2025 года, режиссёр -- Майкл Шэнкс",
-      "answer": "ОДНОЦЕЛОЕ",
-      "display": "Одно целое",
-      "cells": [
-        9,
-        50,
-        52,
-        59,
-        36,
-        54,
-        43,
-        46,
-        63
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q131870558"
-    },
-    {
-      "clue": "Непроизвольное сокращение мышцы или органа",
-      "answer": "СПАЗМ",
-      "display": "спазм",
-      "cells": [
-        60,
-        1,
-        14,
-        47,
-        55
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L165356"
-    },
-    {
-      "clue": "Ноготь у некоторых животныъ",
-      "answer": "КОГОТЬ",
-      "display": "коготь",
-      "cells": [
-        61,
-        29,
-        24,
-        17,
-        41,
-        6
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L661549"
-    },
-    {
-      "clue": "Русский боярский род, затем царская и императорская династия",
-      "answer": "РОМАНОВЫ",
-      "display": "Романовы",
-      "cells": [
-        28,
-        25,
-        3,
         2,
-        56,
-        12,
-        48,
-        37
+        47,
+        72,
+        8,
+        63,
+        68,
+        7
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q112707"
+      "clue_url": "https://www.wikidata.org/wiki/Q93301"
     },
     {
-      "clue": "Часть света, где лежат Франция и Италия",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
+      "clue": "Специалист в области права",
+      "answer": "ЮРИСТ",
+      "display": "юрист",
       "cells": [
-        51,
-        8,
-        62,
-        23,
-        38,
+        4,
+        37,
+        65,
+        40,
         19
       ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L183377"
     },
     {
-      "clue": "Длинная плеть, кнут на длинном кнутовище из мелко свитых ремней, верёвок",
-      "answer": "БИЧ",
-      "display": "бич",
+      "clue": "Микросхема с большим кол-вом компонентов",
+      "answer": "ЧИП",
+      "display": "чип",
       "cells": [
-        58,
-        42,
-        40
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D0%B8%D1%87"
-    },
-    {
-      "clue": "Крепкий алкогольный напиток, приготовленный с использованием полыни или мяты",
-      "answer": "АБСЕНТ",
-      "display": "Абсент",
-      "cells": [
-        31,
-        33,
-        7,
-        10,
+        5,
         22,
-        5
+        36
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L179248"
+    },
+    {
+      "clue": "«Заморительница червячка»",
+      "answer": "ЕДА",
+      "display": "еда",
+      "cells": [
+        38,
+        39,
+        42
+      ],
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Пища, пропитание",
+      "clue_url": "https://сканворд.рф/dictionary/еда"
+    },
+    {
+      "clue": "Веб-сайт, содержимое которого могут редактировать сами пользователи",
+      "answer": "ВИКИ",
+      "display": "Вики",
+      "cells": [
+        13,
+        57,
+        46,
+        53
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q170210"
+      "clue_url": "https://www.wikidata.org/wiki/Q171"
+    },
+    {
+      "clue": "К кому пришёл крошка сын у Маяковского",
+      "answer": "ОТЕЦ",
+      "display": "отец",
+      "cells": [
+        71,
+        41,
+        43,
+        29
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Родитель мужского рода",
+      "clue_url": "https://sinonim.org/sc/3615/166"
+    },
+    {
+      "clue": "Река на Северо-Западе США, приток Миссури",
+      "answer": "ЙЕЛЛОУСТОН",
+      "display": "Йеллоустон",
+      "cells": [
+        9,
+        14,
+        27,
+        11,
+        31,
+        61,
+        18,
+        30,
+        51,
+        55
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_prev": "Национальный парк США",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B9%D0%B5%D0%BB%D0%BB%D0%BE%D1%83%D1%81%D1%82%D0%BE%D0%BD"
+    },
+    {
+      "clue": "Казахстанский и российский рэп-исполнитель",
+      "answer": "ГАНВЕСТ",
+      "display": "Ганвест",
+      "cells": [
+        50,
+        54,
+        23,
+        1,
+        20,
+        69,
+        70
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q62713414"
+    },
+    {
+      "clue": "Американский телесериал",
+      "answer": "ЛЭНДМЕН",
+      "display": "Лэндмен",
+      "cells": [
+        32,
+        45,
+        59,
+        60,
+        52,
+        28,
+        35
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q124447212"
+    },
+    {
+      "clue": "Химический элемент",
+      "answer": "АСТАТ",
+      "display": "Астат",
+      "cells": [
+        66,
+        62,
+        44,
+        17,
+        56
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q999"
+    },
+    {
+      "clue": "Река в России, самая длинная река в Европе",
+      "answer": "ВОЛГА",
+      "display": "Волга",
+      "cells": [
+        15,
+        26,
+        21,
+        10,
+        12
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q626"
+    },
+    {
+      "clue": "Что искал мужик в мультфильме «Падал прошлогодний снег»",
+      "answer": "ЕЛКА",
+      "display": "Ёлка",
+      "cells": [
+        6,
+        3,
+        25,
+        24
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
+      "clue_url": "https://sinonim.org/sc/19573/133"
     }
   ]
 }

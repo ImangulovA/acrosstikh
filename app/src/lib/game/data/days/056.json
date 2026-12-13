@@ -3,161 +3,215 @@
   "id": "dyk-56",
   "title": "Знаете ли вы 56",
   "date": null,
-  "fact": "Расположение стадиона стало поводом для непринятия Гибралтара в УЕФА.",
-  "key": "стадиона",
+  "fact": "Два одноклассника стали главными редакторами двух литературных газет.",
+  "key": "одноклассника",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Виктория (стадион, Гибралтар)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%28%D1%81%D1%82%D0%B0%D0%B4%D0%B8%D0%BE%D0%BD%2C_%D0%93%D0%B8%D0%B1%D1%80%D0%B0%D0%BB%D1%82%D0%B0%D1%80%29"
+    "title": "Википедия: Поздняев, Константин Иванович",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B7%D0%B4%D0%BD%D1%8F%D0%B5%D0%B2%2C_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-11#12%E2%80%9415_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-07#18%E2%80%9421_%D0%B8%D1%8E%D0%BB%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 135.5,
-    "ui_lab_id": "dyk-54"
+    "subject_pv_monthly": 27.1,
+    "ui_lab_id": "dyk-72",
+    "reorder_src": "day-074"
   },
   "clues": [
     {
-      "clue": "Совокупность и порядок действий, используемых для решения какой-либо задачи",
-      "answer": "СПОСОБ",
-      "display": "способ",
+      "clue": "Султанат, расположенный в Передней Азии, на юго-востоке Аравийского полуострова",
+      "answer": "ОМАН",
+      "display": "Оман",
       "cells": [
-        3,
-        4,
-        31,
-        21,
-        27,
-        48
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1"
-    },
-    {
-      "clue": "Фильм Карин Кусамы",
-      "answer": "ТЕЛОДЖЕННИФЕР",
-      "display": "Тело Дженнифер",
-      "cells": [
-        14,
-        12,
-        34,
-        25,
-        16,
-        8,
-        9,
         36,
-        19,
-        44,
-        59,
-        58,
-        39
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q861640"
-    },
-    {
-      "clue": "Государство на одноимённом континенте в южном полушарии",
-      "answer": "АВСТРАЛИЯ",
-      "display": "Австралия",
-      "cells": [
-        60,
-        56,
-        13,
-        52,
-        54,
-        23,
+        39,
         24,
-        11,
-        35
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q408"
-    },
-    {
-      "clue": "Название породы гладкошёрстых собак",
-      "answer": "ДОГ",
-      "display": "дог",
-      "cells": [
-        33,
-        5,
-        46
+        13
       ],
       "clue_src": "ruwiktionary",
+      "clue_prev": "Государство на Аравийском полуострове",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B3"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BC%D0%B0%D0%BD"
     },
     {
-      "clue": "Испанский боец смешанного стиля",
-      "answer": "ИЛИЯТОПУРИЯ",
-      "display": "Илия Топурия",
+      "clue": "От дихлордифенилтрихлорэтан; один из самых экологически опасных инсектицидов",
+      "answer": "ДДТ",
+      "display": "ДДТ",
       "cells": [
-        17,
-        51,
-        40,
-        45,
-        43,
-        18,
-        26,
-        57,
-        49,
-        47,
-        42
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q97185032"
-    },
-    {
-      "clue": "Употребляется при обозначении предмета речи",
-      "answer": "ОНО",
-      "display": "Оно",
-      "cells": [
-        7,
-        10,
-        29
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BD%D0%BE"
-    },
-    {
-      "clue": "Ложь",
-      "answer": "НЕПРАВДА",
-      "display": "неправда",
-      "cells": [
-        41,
-        37,
-        38,
         1,
+        32,
+        47
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B4%D1%82"
+    },
+    {
+      "clue": "Иранский Новый год",
+      "answer": "НАВРУЗ",
+      "display": "Навруз",
+      "cells": [
+        54,
+        16,
+        25,
+        37,
+        43,
+        59
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q483236"
+    },
+    {
+      "clue": "Перерыв в деятельности для восстановления сил",
+      "answer": "ОТДЫХ",
+      "display": "отдых",
+      "cells": [
+        4,
+        35,
+        41,
         55,
-        28,
-        30,
-        15
+        56
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L133525"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L138844"
     },
     {
-      "clue": "Город в Казахстане, столица страны до 1998 года",
-      "answer": "АЛМААТА",
-      "display": "Алма-Ата",
+      "clue": "Чертёж участка местности",
+      "answer": "КАРТА",
+      "display": "карта",
       "cells": [
+        15,
+        33,
         53,
-        6,
-        32,
+        51,
+        38
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L115376"
+    },
+    {
+      "clue": "Российский криминальный сериал 2024 года",
+      "answer": "ЛИХИЕ",
+      "display": "Лихие",
+      "cells": [
+        23,
+        40,
+        44,
+        29,
+        60
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q123956512"
+    },
+    {
+      "clue": "Месяц с Медовым Спасом",
+      "answer": "АВГУСТ",
+      "display": "Август",
+      "cells": [
         50,
-        20,
+        42,
         22,
-        2
+        52,
+        17,
+        61
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Восьмой месяц года в юлианском и григорианском календарях",
+      "clue_url": "https://sinonim.org/sc/21880/123"
+    },
+    {
+      "clue": "Известность, репутация, восхваление",
+      "answer": "СЛАВА",
+      "display": "слава",
+      "cells": [
+        11,
+        9,
+        10,
+        2,
+        19
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L163648"
+    },
+    {
+      "clue": "Подошва ноги",
+      "answer": "СЛЕД",
+      "display": "след",
+      "cells": [
+        12,
+        20,
+        48,
+        5
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BB%D0%BC%D0%B0-%D0%B0%D1%82%D0%B0"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BB%D0%B5%D0%B4"
+    },
+    {
+      "clue": "Ни один человек, ни одно существо",
+      "answer": "НИКТО",
+      "display": "Никто",
+      "cells": [
+        6,
+        21,
+        8,
+        18,
+        7
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B8%D0%BA%D1%82%D0%BE"
+    },
+    {
+      "clue": "Родина лучших в мире ковров",
+      "answer": "ИРАН",
+      "display": "Иран",
+      "cells": [
+        46,
+        49,
+        3,
+        26
+      ],
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Государство в Юго-Западной Азии",
+      "clue_url": "https://сканворд.рф/dictionary/иран"
+    },
+    {
+      "clue": "Полуостров на севере Чёрного моря, отделяющий от него Азовское",
+      "answer": "КРЫМ",
+      "display": "Крым",
+      "cells": [
+        34,
+        30,
+        27,
+        28
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_prev": "Полуостров в бассейне Чёрного и Азовского морей",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D1%80%D1%8B%D0%BC"
+    },
+    {
+      "clue": "Российский электронный хип-хоп-дуэт",
+      "answer": "АИГЕЛ",
+      "display": "Аигел",
+      "cells": [
+        58,
+        14,
+        57,
+        31,
+        45
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q48948631"
     }
   ]
 }

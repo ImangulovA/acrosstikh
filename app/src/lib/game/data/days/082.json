@@ -16,7 +16,8 @@
     "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-06#3%E2%80%946_%D0%B8%D1%8E%D0%BD%D1%8F",
     "license": "CC BY-SA 4.0",
     "subject_pv_monthly": 16.8,
-    "ui_lab_id": "dyk-80"
+    "ui_lab_id": "dyk-80",
+    "reorder_src": "day-082"
   },
   "clues": [
     {
@@ -72,7 +73,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5"
     },
     {
-      "clue": "Город в России",
+      "clue": "Село в Троицком районе Алтайского края",
       "answer": "ТЮМЕНЬ",
       "display": "Тюмень",
       "cells": [
@@ -84,11 +85,12 @@
         4
       ],
       "clue_src": "ruwiktionary",
+      "clue_prev": "Город в России",
       "clue_license": "CC BY-SA 4.0",
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D1%8E%D0%BC%D0%B5%D0%BD%D1%8C"
     },
     {
-      "clue": "Мальчик или девочка в раннем возрасте",
+      "clue": "Человек по отношению к своим родителям",
       "answer": "РЕБЕНОК",
       "display": "ребёнок",
       "cells": [
@@ -101,11 +103,12 @@
         6
       ],
       "clue_src": "wikidata_lexeme",
+      "clue_prev": "Мальчик или девочка в раннем возрасте",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1117215"
     },
     {
-      "clue": "Ячея сети",
+      "clue": "Ищите его в центре туза",
       "answer": "ОЧКО",
       "display": "Очко",
       "cells": [
@@ -114,12 +117,12 @@
         47,
         72
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%87%D0%BA%D0%BE"
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Ячея сети",
+      "clue_url": "https://сканворд.рф/dictionary/очко"
     },
     {
-      "clue": "Обстоятельство, дело",
+      "clue": "Задача, проблема, суть дела",
       "answer": "ВОПРОС",
       "display": "вопрос",
       "cells": [
@@ -131,6 +134,7 @@
         71
       ],
       "clue_src": "ruwiktionary",
+      "clue_prev": "Обстоятельство, дело",
       "clue_license": "CC BY-SA 4.0",
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81"
     },
@@ -218,7 +222,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q820037"
     },
     {
-      "clue": "Русская фамилия",
+      "clue": "Какая историческая личность стала победителем телепроекта «Имя Россия»?",
       "answer": "НЕВСКИЙ",
       "display": "Невский",
       "cells": [
@@ -230,9 +234,9 @@
         9,
         83
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Русская фамилия",
+      "clue_url": "https://sinonim.org/sc/41959/2"
     },
     {
       "clue": "Пятая от Солнца и первая по размеру планета Солнечной системы, газовый гигант",

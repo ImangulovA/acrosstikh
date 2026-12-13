@@ -3,234 +3,216 @@
   "id": "dyk-80",
   "title": "Знаете ли вы 80",
   "date": null,
-  "fact": "Полнометражку про антагониста «Губки Боба» слили в сеть более чем за полгода до официального релиза.",
-  "key": "Полнометражку",
+  "fact": "В структуре СС была зондеркоманда, занимавшаяся изучением охоты на ведьм.",
+  "key": "зондеркоманда",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Шелдон Планктон: Фильм",
-    "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D0%BB%D0%B4%D0%BE%D0%BD_%D0%9F%D0%BB%D0%B0%D0%BD%D0%BA%D1%82%D0%BE%D0%BD:_%D0%A4%D0%B8%D0%BB%D1%8C%D0%BC"
+    "title": "Википедия: Левин, Рудольф",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B2%D0%B8%D0%BD%2C_%D0%A0%D1%83%D0%B4%D0%BE%D0%BB%D1%8C%D1%84"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-06#15%E2%80%9418_%D0%B8%D1%8E%D0%BD%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-09#1%E2%80%944_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 412,
-    "ui_lab_id": "dyk-78"
+    "subject_pv_monthly": 79.8,
+    "ui_lab_id": "dyk-65",
+    "reorder_src": "day-067"
   },
   "clues": [
     {
-      "clue": "Вид спорта",
-      "answer": "ПИКЛБОЛ",
-      "display": "Пиклбол",
+      "clue": "Американская актриса, певица, танцовщица и модель",
+      "answer": "ЗЕНДЕЯ",
+      "display": "Зендея",
       "cells": [
-        1,
-        70,
-        31,
-        49,
-        33,
-        34,
-        59
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q866224"
-    },
-    {
-      "clue": "Английский рок-музыкант",
-      "answer": "ОЗЗИОСБОРН",
-      "display": "Оззи Осборн",
-      "cells": [
-        75,
-        82,
-        55,
-        39,
-        77,
-        37,
-        30,
-        58,
-        9,
-        23
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q133151"
-    },
-    {
-      "clue": "Американская певица, автор песен, актриса и активистка",
-      "answer": "ЛЕДИГАГА",
-      "display": "Леди Гага",
-      "cells": [
-        3,
-        79,
-        62,
-        32,
+        17,
         21,
-        71,
-        76,
-        36
+        32,
+        60,
+        10,
+        39
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q19848"
+      "clue_url": "https://www.wikidata.org/wiki/Q189489"
     },
     {
-      "clue": "Первый, ранний момент или период существования чего-либо",
-      "answer": "НАЧАЛО",
-      "display": "начало",
+      "clue": "Государство на Аравийском полуострове",
+      "answer": "ОМАН",
+      "display": "Оман",
       "cells": [
         18,
-        17,
-        52,
-        83,
+        62,
+        26,
+        56
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q842"
+    },
+    {
+      "clue": "Иранский Новый год",
+      "answer": "НАВРУЗ",
+      "display": "Навруз",
+      "cells": [
+        47,
         38,
+        36,
+        22,
+        44,
+        43
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q483236"
+    },
+    {
+      "clue": "Этноконфессиональная группа арабов в Ливане, Сирии, Иордании и Израиле",
+      "answer": "ДРУЗЫ",
+      "display": "Друзы",
+      "cells": [
+        20,
+        9,
+        8,
+        30,
+        55
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q163943"
+    },
+    {
+      "clue": "Рассказ М. Зощенко",
+      "answer": "ЕЛКА",
+      "display": "Ёлка",
+      "cells": [
+        46,
+        15,
+        23,
+        31
+      ],
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Такое дерево, срубленное и украшенное к празднику Нового года или Рождества",
+      "clue_url": "https://сканворд.рф/dictionary/ёлка"
+    },
+    {
+      "clue": "Страна, которую умом не понять",
+      "answer": "РОССИЯ",
+      "display": "Россия",
+      "cells": [
+        4,
+        53,
+        12,
+        40,
+        33,
+        41
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Государство в Восточной Европе и Северной Азии, крупнейшее по площади в мире",
+      "clue_url": "https://sinonim.org/sc/13005/108"
+    },
+    {
+      "clue": "«Газировка из бочки»",
+      "answer": "КВАС",
+      "display": "Квас",
+      "cells": [
+        6,
+        58,
+        16,
         2
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L131944"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Славянский и балтский кислый напиток",
+      "clue_url": "https://sinonim.org/sc/29939/102"
     },
     {
-      "clue": "Закусочный салат в русской кухне",
-      "answer": "ОЛИВЬЕ",
-      "display": "Оливье",
+      "clue": "Высказывание, вызванное чьим-либо вопросом или другим речевым действием",
+      "answer": "ОТВЕТ",
+      "display": "ответ",
       "cells": [
-        48,
-        40,
-        41,
-        42,
-        73,
-        44
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137232"
-    },
-    {
-      "clue": "Американский актёр",
-      "answer": "МЕЛГИБСОН",
-      "display": "Мел Гибсон",
-      "cells": [
-        54,
-        53,
-        72,
-        28,
         24,
-        47,
-        25,
-        5,
-        74
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q42229"
-    },
-    {
-      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
-      "answer": "ЕГИПЕТ",
-      "display": "Египет",
-      "cells": [
-        51,
-        60,
-        68,
-        57,
-        50,
-        8
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q79"
-    },
-    {
-      "clue": "Тип спортивного автомобиля со складной крышей первой трети XX века",
-      "answer": "ТОРПЕДО",
-      "display": "Торпедо",
-      "cells": [
-        45,
-        22,
-        78,
-        14,
         7,
-        64,
-        65
+        1,
+        59,
+        54
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_prev": "Реакция, вызванная на запрос",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B2%D0%B5%D1%82"
+    },
+    {
+      "clue": "Насекомое отряда двукрылых",
+      "answer": "МУХА",
+      "display": "муха",
+      "cells": [
+        34,
+        5,
+        52,
+        57
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%BE%D1%80%D0%BF%D0%B5%D0%B4%D0%BE"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D1%83%D1%85%D0%B0"
     },
     {
-      "clue": "Физическая величина",
-      "answer": "РАБОТА",
-      "display": "работа",
+      "clue": "Картина французского художника Эдгара Дега",
+      "answer": "АБСЕНТ",
+      "display": "Абсент",
       "cells": [
-        15,
-        56,
         35,
-        16,
-        26,
-        20
+        13,
+        11,
+        49,
+        19,
+        3
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L154601"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Крепкий алкогольный напиток, приготовленный с использованием полыни или мяты",
+      "clue_url": "https://sinonim.org/sc/7206/24"
     },
     {
-      "clue": "Пространство за чертой игрового поля",
-      "answer": "АУТ",
-      "display": "аут",
+      "clue": "Часть суток между вечером и утром",
+      "answer": "НОЧЬ",
+      "display": "ночь",
       "cells": [
         27,
-        13,
-        19
+        51,
+        45,
+        61
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L88847"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L310766"
     },
     {
-      "clue": "Род цветковых растений",
-      "answer": "ЖАСМИН",
-      "display": "Жасмин",
+      "clue": "О чём-либо лёгком, полупрозрачном, опутывающем, покрывающем пеленой",
+      "answer": "ДЫМ",
+      "display": "дым",
       "cells": [
-        11,
-        10,
-        43,
-        6,
-        81,
-        4
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q82014"
-    },
-    {
-      "clue": "Объект в форме обода, круга, с пустым пространством внутри линии круга",
-      "answer": "КОЛЬЦО",
-      "display": "кольцо",
-      "cells": [
-        12,
-        66,
-        80,
-        46,
-        69,
-        61
+        28,
+        14,
+        50
       ],
       "clue_src": "ruwiktionary",
+      "clue_prev": "Смесь газа и мелких частиц, обычно от сгорания, ухудшающая видимость",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BE%D0%BB%D1%8C%D1%86%D0%BE"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D1%8B%D0%BC"
     },
     {
-      "clue": "Город в России, столица Республики Башкортостан",
-      "answer": "УФА",
-      "display": "Уфа",
+      "clue": "Религиозное движение",
+      "answer": "АМИШИ",
+      "display": "Амиши",
       "cells": [
         29,
-        67,
-        63
+        25,
+        48,
+        37,
+        42
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q911"
+      "clue_url": "https://www.wikidata.org/wiki/Q104444"
     }
   ]
 }

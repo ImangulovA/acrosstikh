@@ -3,226 +3,176 @@
   "id": "dyk-34",
   "title": "Знаете ли вы 34",
   "date": null,
-  "fact": "В сцене у фонтана художник своеобразно раскрывает сюжет поиска невесты для сына Авраама.",
-  "key": "сцене у фонтана",
-  "key_src": "bold_link_text",
+  "fact": "Финский красноармеец стал одной из ключевых фигур белорусского авангарда.",
+  "key": "Ахола-Вало",
+  "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Ревекка и Элиезер (картина Мурильо)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B2%D0%B5%D0%BA%D0%BA%D0%B0_%D0%B8_%D0%AD%D0%BB%D0%B8%D0%B5%D0%B7%D0%B5%D1%80_%28%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B0_%D0%9C%D1%83%D1%80%D0%B8%D0%BB%D1%8C%D0%BE%29"
+    "title": "Википедия: Ахола-Вало, Александр Петрович",
+    "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%85%D0%BE%D0%BB%D0%B0-%D0%92%D0%B0%D0%BB%D0%BE%2C_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-05#5%E2%80%948_%D0%BC%D0%B0%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-03#12%E2%80%9415_%D0%BC%D0%B0%D1%80%D1%82%D0%B0",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 34.7,
-    "ui_lab_id": "dyk-31"
+    "subject_pv_monthly": 102.2,
+    "ui_lab_id": "dyk-42",
+    "reorder_src": "day-044"
   },
   "clues": [
     {
-      "clue": "Город в России, столица Республики Коми",
-      "answer": "СЫКТЫВКАР",
-      "display": "Сыктывкар",
+      "clue": "Императорский месяц",
+      "answer": "АВГУСТ",
+      "display": "Август",
       "cells": [
-        23,
-        39,
-        22,
-        48,
         61,
-        1,
-        53,
-        54,
-        34
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q2143"
-    },
-    {
-      "clue": "Мультиспортивная организация в Москве",
-      "answer": "ЦСКА",
-      "display": "ЦСКА",
-      "cells": [
-        3,
-        59,
-        37,
-        68
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q32140"
-    },
-    {
-      "clue": "Часть света, где лежат Франция и Италия",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
-      "cells": [
-        56,
-        57,
-        71,
-        33,
-        49,
-        75
-      ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
-    },
-    {
-      "clue": "Иранский Новый год",
-      "answer": "НАВРУЗ",
-      "display": "Навруз",
-      "cells": [
-        10,
-        35,
-        70,
-        29,
-        7,
-        31
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q483236"
-    },
-    {
-      "clue": "Семейство млекопитающих из отряда однопроходных",
-      "answer": "ЕХИДНА",
-      "display": "Ехидна",
-      "cells": [
-        6,
-        15,
-        51,
-        17,
-        67,
-        14
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q21824"
-    },
-    {
-      "clue": "Чувство большого страха",
-      "answer": "УЖАС",
-      "display": "ужас",
-      "cells": [
-        16,
-        19,
-        72,
-        2
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L172735"
-    },
-    {
-      "clue": "Чувственно постигаемое явление",
-      "answer": "ФЕНОМЕН",
-      "display": "феномен",
-      "cells": [
-        8,
-        58,
-        32,
-        9,
-        74,
-        4,
-        20
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%84%D0%B5%D0%BD%D0%BE%D0%BC%D0%B5%D0%BD"
-    },
-    {
-      "clue": "Древнегреческая эпическая поэма",
-      "answer": "ОДИССЕЯ",
-      "display": "Одиссея",
-      "cells": [
-        50,
-        62,
-        21,
-        65,
-        52,
-        26,
-        64
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q35160"
-    },
-    {
-      "clue": "Девушка или женщина, вступающая в брак",
-      "answer": "НЕВЕСТА",
-      "display": "невеста",
-      "cells": [
-        13,
-        42,
-        24,
-        47,
         36,
-        11,
-        73
+        54,
+        49,
+        4,
+        21
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L132139"
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Восьмой месяц года в юлианском и григорианском календарях",
+      "clue_url": "https://сканворд.рф/dictionary/август"
     },
     {
-      "clue": "Субъект Российской Федерации",
-      "answer": "ТЫВА",
-      "display": "Тыва",
+      "clue": "Профессия",
+      "answer": "ХИРУРГ",
+      "display": "хирург",
       "cells": [
-        60,
-        66,
-        40,
-        69
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q960"
-    },
-    {
-      "clue": "Нечто самодовлеющее, независимое от каких-либо условий, отношений и т. п",
-      "answer": "АБСОЛЮТ",
-      "display": "Абсолют",
-      "cells": [
-        30,
-        28,
-        44,
-        27,
-        63,
-        45,
-        43
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%B1%D1%81%D0%BE%D0%BB%D1%8E%D1%82"
-    },
-    {
-      "clue": "Режущий инструмент",
-      "answer": "НОЖ",
-      "display": "нож",
-      "cells": [
-        55,
-        18,
-        46
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L134803"
-    },
-    {
-      "clue": "Комедийная драма Шона Бейкера 2024 года",
-      "answer": "АНОРА",
-      "display": "Анора",
-      "cells": [
-        12,
-        5,
-        25,
         38,
+        2,
+        15,
+        42,
+        9,
         41
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q123185887"
+      "clue_url": "https://www.wikidata.org/wiki/Q774306"
+    },
+    {
+      "clue": "Приблизительное значение",
+      "answer": "ОЦЕНКА",
+      "display": "оценка",
+      "cells": [
+        53,
+        19,
+        35,
+        12,
+        5,
+        64
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L139727"
+    },
+    {
+      "clue": "Воинское подразделение в Древнем Риме",
+      "answer": "ЛЕГИОН",
+      "display": "легион",
+      "cells": [
+        23,
+        18,
+        60,
+        29,
+        27,
+        3
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q163323"
+    },
+    {
+      "clue": "Американская актриса кино, певица и бывшая модель",
+      "answer": "АМАНДАСЕЙФРИД",
+      "display": "Аманда Сейфрид",
+      "cells": [
+        58,
+        16,
+        56,
+        26,
+        25,
+        10,
+        51,
+        17,
+        7,
+        1,
+        43,
+        6,
+        63
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q189226"
+    },
+    {
+      "clue": "Достигший зрелого возраста",
+      "answer": "ВЗРОСЛЫЙ",
+      "display": "взрослый",
+      "cells": [
+        57,
+        30,
+        48,
+        13,
+        20,
+        32,
+        37,
+        28
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D0%B9"
+    },
+    {
+      "clue": "Второй по площади материк",
+      "answer": "АФРИКА",
+      "display": "Африка",
+      "cells": [
+        14,
+        39,
+        62,
+        40,
+        52,
+        22
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q15"
+    },
+    {
+      "clue": "Французский кинорежиссёр, сценарист, продюсер и писатель",
+      "answer": "ЛЮКБЕССОН",
+      "display": "Люк Бессон",
+      "cells": [
+        46,
+        33,
+        31,
+        44,
+        45,
+        11,
+        50,
+        47,
+        59
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q484779"
+    },
+    {
+      "clue": "22 -- перебор, а 21?",
+      "answer": "ОЧКО",
+      "display": "Очко",
+      "cells": [
+        24,
+        34,
+        8,
+        55
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Ячея сети",
+      "clue_url": "https://sinonim.org/sc/4256/56"
     }
   ]
 }

@@ -3,177 +3,221 @@
   "id": "dyk-108",
   "title": "Знаете ли вы 108",
   "date": null,
-  "fact": "Экс-игрока назначали главного тренера одного клуба четыре раза за четыре года.",
-  "key": "Экс-игрока",
+  "fact": "За руку простолюдинки боролись многие представители высшей английской знати.",
+  "key": "простолюдинки",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Грей, Дэвид (футболист, 1988)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B5%D0%B9%2C_%D0%94%D1%8D%D0%B2%D0%B8%D0%B4_%28%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D0%B8%D1%81%D1%82%2C_1988%29"
+    "title": "Википедия: Чосер, Алиса",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%BE%D1%81%D0%B5%D1%80%2C_%D0%90%D0%BB%D0%B8%D1%81%D0%B0"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-01#13%E2%80%9416_%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2022-03#6%E2%80%949_%D0%BC%D0%B0%D1%80%D1%82%D0%B0",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 46.8,
-    "ui_lab_id": "dyk-107"
+    "subject_pv_monthly": 65.7,
+    "proposal_id": "new-21",
+    "reorder_src": "new-21"
   },
   "clues": [
     {
-      "clue": "Бельгийский футболист",
-      "answer": "ЭДЕНАЗАР",
-      "display": "Эден Азар",
+      "clue": "Император Великой Цин, правивший под девизом \"Сюаньтун\"",
+      "answer": "ПУИ",
+      "display": "Пу И",
       "cells": [
-        1,
-        65,
-        50,
-        13,
-        14,
-        12,
-        54,
-        32
+        7,
+        6,
+        19
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q214204"
+      "clue_url": "https://www.wikidata.org/wiki/Q185152"
     },
     {
-      "clue": "Электронно-музыкальное устройство, предназначенное для такого развлечения",
-      "answer": "КАРАОКЕ",
-      "display": "караоке",
+      "clue": "Крепкий алкогольный напиток, распространённый в Турции",
+      "answer": "РАКЫ",
+      "display": "Ракы",
       "cells": [
-        2,
-        66,
-        61,
-        16,
-        64,
-        8,
-        46
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%B0%D1%80%D0%B0%D0%BE%D0%BA%D0%B5"
-    },
-    {
-      "clue": "Уклейка Alburnus alburnus",
-      "answer": "САЛАГА",
-      "display": "салага",
-      "cells": [
-        3,
-        56,
-        20,
-        9,
-        25,
-        33
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B0%D0%BB%D0%B0%D0%B3%D0%B0"
-    },
-    {
-      "clue": "Российский телесериал",
-      "answer": "ИНТЕРНЫ",
-      "display": "Интерны",
-      "cells": [
-        18,
-        36,
-        27,
-        58,
-        6,
-        30,
+        22,
+        65,
+        60,
         48
       ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1668081"
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%BA%D1%8B"
     },
     {
-      "clue": "Сорт итальянского сыра",
-      "answer": "ГОРГОНДЗОЛА",
-      "display": "Горгондзола",
+      "clue": "Ч. то же, что госбезопасность",
+      "answer": "ОРГАН",
+      "display": "орган",
       "cells": [
-        19,
-        26,
-        51,
-        38,
-        24,
-        23,
-        35,
-        55,
-        37,
-        17,
-        11
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q209044"
-    },
-    {
-      "clue": "Простейший механический механизм",
-      "answer": "РЫЧАГ",
-      "display": "рычаг",
-      "cells": [
-        28,
-        60,
-        45,
-        21,
-        5
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L159415"
-    },
-    {
-      "clue": "Чувство успокоения, освобождения от тревоги, беспокойства и т. п",
-      "answer": "ОБЛЕГЧЕНИЕ",
-      "display": "облегчение",
-      "cells": [
-        39,
-        43,
-        41,
-        29,
-        63,
-        57,
+        9,
+        8,
         31,
+        53,
+        17
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%80%D0%B3%D0%B0%D0%BD"
+    },
+    {
+      "clue": "Признание собственного сознания в качестве единственной и несомненной реальности",
+      "answer": "СОЛИПСИЗМ",
+      "display": "Солипсизм",
+      "cells": [
         10,
+        61,
+        56,
+        46,
+        34,
+        26,
+        25,
+        1,
+        28
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q181020"
+    },
+    {
+      "clue": "Второй по величине город в Израиле",
+      "answer": "ТЕЛЬАВИВ",
+      "display": "Тель-Авив",
+      "cells": [
+        11,
+        44,
+        13,
+        27,
+        40,
+        41,
+        16,
+        47
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q33935"
+    },
+    {
+      "clue": "Столица и самый крупный город Норвегии",
+      "answer": "ОСЛО",
+      "display": "Осло",
+      "cells": [
+        21,
+        59,
+        24,
+        23
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%81%D0%BB%D0%BE"
+    },
+    {
+      "clue": ": сказочный персонаж, дух леса, его хозяин, обычно враждебный человеку",
+      "answer": "ЛЕШИЙ",
+      "display": "Леший",
+      "cells": [
+        45,
+        36,
+        50,
+        67,
+        52
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_prev": "Дух-хозяин леса в мифологии восточных славян",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B5%D1%88%D0%B8%D0%B9"
+    },
+    {
+      "clue": "Автор видео на YouTube",
+      "answer": "ЮТУБЕР",
+      "display": "Ютубер",
+      "cells": [
+        14,
+        39,
         4,
+        20,
+        51,
+        3
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q17125263"
+    },
+    {
+      "clue": "От дом детского творчества",
+      "answer": "ДДТ",
+      "display": "ДДТ",
+      "cells": [
+        37,
+        15,
+        43
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_prev": "От дихлордифенилтрихлорэтан; один из самых экологически опасных инсектицидов",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B4%D1%82"
+    },
+    {
+      "clue": "Лицо, вышедшее или изгнанное из своей социальной категории, общины",
+      "answer": "ИЗГОЙ",
+      "display": "изгой",
+      "cells": [
+        57,
+        63,
+        55,
+        12,
         62
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B1%D0%BB%D0%B5%D0%B3%D1%87%D0%B5%D0%BD%D0%B8%D0%B5"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B3%D0%BE%D0%B9"
     },
     {
-      "clue": "Русская фамилия",
-      "answer": "КУРЧАТОВ",
-      "display": "Курчатов",
+      "clue": "Химический элемент с атомным номером 11",
+      "answer": "НАТРИЙ",
+      "display": "Натрий",
       "cells": [
-        40,
+        64,
+        2,
+        66,
+        35,
         42,
-        49,
-        15,
-        52,
-        47,
-        7,
-        22
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D1%83%D1%80%D1%87%D0%B0%D1%82%D0%BE%D0%B2"
-    },
-    {
-      "clue": "Химический элемент с порядковым номером 7",
-      "answer": "АЗОТ",
-      "display": "Азот",
-      "cells": [
-        44,
-        53,
-        34,
-        59
+        58
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q627"
+      "clue_url": "https://www.wikidata.org/wiki/Q658"
+    },
+    {
+      "clue": "Химический элемент с порядковым номером 54",
+      "answer": "КСЕНОН",
+      "display": "Ксенон",
+      "cells": [
+        5,
+        38,
+        33,
+        29,
+        30,
+        54
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1106"
+    },
+    {
+      "clue": "Название латинской буквы X",
+      "answer": "ИКС",
+      "display": "икс",
+      "cells": [
+        32,
+        18,
+        49
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%BA%D1%81"
     }
   ]
 }

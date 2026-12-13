@@ -3,215 +3,234 @@
   "id": "dyk-15",
   "title": "Знаете ли вы 15",
   "date": null,
-  "fact": "Палеонтологи обнаружили в Китае древнюю птицу с хвостом примерно вдвое длиннее её тела.",
-  "key": "древнюю птицу",
+  "fact": "Полнометражку про антагониста «Губки Боба» слили в сеть более чем за полгода до официального релиза.",
+  "key": "Полнометражку",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Plumadraco",
-    "url": "https://ru.wikipedia.org/wiki/Plumadraco"
+    "title": "Википедия: Шелдон Планктон: Фильм",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D0%BB%D0%B4%D0%BE%D0%BD_%D0%9F%D0%BB%D0%B0%D0%BD%D0%BA%D1%82%D0%BE%D0%BD:_%D0%A4%D0%B8%D0%BB%D1%8C%D0%BC"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-08#6%E2%80%949_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-06#15%E2%80%9418_%D0%B8%D1%8E%D0%BD%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 15.9,
-    "ui_lab_id": "dyk-12"
+    "subject_pv_monthly": 412,
+    "ui_lab_id": "dyk-78",
+    "reorder_src": "day-080"
   },
   "clues": [
     {
-      "clue": "Фамилия",
-      "answer": "ДЕЛО",
-      "display": "дело",
+      "clue": "Вид спорта",
+      "answer": "ПИКЛБОЛ",
+      "display": "Пиклбол",
       "cells": [
-        62,
-        69,
-        3,
-        47
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B5%D0%BB%D0%BE"
-    },
-    {
-      "clue": "Протяжный, громкий и напряжённый крик животного",
-      "answer": "РЕВ",
-      "display": "рёв",
-      "cells": [
-        30,
-        53,
+        1,
+        70,
+        31,
+        49,
+        33,
+        34,
         59
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D1%91%D0%B2"
-    },
-    {
-      "clue": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
-      "answer": "ЕВАНГЕЛИОН",
-      "display": "Евангелион",
-      "cells": [
-        4,
-        23,
-        27,
-        66,
-        11,
-        67,
-        21,
-        25,
-        8,
-        55
-      ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q662"
+      "clue_url": "https://www.wikidata.org/wiki/Q866224"
     },
     {
-      "clue": "Посёлок городского типа на Украине",
-      "answer": "ВОРОНЕЖ",
-      "display": "Воронеж",
+      "clue": "Был вокалистом группы «Black Sabbath»",
+      "answer": "ОЗЗИОСБОРН",
+      "display": "Оззи Осборн",
       "cells": [
-        32,
-        5,
-        50,
-        44,
-        6,
-        61,
-        19
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6"
-    },
-    {
-      "clue": "Химическое соединение",
-      "answer": "НИМЕСУЛИД",
-      "display": "Нимесулид",
-      "cells": [
-        65,
-        12,
-        48,
-        28,
-        45,
-        18,
-        9,
-        64,
-        58
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q20994"
-    },
-    {
-      "clue": "Мужское имя, латинского происхождения, производное от Юлий",
-      "answer": "ЮЛИАН",
-      "display": "Юлиан",
-      "cells": [
-        35,
-        63,
-        20,
-        2,
-        33
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q83693209"
-    },
-    {
-      "clue": "Пятая от Солнца и первая по размеру планета Солнечной системы, газовый гигант",
-      "answer": "ЮПИТЕР",
-      "display": "Юпитер",
-      "cells": [
-        34,
-        36,
-        22,
-        71,
-        70,
-        17
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q319"
-    },
-    {
-      "clue": "Город на Украине",
-      "answer": "ПОЛТАВА",
-      "display": "Полтава",
-      "cells": [
-        49,
-        56,
-        73,
-        26,
-        16,
-        43,
-        74
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%BB%D1%82%D0%B0%D0%B2%D0%B0"
-    },
-    {
-      "clue": "Американский кинорежиссёр, продюсер, мультипликатор и писатель",
-      "answer": "ТИМБЕРТОН",
-      "display": "Тим Бёртон",
-      "cells": [
-        7,
-        38,
-        52,
-        14,
-        68,
-        54,
-        46,
-        60,
-        15
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q56008"
-    },
-    {
-      "clue": "Химический элемент с порядковым номером 53",
-      "answer": "ИОД",
-      "display": "Иод",
-      "cells": [
-        51,
-        13,
-        29
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1103"
-    },
-    {
-      "clue": "Что-либо прекрасное, радующее взор",
-      "answer": "ЦВЕТОК",
-      "display": "цветок",
-      "cells": [
+        75,
+        82,
+        55,
         39,
-        57,
-        72,
+        77,
         37,
-        10,
-        24
+        30,
+        58,
+        9,
+        23
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%BA"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Английский рок-музыкант",
+      "clue_url": "https://sinonim.org/sc/12760/2"
     },
     {
-      "clue": "Удача в достижении какой-либо цели",
-      "answer": "УСПЕХ",
-      "display": "успех",
+      "clue": "Американская певица, автор песен, актриса и активистка",
+      "answer": "ЛЕДИГАГА",
+      "display": "Леди Гага",
       "cells": [
+        3,
+        79,
+        62,
+        32,
+        21,
+        71,
+        76,
+        36
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q19848"
+    },
+    {
+      "clue": "Первый, ранний момент или период существования чего-либо",
+      "answer": "НАЧАЛО",
+      "display": "начало",
+      "cells": [
+        18,
+        17,
+        52,
+        83,
+        38,
+        2
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L131944"
+    },
+    {
+      "clue": "Блюдо, которое во Франции называют русским салатом",
+      "answer": "ОЛИВЬЕ",
+      "display": "Оливье",
+      "cells": [
+        48,
         40,
         41,
-        1,
-        31,
-        42
+        42,
+        73,
+        44
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Закусочный салат в русской кухне",
+      "clue_url": "https://sinonim.org/sc/11858/67"
+    },
+    {
+      "clue": "Американский актёр",
+      "answer": "МЕЛГИБСОН",
+      "display": "Мел Гибсон",
+      "cells": [
+        54,
+        53,
+        72,
+        28,
+        24,
+        47,
+        25,
+        5,
+        74
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q42229"
+    },
+    {
+      "clue": "Родина Сфинкса",
+      "answer": "ЕГИПЕТ",
+      "display": "Египет",
+      "cells": [
+        51,
+        60,
+        68,
+        57,
+        50,
+        8
+      ],
+      "clue_src": "owner",
+      "clue_prev": "Государство в Северной Африке и на Синайском полуострове Азии"
+    },
+    {
+      "clue": "Тип спортивного автомобиля со складной крышей первой трети XX века",
+      "answer": "ТОРПЕДО",
+      "display": "Торпедо",
+      "cells": [
+        45,
+        22,
+        78,
+        14,
+        7,
+        64,
+        65
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D1%81%D0%BF%D0%B5%D1%85"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%BE%D1%80%D0%BF%D0%B5%D0%B4%D0%BE"
+    },
+    {
+      "clue": "Физическая величина",
+      "answer": "РАБОТА",
+      "display": "работа",
+      "cells": [
+        15,
+        56,
+        35,
+        16,
+        26,
+        20
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L154601"
+    },
+    {
+      "clue": "Пространство за чертой игрового поля",
+      "answer": "АУТ",
+      "display": "аут",
+      "cells": [
+        27,
+        13,
+        19
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L88847"
+    },
+    {
+      "clue": "Род цветковых растений",
+      "answer": "ЖАСМИН",
+      "display": "Жасмин",
+      "cells": [
+        11,
+        10,
+        43,
+        6,
+        81,
+        4
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q82014"
+    },
+    {
+      "clue": "Объект в форме обода, круга, с пустым пространством внутри линии круга",
+      "answer": "КОЛЬЦО",
+      "display": "кольцо",
+      "cells": [
+        12,
+        66,
+        80,
+        46,
+        69,
+        61
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BE%D0%BB%D1%8C%D1%86%D0%BE"
+    },
+    {
+      "clue": "Город в России, столица Республики Башкортостан",
+      "answer": "УФА",
+      "display": "Уфа",
+      "cells": [
+        29,
+        67,
+        63
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q911"
     }
   ]
 }

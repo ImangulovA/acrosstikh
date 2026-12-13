@@ -3,204 +3,260 @@
   "id": "dyk-102",
   "title": "Знаете ли вы 102",
   "date": null,
-  "fact": "Бывшая гандболистка стала министром промышленности европейской страны.",
-  "key": "гандболистка",
+  "fact": "Серия скандалов привела к тому, что сборной Португалии по футболу формально руководил юрист без тренерского опыта.",
+  "key": "Серия скандалов",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Фридрихссон, Ханна Катрин",
-    "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85%D1%81%D1%81%D0%BE%D0%BD%2C_%D0%A5%D0%B0%D0%BD%D0%BD%D0%B0_%D0%9A%D0%B0%D1%82%D1%80%D0%B8%D0%BD"
+    "title": "Википедия: Дело Сальтильо",
+    "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BB%D0%BE_%D0%A1%D0%B0%D0%BB%D1%8C%D1%82%D0%B8%D0%BB%D1%8C%D0%BE"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-02#24%E2%80%9427_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-09#5%E2%80%948_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 26,
-    "ui_lab_id": "dyk-101"
+    "subject_pv_monthly": 21.4,
+    "proposal_id": "new-01",
+    "reorder_src": "new-01"
   },
   "clues": [
     {
-      "clue": "Пивной бренд",
-      "answer": "ГИННЕСС",
-      "display": "Гиннесс",
+      "clue": "Американский разработчик серии компьютерных игр Five Nights at Freddy’s",
+      "answer": "СКОТТКОУТОН",
+      "display": "Скотт Коутон",
       "cells": [
+        6,
         7,
-        46,
+        68,
+        78,
+        51,
+        22,
+        32,
         41,
+        96,
+        90,
+        85
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q19827680"
+    },
+    {
+      "clue": "Церковная должность в православной церкви",
+      "answer": "ЕПИСКОП",
+      "display": "епископ",
+      "cells": [
+        84,
+        37,
+        76,
+        1,
+        89,
+        53,
+        94
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L108430"
+    },
+    {
+      "clue": "Город на Украине, центр Ровенской области",
+      "answer": "РОВНО",
+      "display": "Ровно",
+      "cells": [
+        39,
+        35,
+        69,
+        63,
+        13
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_prev": "Точно, как раз",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q156739"
+    },
+    {
+      "clue": "Хорватский футболист и футбольный тренер",
+      "answer": "ИГОРТУДОР",
+      "display": "Игор Тудор",
+      "cells": [
+        46,
         42,
+        48,
+        16,
+        82,
+        55,
+        10,
+        24,
+        87
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q276544"
+    },
+    {
+      "clue": "Фильм Кирка Джонса 2025 года",
+      "answer": "ЯРУГАЮСЬ",
+      "display": "Я ругаюсь",
+      "cells": [
+        5,
+        3,
+        66,
+        91,
+        8,
+        74,
+        88,
+        62
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q135321335"
+    },
+    {
+      "clue": "Десять стадий эманации в Каббале",
+      "answer": "СФИРОТ",
+      "display": "Сфирот",
+      "cells": [
+        77,
+        56,
+        45,
+        75,
+        70,
+        40
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q660267"
+    },
+    {
+      "clue": "Игровые соревнования с использованием компьютерных технологий",
+      "answer": "КИБЕРСПОРТ",
+      "display": "Киберспорт",
+      "cells": [
+        67,
+        72,
+        52,
+        86,
+        58,
+        30,
         47,
+        38,
+        33,
+        23
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q300920"
+    },
+    {
+      "clue": "Город в Казахстане, столица страны до 1998 года",
+      "answer": "АЛМААТА",
+      "display": "Алма-Ата",
+      "cells": [
+        97,
+        54,
+        59,
+        60,
+        11,
+        28,
+        43
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BB%D0%BC%D0%B0-%D0%B0%D1%82%D0%B0"
+    },
+    {
+      "clue": "Библейские персонажи, упоминаемые в Пятикнижии",
+      "answer": "НЕФИЛИМЫ",
+      "display": "Нефилимы",
+      "cells": [
+        9,
         19,
+        49,
+        4,
+        73,
+        17,
+        25,
+        95
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q747737"
+    },
+    {
+      "clue": "Река в Восточной Европе",
+      "answer": "ДНЕПР",
+      "display": "Днепр",
+      "cells": [
+        71,
+        34,
+        80,
+        15,
+        65
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q40855"
+    },
+    {
+      "clue": "Большой плод с красной мякотью",
+      "answer": "АРБУЗ",
+      "display": "арбуз",
+      "cells": [
+        21,
+        83,
+        79,
+        26,
+        81
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L11569"
+    },
+    {
+      "clue": "Узкая полоса света, исходящая от какого-нибудь светящегося предмета",
+      "answer": "ЛУЧ",
+      "display": "луч",
+      "cells": [
+        20,
+        50,
+        27
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D1%83%D1%87"
+    },
+    {
+      "clue": "Химический элемент с порядковым номером 50",
+      "answer": "ОЛОВО",
+      "display": "Олово",
+      "cells": [
+        29,
+        61,
+        64,
+        18,
+        93
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q1096"
+    },
+    {
+      "clue": "Командная спортивная игра",
+      "answer": "ВОЛЕЙБОЛ",
+      "display": "Волейбол",
+      "cells": [
+        14,
+        57,
+        12,
+        2,
+        36,
+        31,
+        92,
         44
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q194297"
-    },
-    {
-      "clue": "Крепкий алкогольный напиток, приготовленный с использованием полыни или мяты",
-      "answer": "АБСЕНТ",
-      "display": "Абсент",
-      "cells": [
-        61,
-        1,
-        28,
-        52,
-        62,
-        45
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q170210"
-    },
-    {
-      "clue": "Американский актёр",
-      "answer": "НОАШНАПП",
-      "display": "Ноа Шнапп",
-      "cells": [
-        9,
-        35,
-        23,
-        4,
-        26,
-        8,
-        51,
-        33
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q26926633"
-    },
-    {
-      "clue": "Специалист, занимающийся медициной",
-      "answer": "ДОКТОР",
-      "display": "доктор",
-      "cells": [
-        10,
-        43,
-        55,
-        20,
-        12,
-        30
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q39631"
-    },
-    {
-      "clue": "Богатый скотовод или землевладелец в Средней Азии",
-      "answer": "БАЙ",
-      "display": "бай",
-      "cells": [
-        11,
-        18,
-        53
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D0%B0%D0%B9"
-    },
-    {
-      "clue": "Результат такого действия; расстояние от кого-либо, чего-либо",
-      "answer": "ОТРЫВ",
-      "display": "отрыв",
-      "cells": [
-        31,
-        16,
-        49,
-        63,
-        48
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D1%80%D1%8B%D0%B2"
-    },
-    {
-      "clue": "Дух-хозяин леса в мифологии восточных славян",
-      "answer": "ЛЕШИЙ",
-      "display": "Леший",
-      "cells": [
-        13,
-        40,
-        38,
-        27,
-        57
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q1056876"
-    },
-    {
-      "clue": "Монотеистическая авраамическая религия",
-      "answer": "ИСЛАМ",
-      "display": "Ислам",
-      "cells": [
-        25,
-        15,
-        39,
-        5,
-        32
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q432"
-    },
-    {
-      "clue": "Информационное содержание, совокупность значений чего-либо, постигаемых разумом",
-      "answer": "СМЫСЛ",
-      "display": "смысл",
-      "cells": [
-        58,
-        24,
-        37,
-        54,
-        22
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BC%D1%8B%D1%81%D0%BB"
-    },
-    {
-      "clue": "Античный город",
-      "answer": "ТРОЯ",
-      "display": "Троя",
-      "cells": [
-        59,
-        34,
-        50,
-        6
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q22647"
-    },
-    {
-      "clue": "Полуостров в бассейне Чёрного и Азовского морей",
-      "answer": "КРЫМ",
-      "display": "Крым",
-      "cells": [
-        17,
-        60,
-        2,
-        36
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q7835"
-    },
-    {
-      "clue": "Российский интернет-сервис объявлений",
-      "answer": "АВИТО",
-      "display": "Авито",
-      "cells": [
-        21,
-        3,
-        14,
-        29,
-        56
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4034642"
+      "clue_url": "https://www.wikidata.org/wiki/Q1734"
     }
   ]
 }

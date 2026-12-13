@@ -3,230 +3,208 @@
   "id": "dyk-25",
   "title": "Знаете ли вы 25",
   "date": null,
-  "fact": "Художник стал вице-президентом после того, как продал имение родителей, где занимался греблей.",
-  "key": "Имение Кайботт",
-  "key_src": "article_title",
+  "fact": "Песня Джона Леннона сделала детский приют достопримечательностью Ливерпуля.",
+  "key": "детский приют",
+  "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Имение Кайботт",
-    "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9A%D0%B0%D0%B9%D0%B1%D0%BE%D1%82%D1%82"
+    "title": "Википедия: Земляничная поляна (Ливерпуль)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%BB%D1%8F%D0%BD%D0%B8%D1%87%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE%D0%BB%D1%8F%D0%BD%D0%B0_%28%D0%9B%D0%B8%D0%B2%D0%B5%D1%80%D0%BF%D1%83%D0%BB%D1%8C%29"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-06#13%E2%80%9416_%D0%B8%D1%8E%D0%BD%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-06#31_%D0%BC%D0%B0%D1%8F_%E2%80%94_3_%D0%B8%D1%8E%D0%BD%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 23.1,
-    "ui_lab_id": "dyk-22"
+    "subject_pv_monthly": 93.1,
+    "ui_lab_id": "dyk-82",
+    "reorder_src": "day-084"
   },
   "clues": [
     {
-      "clue": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
-      "answer": "ИЗВНЕ",
-      "display": "Извне",
+      "clue": "Американский актёр, режиссёр, музыкант, сценарист и продюсер",
+      "answer": "ДЖОННИДЕПП",
+      "display": "Джонни Депп",
       "cells": [
-        50,
-        64,
+        25,
+        7,
+        8,
+        9,
         13,
+        44,
+        19,
+        62,
+        32,
+        64
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q37175"
+    },
+    {
+      "clue": "Шенген -- это где?",
+      "answer": "ЕВРОПА",
+      "display": "Европа",
+      "cells": [
+        12,
+        61,
+        43,
+        41,
+        42,
+        17
+      ],
+      "clue_src": "owner",
+      "clue_prev": "Часть света, где лежат Франция и Италия"
+    },
+    {
+      "clue": "Перемещать свои воды в каком-либо направлении",
+      "answer": "ТЕЧЬ",
+      "display": "течь",
+      "cells": [
         49,
+        50,
+        47,
         57
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B7%D0%B2%D0%BD%D0%B5"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%B5%D1%87%D1%8C"
     },
     {
-      "clue": "Путевая мера для измерения расстояния",
-      "answer": "МИЛЯ",
-      "display": "Миля",
+      "clue": "Ячейка под экипировку у персонажа; место для установки камня в экипировке",
+      "answer": "СЛОТ",
+      "display": "Слот",
       "cells": [
-        47,
-        14,
-        77,
-        72
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D0%B8%D0%BB%D1%8F"
-    },
-    {
-      "clue": "Государство в Северной Африке и на Синайском полуострове Азии",
-      "answer": "ЕГИПЕТ",
-      "display": "Египет",
-      "cells": [
-        48,
-        61,
-        67,
-        40,
-        63,
-        33
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q79"
-    },
-    {
-      "clue": "Государство в Южной Азии",
-      "answer": "НЕПАЛ",
-      "display": "Непал",
-      "cells": [
-        6,
-        23,
-        17,
-        38,
-        45
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q837"
-    },
-    {
-      "clue": "Представитель коренного населения Америки",
-      "answer": "ИНДЕЕЦ",
-      "display": "индеец",
-      "cells": [
-        46,
-        24,
-        22,
-        59,
-        78,
-        15
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%BD%D0%B4%D0%B5%D0%B5%D1%86"
-    },
-    {
-      "clue": "Российский певец, рэпер, автор песен и актёр",
-      "answer": "ЕГОРКРИД",
-      "display": "Егор Крид",
-      "cells": [
-        19,
-        73,
-        26,
-        74,
         39,
-        41,
-        21,
-        62
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q20483301"
-    },
-    {
-      "clue": "Амфитеатр в Риме, Италия",
-      "answer": "КОЛИЗЕЙ",
-      "display": "Колизей",
-      "cells": [
-        8,
-        42,
-        70,
-        7,
-        20,
-        32,
-        79
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q10285"
-    },
-    {
-      "clue": "Указание местожительства или местонахождения кого-либо, чего-либо",
-      "answer": "АДРЕС",
-      "display": "адрес",
-      "cells": [
         11,
-        3,
-        52,
-        16,
-        71
+        54,
+        56
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BB%D0%BE%D1%82"
+    },
+    {
+      "clue": "Группа объектов с общими характеристиками",
+      "answer": "КЛАСС",
+      "display": "класс",
+      "cells": [
+        29,
+        59,
+        22,
+        55,
+        28
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1414171"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L117139"
+    },
+    {
+      "clue": "В какой стране говорят на фарси?",
+      "answer": "ИРАН",
+      "display": "Иран",
+      "cells": [
+        30,
+        33,
+        24,
+        53
+      ],
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Государство в Юго-Западной Азии",
+      "clue_url": "https://сканворд.рф/dictionary/иран"
     },
     {
       "clue": "Национальный парк США",
       "answer": "ЙЕЛЛОУСТОН",
       "display": "Йеллоустон",
       "cells": [
-        60,
-        75,
         31,
-        12,
-        4,
-        2,
-        30,
-        25,
-        29,
-        66
+        20,
+        23,
+        51,
+        38,
+        65,
+        3,
+        36,
+        15,
+        4
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q351"
     },
     {
-      "clue": "Линия сгиба на картоне или обложечной бумаге",
-      "answer": "БИГ",
-      "display": "биг",
+      "clue": "Бразильский футболист",
+      "answer": "ПЕЛЕ",
+      "display": "Пеле",
       "cells": [
-        76,
-        55,
-        35
+        1,
+        2,
+        21,
+        26
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D0%B8%D0%B3"
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q12897"
     },
     {
-      "clue": "Город в России, областной центр в Западной Сибири",
-      "answer": "ОМСК",
-      "display": "Омск",
+      "clue": "Несколько объектов, расположенных в линию или следующих один за другим",
+      "answer": "РЯД",
+      "display": "ряд",
       "cells": [
-        36,
-        27,
-        9,
+        63,
+        5,
         37
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BC%D1%81%D0%BA"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D1%8F%D0%B4"
     },
     {
-      "clue": "Архитектурный ансамбль в Агре, Индия",
-      "answer": "ТАДЖМАХАЛ",
-      "display": "Тадж-Махал",
+      "clue": "Островное государство в Северной Европе",
+      "answer": "ИСЛАНДИЯ",
+      "display": "Исландия",
       "cells": [
-        10,
-        44,
-        54,
-        5,
-        68,
-        65,
-        1,
-        69,
-        58
+        34,
+        18,
+        66,
+        48,
+        14,
+        6,
+        60,
+        67
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q9141"
+      "clue_url": "https://www.wikidata.org/wiki/Q189"
     },
     {
-      "clue": "Тип спортивного автомобиля со складной крышей первой трети XX века",
-      "answer": "ТОРПЕДО",
-      "display": "Торпедо",
+      "clue": "Штат на западе США",
+      "answer": "ЮТА",
+      "display": "Юта",
       "cells": [
-        56,
-        34,
-        18,
-        28,
-        51,
-        43,
-        53
+        35,
+        40,
+        10
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%BE%D1%80%D0%BF%D0%B5%D0%B4%D0%BE"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%8E%D1%82%D0%B0"
+    },
+    {
+      "clue": "Город в России",
+      "answer": "ТЮМЕНЬ",
+      "display": "Тюмень",
+      "cells": [
+        27,
+        58,
+        45,
+        46,
+        16,
+        52
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D1%8E%D0%BC%D0%B5%D0%BD%D1%8C"
     }
   ]
 }

@@ -3,238 +3,214 @@
   "id": "dyk-33",
   "title": "Знаете ли вы 33",
   "date": null,
-  "fact": "Американские морские пехотинцы предлагали наградить «Пурпурным сердцем» утку-алкоголика.",
-  "key": "утку-алкоголика",
+  "fact": "Современная версия утраченного изображения обезьяны на Старом мосту — популярная тантамареска.",
+  "key": "Старом мосту",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Сержант Сиваш",
-    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D1%82_%D0%A1%D0%B8%D0%B2%D0%B0%D1%88"
+    "title": "Википедия: Старый мост (Гейдельберг)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_%28%D0%93%D0%B5%D0%B9%D0%B4%D0%B5%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D0%B3%29"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-05#8%E2%80%9411_%D0%BC%D0%B0%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2024-07#14%E2%80%9417_%D0%B8%D1%8E%D0%BB%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 154,
-    "ui_lab_id": "dyk-30"
+    "subject_pv_monthly": 78.3,
+    "proposal_id": "new-08",
+    "reorder_src": "new-08"
   },
   "clues": [
     {
-      "clue": "Химический элемент с порядковым номером 6",
-      "answer": "УГЛЕРОД",
-      "display": "Углерод",
+      "clue": "Субъект Российской Федерации",
+      "answer": "СЕВЕРНАЯОСЕТИЯ",
+      "display": "Северная Осетия",
       "cells": [
-        67,
-        41,
-        37,
-        3,
         15,
+        23,
+        12,
+        36,
+        67,
+        73,
+        72,
+        45,
+        31,
+        50,
+        7,
         71,
-        44
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q623"
-    },
-    {
-      "clue": "Председатель совета директоров Apple",
-      "answer": "ТИМКУК",
-      "display": "Тим Кук",
-      "cells": [
-        65,
         38,
-        63,
-        66,
-        64,
-        70
+        66
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q265852"
+      "clue_url": "https://www.wikidata.org/wiki/Q5237"
     },
     {
-      "clue": "Когда или где что-нибудь кончается",
-      "answer": "КОНЕЦ",
-      "display": "конец",
+      "clue": "Суперзлодей из комиксов Marvel",
+      "answer": "ТАНОС",
+      "display": "Танос",
+      "cells": [
+        51,
+        82,
+        48,
+        54,
+        80
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q2276627"
+    },
+    {
+      "clue": "Государство в Южной Европе",
+      "answer": "АЛБАНИЯ",
+      "display": "Албания",
+      "cells": [
+        21,
+        65,
+        41,
+        69,
+        25,
+        16,
+        17
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q222"
+    },
+    {
+      "clue": "Создание себе подобных особей",
+      "answer": "РАЗМНОЖЕНИЕ",
+      "display": "Размножение",
+      "cells": [
+        4,
+        10,
+        43,
+        55,
+        68,
+        2,
+        35,
+        79,
+        8,
+        29,
+        5
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q11990"
+    },
+    {
+      "clue": "Аллотропная модификация химического элемента-кислорода",
+      "answer": "ОЗОН",
+      "display": "Озон",
+      "cells": [
+        57,
+        30,
+        26,
+        24
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q36933"
+    },
+    {
+      "clue": "Американский писатель, журналист и общественный деятель",
+      "answer": "МАРКТВЕН",
+      "display": "Марк Твен",
       "cells": [
         6,
-        23,
-        8,
-        21,
-        27
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L119087"
-    },
-    {
-      "clue": "Удача в достижении какой-либо цели",
-      "answer": "УСПЕХ",
-      "display": "успех",
-      "cells": [
-        52,
-        16,
-        20,
-        62,
-        22
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D1%81%D0%BF%D0%B5%D1%85"
-    },
-    {
-      "clue": "Российский электронный хип-хоп-дуэт",
-      "answer": "АИГЕЛ",
-      "display": "Аигел",
-      "cells": [
-        40,
-        5,
-        72,
-        12,
-        69
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q48948631"
-    },
-    {
-      "clue": "Инфекционное заболевание",
-      "answer": "ЛЕПРА",
-      "display": "Лепра",
-      "cells": [
+        34,
         33,
-        31,
-        51,
-        50,
-        77
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q36956"
-    },
-    {
-      "clue": "Полуостров в бассейне Чёрного и Азовского морей",
-      "answer": "КРЫМ",
-      "display": "Крым",
-      "cells": [
-        17,
-        53,
-        28,
-        13
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q7835"
-    },
-    {
-      "clue": "Город в России, областной центр в Западной Сибири",
-      "answer": "ОМСК",
-      "display": "Омск",
-      "cells": [
-        73,
-        2,
-        9,
-        10
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BC%D1%81%D0%BA"
-    },
-    {
-      "clue": "Объединение людей в социальных сетях",
-      "answer": "ГРУППА",
-      "display": "группа",
-      "cells": [
-        35,
+        81,
+        19,
+        3,
         42,
-        49,
-        48,
-        29,
-        1
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L102992"
-    },
-    {
-      "clue": "Лингвистическое понятие",
-      "answer": "ОТРИЦАНИЕ",
-      "display": "отрицание",
-      "cells": [
-        14,
-        46,
-        30,
-        25,
-        61,
-        68,
-        39,
-        45,
-        19
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L139251"
-    },
-    {
-      "clue": "Женское имя",
-      "answer": "ЛИНДА",
-      "display": "Линда",
-      "cells": [
-        74,
-        75,
-        26,
-        60,
-        7
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B8%D0%BD%D0%B4%D0%B0"
-    },
-    {
-      "clue": "Государство в Юго-Западной Азии",
-      "answer": "ИРАН",
-      "display": "Иран",
-      "cells": [
-        11,
-        59,
-        36,
-        54
+        37
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q794"
+      "clue_url": "https://www.wikidata.org/wiki/Q7245"
     },
     {
-      "clue": "Этноцентрированная постапокалиптическая антиутопия Т. Н. Толстой",
-      "answer": "КЫСЬ",
-      "display": "Кысь",
+      "clue": "Государство в Юго-Восточной Азии",
+      "answer": "МЬЯНМА",
+      "display": "Мьянма",
       "cells": [
         76,
-        55,
-        57,
-        47
+        44,
+        39,
+        46,
+        56,
+        75
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4250991"
+      "clue_url": "https://www.wikidata.org/wiki/Q836"
     },
     {
-      "clue": "В древнегреческой мифологии богиня охоты, плодородия и женского целомудрия",
-      "answer": "АРТЕМИДА",
-      "display": "Артемида",
+      "clue": "Некоторый класс отображений в математике",
+      "answer": "ОПЕРАТОР",
+      "display": "оператор",
       "cells": [
-        43,
-        4,
-        24,
-        58,
-        56,
-        18,
-        32,
-        34
+        40,
+        63,
+        13,
+        53,
+        52,
+        74,
+        28,
+        14
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q39503"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L137537"
+    },
+    {
+      "clue": "Ч. муж и жена",
+      "answer": "СУПРУГ",
+      "display": "супруг",
+      "cells": [
+        1,
+        64,
+        61,
+        20,
+        18,
+        27
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D1%83%D0%BF%D1%80%D1%83%D0%B3"
+    },
+    {
+      "clue": "Группа из 1000 объектов",
+      "answer": "ТЫСЯЧА",
+      "display": "тысяча",
+      "cells": [
+        59,
+        47,
+        58,
+        11,
+        22,
+        77
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L172201"
+    },
+    {
+      "clue": "Комната, где актёры готовятся к выходу на сцену",
+      "answer": "УБОРНАЯ",
+      "display": "уборная",
+      "cells": [
+        60,
+        32,
+        62,
+        78,
+        9,
+        49,
+        70
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B1%D0%BE%D1%80%D0%BD%D0%B0%D1%8F"
     }
   ]
 }

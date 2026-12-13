@@ -3,218 +3,244 @@
   "id": "dyk-35",
   "title": "Знаете ли вы 35",
   "date": null,
-  "fact": "Башня, стена дворца и «маслобойка» — практически всё, что осталось от чешского замка.",
-  "key": "чешского замка",
-  "key_src": "bold_link_text",
+  "fact": "Греческие богини соперничали из-за яблока раздора, каталонские архитекторы — в квартале раздора.",
+  "key": "Квартал раздора",
+  "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Костомлаты (замок)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%82%D0%BE%D0%BC%D0%BB%D0%B0%D1%82%D1%8B_%28%D0%B7%D0%B0%D0%BC%D0%BE%D0%BA%29"
+    "title": "Википедия: Квартал раздора",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB_%D1%80%D0%B0%D0%B7%D0%B4%D0%BE%D1%80%D0%B0"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-05#2%E2%80%945_%D0%BC%D0%B0%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-08#6%E2%80%949_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 13.3,
-    "ui_lab_id": "dyk-32"
+    "subject_pv_monthly": 108.5,
+    "ui_lab_id": "dyk-11",
+    "reorder_src": "day-014"
   },
   "clues": [
     {
-      "clue": "Отдельный элемент целого",
-      "answer": "ЧАСТЬ",
-      "display": "часть",
+      "clue": "Совокупность проявлений болезни",
+      "answer": "КЛИНИКА",
+      "display": "Клиника",
       "cells": [
-        42,
-        19,
-        46,
-        54,
-        52
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L178739"
-    },
-    {
-      "clue": "Часть света, где лежат Франция и Италия",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
-      "cells": [
-        56,
-        39,
-        14,
-        44,
-        28,
-        16
-      ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
-    },
-    {
-      "clue": "Постоянный состав сотрудников организации, предприятия и т. п",
-      "answer": "ШТАТ",
-      "display": "штат",
-      "cells": [
-        3,
-        32,
-        64,
-        43
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D1%88%D1%82%D0%B0%D1%82"
-    },
-    {
-      "clue": "Город в Краснодарском крае России",
-      "answer": "СОЧИ",
-      "display": "Сочи",
-      "cells": [
-        36,
-        60,
-        55,
-        33
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q39420"
-    },
-    {
-      "clue": "Точная копия какого-либо объекта, продукта и т. п",
-      "answer": "КЛОН",
-      "display": "Клон",
-      "cells": [
-        26,
-        21,
+        67,
+        33,
         13,
-        9
+        21,
+        15,
+        52,
+        69
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BB%D0%BE%D0%BD"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B0"
     },
     {
-      "clue": "Древнегреческая эпическая поэма",
-      "answer": "ОДИССЕЯ",
-      "display": "Одиссея",
+      "clue": "Время суток",
+      "answer": "ВЕЧЕР",
+      "display": "вечер",
       "cells": [
-        24,
-        11,
-        17,
-        6,
-        40,
-        41,
-        5
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q35160"
-    },
-    {
-      "clue": "Самостоятельная вокальная партия в музыкальном произведении",
-      "answer": "ГОЛОС",
-      "display": "голос",
-      "cells": [
-        61,
-        53,
-        49,
-        45,
+        68,
+        74,
+        23,
+        5,
         20
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B3%D0%BE%D0%BB%D0%BE%D1%81"
-    },
-    {
-      "clue": "Родитель мужского рода",
-      "answer": "ОТЕЦ",
-      "display": "отец",
-      "cells": [
-        50,
-        7,
-        8,
-        15
-      ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L57779"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L95517"
     },
     {
-      "clue": "Пятно света",
-      "answer": "ЗАЙЧИК",
-      "display": "Зайчик",
+      "clue": "Сайт бесплатных объявлений",
+      "answer": "АВИТО",
+      "display": "Авито",
       "cells": [
-        63,
-        30,
-        25,
-        34,
         38,
-        37
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B9%D1%87%D0%B8%D0%BA"
-    },
-    {
-      "clue": "Крепкий алкогольный напиток, приготовленный с использованием полыни или мяты",
-      "answer": "АБСЕНТ",
-      "display": "Абсент",
-      "cells": [
-        10,
-        1,
-        58,
-        35,
-        4,
-        47
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q170210"
-    },
-    {
-      "clue": "Правительство Советского Союза или Российской Федерации",
-      "answer": "МОСКВА",
-      "display": "Москва",
-      "cells": [
-        65,
-        62,
-        51,
         66,
-        12,
-        67
+        8,
+        59,
+        63
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D0%BE%D1%81%D0%BA%D0%B2%D0%B0"
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Российский интернет-сервис объявлений",
+      "clue_url": "https://sinonim.org/sc/139091/1"
     },
     {
-      "clue": "Домашнее животное",
-      "answer": "КОШКА",
-      "display": "Кошка",
+      "clue": "Система обнаружения",
+      "answer": "РАДАР",
+      "display": "Радар",
       "cells": [
-        59,
-        22,
-        57,
-        31,
+        56,
+        45,
+        78,
+        76,
         2
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q146"
+      "clue_url": "https://www.wikidata.org/wiki/Q47528"
     },
     {
-      "clue": "Смолистое ароматическое вещество",
-      "answer": "АМБРА",
-      "display": "Амбра",
+      "clue": "Класс электронных устройств",
+      "answer": "ТРИГГЕР",
+      "display": "Триггер",
+      "cells": [
+        71,
+        42,
+        27,
+        1,
+        12,
+        3,
+        64
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q183406"
+    },
+    {
+      "clue": "Монополист в воздухе",
+      "answer": "АЗОТ",
+      "display": "Азот",
+      "cells": [
+        81,
+        28,
+        17,
+        62
+      ],
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Химический элемент с порядковым номером 7",
+      "clue_url": "https://сканворд.рф/dictionary/азот"
+    },
+    {
+      "clue": "Российский криминальный сериал 2024 года",
+      "answer": "ЛИХИЕ",
+      "display": "Лихие",
       "cells": [
         48,
+        26,
+        57,
+        53,
+        19
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q123956512"
+    },
+    {
+      "clue": "Крепкий алкогольный напиток, распространённый в Турции",
+      "answer": "РАКЫ",
+      "display": "Ракы",
+      "cells": [
+        75,
+        47,
+        44,
+        65
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%BA%D1%8B"
+    },
+    {
+      "clue": "Женское имя",
+      "answer": "АЛИСА",
+      "display": "Алиса",
+      "cells": [
+        55,
+        73,
+        22,
+        51,
+        36
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BB%D0%B8%D1%81%D0%B0"
+    },
+    {
+      "clue": "Указание воздержаться от действия",
+      "answer": "ЗАПРЕТ",
+      "display": "запрет",
+      "cells": [
+        39,
+        24,
         18,
-        23,
-        29,
-        27
+        37,
+        54,
+        46
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L85948"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L110286"
+    },
+    {
+      "clue": "Ребёнок женского пола",
+      "answer": "ДОЧКА",
+      "display": "дочка",
+      "cells": [
+        40,
+        41,
+        4,
+        61,
+        30
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L107503"
+    },
+    {
+      "clue": "Британский вокалист, один из основателей и участник «золотого состава» группы Black Sabbath",
+      "answer": "ОЗЗИОСБОРН",
+      "display": "Оззи Осборн",
+      "cells": [
+        11,
+        29,
+        77,
+        58,
+        34,
+        6,
+        32,
+        49,
+        80,
+        50
+      ],
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Английский рок-музыкант",
+      "clue_url": "https://сканворд.рф/dictionary/осборн"
+    },
+    {
+      "clue": "Мальчик или девочка в раннем возрасте",
+      "answer": "РЕБЕНОК",
+      "display": "ребёнок",
+      "cells": [
+        70,
+        60,
+        10,
+        9,
+        14,
+        79,
+        7
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1117215"
+    },
+    {
+      "clue": "Штат США, расположенный на северо-западной оконечности Северной Америки",
+      "answer": "АЛЯСКА",
+      "display": "Аляска",
+      "cells": [
+        72,
+        25,
+        31,
+        16,
+        35,
+        43
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_prev": "Штат США",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BB%D1%8F%D1%81%D0%BA%D0%B0"
     }
   ]
 }

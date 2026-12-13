@@ -3,246 +3,235 @@
   "id": "dyk-43",
   "title": "Знаете ли вы 43",
   "date": null,
-  "fact": "Лучший легионер нидерландского хоккея, став тренером, выиграл Лигу чемпионов со швейцарским клубом.",
-  "key": "Лучший легионер",
-  "key_src": "bold_link_text",
+  "fact": "Рукоприкладчик — не только тот, кто распускает руки, но и тот, кто расписывается за других.",
+  "key": "Рукоприкладчик",
+  "key_src": "article_title",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Симпсон, Шон",
-    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%BF%D1%81%D0%BE%D0%BD%2C_%D0%A8%D0%BE%D0%BD"
+    "title": "Википедия: Рукоприкладчик",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D1%87%D0%B8%D0%BA"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-03#21%E2%80%9424_%D0%BC%D0%B0%D1%80%D1%82%D0%B0",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-05#20%E2%80%9423_%D0%BC%D0%B0%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 90.5,
-    "ui_lab_id": "dyk-41"
+    "subject_pv_monthly": 172,
+    "ui_lab_id": "dyk-27",
+    "reorder_src": "day-030"
   },
   "clues": [
     {
-      "clue": "Государство на Ближнем Востоке",
-      "answer": "ЛИВАН",
-      "display": "Ливан",
+      "clue": "Химический элемент с атомным номером 80",
+      "answer": "РТУТЬ",
+      "display": "Ртуть",
       "cells": [
-        53,
-        78,
-        38,
-        52,
-        42
+        68,
+        17,
+        2,
+        23,
+        20
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q822"
+      "clue_url": "https://www.wikidata.org/wiki/Q925"
     },
     {
-      "clue": "Химический элемент с порядковым номером 6",
-      "answer": "УГЛЕРОД",
-      "display": "Углерод",
-      "cells": [
-        82,
-        9,
-        20,
-        18,
-        14,
-        65,
-        17
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q623"
-    },
-    {
-      "clue": "Жаргонный синоним слов «парень», «юноша», «мужчина» в молодёжном сленге",
-      "answer": "ЧУВАК",
-      "display": "чувак",
-      "cells": [
-        58,
-        57,
-        66,
-        37,
-        77
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q117560305"
-    },
-    {
-      "clue": "Головной убор, плотно облегающий голову и закрывающий уши",
-      "answer": "ШЛЕМ",
-      "display": "шлем",
+      "clue": "Выделенная по времени часть учебного процесса",
+      "answer": "УРОК",
+      "display": "урок",
       "cells": [
         69,
-        7,
-        13,
-        85
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4525403"
-    },
-    {
-      "clue": "Участник игры",
-      "answer": "ИГРОК",
-      "display": "игрок",
-      "cells": [
-        62,
-        50,
-        75,
-        45,
-        25
+        39,
+        51,
+        35
       ],
       "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L111775"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L173481"
     },
     {
-      "clue": "Государство в Юго-Западной Азии",
-      "answer": "ЙЕМЕН",
-      "display": "Йемен",
+      "clue": "Непарный половой орган у самок млекопитающих",
+      "answer": "КЛИТОР",
+      "display": "Клитор",
       "cells": [
-        72,
-        43,
-        46,
+        14,
+        19,
         71,
-        15
+        50,
+        47,
+        29
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q805"
+      "clue_url": "https://www.wikidata.org/wiki/Q873072"
     },
     {
-      "clue": "Карликовое государство в Западной Европе",
-      "answer": "ЛИХТЕНШТЕЙН",
-      "display": "Лихтенштейн",
+      "clue": "Мужское имя древнегерманского происхождения",
+      "answer": "ОСКАР",
+      "display": "Оскар",
+      "cells": [
+        4,
+        34,
+        41,
+        30,
+        6
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%81%D0%BA%D0%B0%D1%80"
+    },
+    {
+      "clue": "Стиль американской графики середины XX века",
+      "answer": "ПИНАП",
+      "display": "Пинап",
+      "cells": [
+        32,
+        45,
+        15,
+        60,
+        5
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q151092"
+    },
+    {
+      "clue": "Восточнославянский народ, самый многочисленный в России и Европе",
+      "answer": "РУССКИЕ",
+      "display": "Русские",
       "cells": [
         1,
-        55,
-        29,
-        36,
-        59,
-        22,
-        4,
-        39,
         33,
-        6,
-        12
+        31,
+        63,
+        21,
+        42,
+        37
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q347"
+      "clue_url": "https://www.wikidata.org/wiki/Q49542"
     },
     {
-      "clue": "Часть света, где лежат Франция и Италия",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
+      "clue": "Разновидности атомов химического элемента",
+      "answer": "ИЗОТОПЫ",
+      "display": "Изотопы",
+      "cells": [
+        7,
+        65,
+        28,
+        27,
+        44,
+        55,
+        58
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q25276"
+    },
+    {
+      "clue": "Млекопитающее семейства дельфинов",
+      "answer": "КОСАТКА",
+      "display": "Косатка",
       "cells": [
         8,
+        22,
+        57,
+        36,
+        48,
+        3,
+        53
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L120086"
+    },
+    {
+      "clue": "Воинское подразделение в Древней Греции, содержавшее от 100 до 1000 человек",
+      "answer": "ЛОХ",
+      "display": "Лох",
+      "cells": [
+        9,
+        18,
+        72
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L184008"
+    },
+    {
+      "clue": "Клоун из сказки Юрия Олеши «Три толстяка»",
+      "answer": "АВГУСТ",
+      "display": "Август",
+      "cells": [
+        10,
+        59,
         70,
-        19,
-        84,
-        61,
-        21
-      ],
-      "clue_src": "manual",
-      "clue_license": "own (Amal)",
-      "clue_url": null
-    },
-    {
-      "clue": "Блюдо стран Европы",
-      "answer": "ГОЛУБЦЫ",
-      "display": "Голубцы",
-      "cells": [
-        56,
-        63,
-        81,
-        2,
-        83,
-        73,
-        48
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q6499669"
-    },
-    {
-      "clue": "Монотеистическая авраамическая религия",
-      "answer": "ИСЛАМ",
-      "display": "Ислам",
-      "cells": [
-        5,
-        24,
+        40,
         54,
-        74,
-        60
+        25
+      ],
+      "clue_src": "crossword:сканворд.рф",
+      "clue_prev": "Восьмой месяц года в юлианском и григорианском календарях",
+      "clue_url": "https://сканворд.рф/dictionary/август"
+    },
+    {
+      "clue": "Одно из названий личинок и куколок пчёл; расплод",
+      "answer": "ДЕТКА",
+      "display": "детка",
+      "cells": [
+        11,
+        61,
+        46,
+        49,
+        66
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B5%D1%82%D0%BA%D0%B0"
+    },
+    {
+      "clue": "Класс мифологических персонажей",
+      "answer": "ЧЕРТ",
+      "display": "чёрт",
+      "cells": [
+        12,
+        16,
+        52,
+        62
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q432"
+      "clue_url": "https://www.wikidata.org/wiki/Q2497303"
     },
     {
-      "clue": "Город в России, областной центр в Западной Сибири",
-      "answer": "ОМСК",
-      "display": "Омск",
+      "clue": "Собирательное название богатых стран Южной Азии",
+      "answer": "ИНДИЯ",
+      "display": "Индия",
+      "cells": [
+        13,
+        43,
+        67,
+        56,
+        64
+      ],
+      "clue_src": "ruwiktionary",
+      "clue_prev": "Страна в Южной Азии",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%BD%D0%B4%D0%B8%D1%8F"
+    },
+    {
+      "clue": "Самец кошки",
+      "answer": "КОТ",
+      "display": "кот",
       "cells": [
         26,
-        79,
-        67,
-        31
+        24,
+        38
       ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BC%D1%81%D0%BA"
-    },
-    {
-      "clue": "Тот, кто недавно поступил куда-либо, поселился где-либо и т. п",
-      "answer": "НОВИЧОК",
-      "display": "новичок",
-      "cells": [
-        64,
-        11,
-        47,
-        49,
-        3,
-        28,
-        32
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BE%D0%BA"
-    },
-    {
-      "clue": "Российский певец, рэпер, автор песен и актёр",
-      "answer": "ЕГОРКРИД",
-      "display": "Егор Крид",
-      "cells": [
-        41,
-        27,
-        68,
-        40,
-        80,
-        51,
-        16,
-        23
-      ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "wikidata_lexeme",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q20483301"
-    },
-    {
-      "clue": "Государство в Восточной Европе и Северной Азии, крупнейшее по площади в мире",
-      "answer": "РОССИЯ",
-      "display": "Россия",
-      "cells": [
-        44,
-        30,
-        76,
-        35,
-        10,
-        34
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q159"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L31687"
     }
   ]
 }
