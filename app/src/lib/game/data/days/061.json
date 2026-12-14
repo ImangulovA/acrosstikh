@@ -152,7 +152,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q184402"
     },
     {
-      "clue": "От Либерально-демократическая партия России",
+      "clue": "Партия, основанная Владимиром Жириновским (сокр.)",
       "answer": "ЛДПР",
       "display": "ЛДПР",
       "cells": [
@@ -161,8 +161,8 @@
         67,
         74
       ],
-      "clue_src": "ruwiktionary",
-      "clue_prev": "Политическая партия в Российской Федерации",
+      "clue_src": "owner",
+      "clue_prev": "От Либерально-демократическая партия России",
       "clue_license": "CC BY-SA 4.0",
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B4%D0%BF%D1%80"
     },
