@@ -37,7 +37,7 @@
       "clue_url": "https://sinonim.org/sc/21880/49"
     },
     {
-      "clue": "Химический элемент",
+      "clue": "Химический элемент, открытый известной семейной парой",
       "answer": "РАДИЙ",
       "display": "Радий",
       "cells": [
@@ -47,12 +47,12 @@
         33,
         47
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q1128"
     },
     {
-      "clue": "Состязание в каком-либо виде спорта между двумя спортсменами или двумя командами",
+      "clue": "Состязание или совпадение лайков в Тиндере",
       "answer": "МАТЧ",
       "display": "матч",
       "cells": [
@@ -61,12 +61,12 @@
         61,
         32
       ],
-      "clue_src": "ruwiktionary",
+      "clue_src": "owner",
       "clue_license": "CC BY-SA 4.0",
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BC%D0%B0%D1%82%D1%87"
     },
     {
-      "clue": "Газ, заморозивший Терминатора II",
+      "clue": "Газ, заморозивший Терминатора",
       "answer": "АЗОТ",
       "display": "Азот",
       "cells": [
@@ -75,12 +75,12 @@
         39,
         36
       ],
-      "clue_src": "crossword:sinonim.org",
+      "clue_src": "owner",
       "clue_prev": "Химический элемент с порядковым номером 7",
       "clue_url": "https://sinonim.org/sc/22929/28"
     },
     {
-      "clue": "Часть суток между вечером и утром",
+      "clue": "В песне её характеризовали как \"странную свободу\"",
       "answer": "НОЧЬ",
       "display": "ночь",
       "cells": [
@@ -89,12 +89,12 @@
         48,
         4
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L310766"
     },
     {
-      "clue": "Этноконфессиональная группа арабов в Ливане, Сирии, Иордании и Израиле",
+      "clue": "Этноконфессиональная группа арабов в Ливане, Сирии и Иордании (не Инна и Александр)",
       "answer": "ДРУЗЫ",
       "display": "Друзы",
       "cells": [
@@ -104,12 +104,12 @@
         41,
         46
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q163943"
     },
     {
-      "clue": "Укороченное ружьё или винтовка",
+      "clue": "Ружь иль винтов",
       "answer": "ОБРЕЗ",
       "display": "обрез",
       "cells": [
@@ -119,12 +119,12 @@
         49,
         52
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L136012"
     },
     {
-      "clue": "Химический элемент с порядковым номером 29, металл",
+      "clue": "Химический элемент, связанный с Кипром",
       "answer": "МЕДЬ",
       "display": "Медь",
       "cells": [
@@ -133,12 +133,12 @@
         11,
         37
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q753"
     },
     {
-      "clue": "Российская певица",
+      "clue": "Башкирская певица",
       "answer": "АЛСУ",
       "display": "Алсу",
       "cells": [
@@ -147,12 +147,12 @@
         18,
         19
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q270951"
     },
     {
-      "clue": "Восточнославянский народ, самый многочисленный в России и Европе",
+      "clue": "Народ, с которым, как долго утверждалось, постоянно рядом находится бог",
       "answer": "РУССКИЕ",
       "display": "Русские",
       "cells": [
@@ -164,12 +164,12 @@
         44,
         5
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q49542"
     },
     {
-      "clue": "Блюдо, получаемое из крахмала",
+      "clue": "Материал берегов в сказках",
       "answer": "КИСЕЛЬ",
       "display": "Кисель",
       "cells": [
@@ -180,7 +180,7 @@
         25,
         28
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q854629"
     },
@@ -199,7 +199,7 @@
       "clue_url": "https://сканворд.рф/dictionary/ёлка"
     },
     {
-      "clue": "Денежные отношения, дела",
+      "clue": "Дела или абак",
       "answer": "СЧЕТЫ",
       "display": "счёты",
       "cells": [
@@ -209,7 +209,7 @@
         34,
         54
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L168209"
     }

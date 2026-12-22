@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Американский актёр, режиссёр, музыкант, сценарист и продюсер",
+      "clue": "Мудила, попортивший немало крови бывшей жене (и пират Джек)",
       "answer": "ДЖОННИДЕПП",
       "display": "Джонни Депп",
       "cells": [
@@ -36,7 +36,7 @@
         32,
         64
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q37175"
     },
@@ -56,7 +56,7 @@
       "clue_prev": "Часть света, где лежат Франция и Италия"
     },
     {
-      "clue": "Перемещать свои воды в каком-либо направлении",
+      "clue": "Дыра в лодке или глагол, обозначающий, что будет делать в нём жидкость",
       "answer": "ТЕЧЬ",
       "display": "течь",
       "cells": [
@@ -65,12 +65,12 @@
         47,
         57
       ],
-      "clue_src": "ruwiktionary",
+      "clue_src": "owner",
       "clue_license": "CC BY-SA 4.0",
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%82%D0%B5%D1%87%D1%8C"
     },
     {
-      "clue": "Ячейка под экипировку у персонажа; место для установки камня в экипировке",
+      "clue": "Ячейка под экипировку персонажа или группа, которая пела про убитого Кенни",
       "answer": "СЛОТ",
       "display": "Слот",
       "cells": [
@@ -79,12 +79,12 @@
         54,
         56
       ],
-      "clue_src": "ruwiktionary",
+      "clue_src": "owner",
       "clue_license": "CC BY-SA 4.0",
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BB%D0%BE%D1%82"
     },
     {
-      "clue": "Группа объектов с общими характеристиками",
+      "clue": "Некоторые обманы создаются, чтобы набрать ЕГО",
       "answer": "КЛАСС",
       "display": "класс",
       "cells": [
@@ -94,7 +94,7 @@
         55,
         28
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L117139"
     },
@@ -133,7 +133,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q351"
     },
     {
-      "clue": "Бразильский футболист",
+      "clue": "Бразильский футболист (не Гарринча и не Неймар)",
       "answer": "ПЕЛЕ",
       "display": "Пеле",
       "cells": [
@@ -142,7 +142,7 @@
         21,
         26
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q12897"
     },

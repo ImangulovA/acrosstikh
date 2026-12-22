@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Американский предприниматель и политик",
+      "clue": "Противный триллионер и человек, который пытался переименовать Твиттер",
       "answer": "ИЛОНМАСК",
       "display": "Илон Маск",
       "cells": [
@@ -34,7 +34,7 @@
         65,
         60
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q317521"
     },
@@ -54,7 +54,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BC%D1%8B%D1%81%D0%BB"
     },
     {
-      "clue": "Советский и российский автор-исполнитель и композитор",
+      "clue": "Человек, который рассказал про \"Позишн №1\"",
       "answer": "КАЙМЕТОВ",
       "display": "Кай Метов",
       "cells": [
@@ -67,12 +67,12 @@
         21,
         8
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q4291812"
     },
     {
-      "clue": "Город в штате Аляска, США",
+      "clue": "Крупнейший город штата США, чей дух ничему не помог",
       "answer": "АНКОРИДЖ",
       "display": "Анкоридж",
       "cells": [
@@ -85,7 +85,7 @@
         6,
         30
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q39450"
     },
@@ -106,7 +106,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%BA"
     },
     {
-      "clue": "Полицейское звание и должность",
+      "clue": "Гаврилов, Морс или Гаджет",
       "answer": "ИНСПЕКТОР",
       "display": "инспектор",
       "cells": [
@@ -120,12 +120,12 @@
         71,
         54
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L1551486"
     },
     {
-      "clue": "Поднебесная держава",
+      "clue": "Поднебесная",
       "answer": "КИТАЙ",
       "display": "Китай",
       "cells": [
@@ -135,7 +135,7 @@
         17,
         48
       ],
-      "clue_src": "crossword:sinonim.org",
+      "clue_src": "owner",
       "clue_prev": "Государство в Восточной Азии",
       "clue_url": "https://sinonim.org/sc/4584/179"
     },
@@ -155,7 +155,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L136191"
     },
     {
-      "clue": "Страна берёзового ситца",
+      "clue": "Родина слонов, в которой особенно любят буквы \"с\", \"в\" и \"о\"",
       "answer": "РОССИЯ",
       "display": "Россия",
       "cells": [
@@ -166,7 +166,7 @@
         55,
         57
       ],
-      "clue_src": "crossword:sinonim.org",
+      "clue_src": "owner",
       "clue_prev": "Государство в Восточной Европе и Северной Азии, крупнейшее по площади в мире",
       "clue_url": "https://sinonim.org/sc/13005/91"
     },
@@ -188,7 +188,7 @@
       "clue_url": "https://sinonim.org/sc/41959/38"
     },
     {
-      "clue": "Страна на юго-западе Европы",
+      "clue": "Страна, которую упоминают, описывая ощущение от некоторых сегодняшних подсказок",
       "answer": "ИСПАНИЯ",
       "display": "Испания",
       "cells": [
@@ -200,7 +200,7 @@
         19,
         35
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q29"
     }

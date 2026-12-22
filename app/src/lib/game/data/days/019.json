@@ -56,7 +56,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q662"
     },
     {
-      "clue": "Государство в Западной Европе",
+      "clue": "Страна, известная мальчиком, который выпил много крика",
       "answer": "БЕЛЬГИЯ",
       "display": "Бельгия",
       "cells": [
@@ -68,12 +68,12 @@
         53,
         4
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q31"
     },
     {
-      "clue": "Фильм 2025 года, режиссёр -- Майкл Шэнкс",
+      "clue": "Как на русский перевели прошлогодний фильм с Элисон Бри и Дэйвом Франко",
       "answer": "ОДНОЦЕЛОЕ",
       "display": "Одно целое",
       "cells": [
@@ -87,7 +87,7 @@
         46,
         63
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q131870558"
     },
@@ -107,7 +107,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L165356"
     },
     {
-      "clue": "Ноготь у некоторых животныъ",
+      "clue": "Ноготь животных",
       "answer": "КОГОТЬ",
       "display": "коготь",
       "cells": [
@@ -118,12 +118,12 @@
         41,
         6
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L661549"
     },
     {
-      "clue": "Русский боярский род, затем царская и императорская династия",
+      "clue": "Дети Евлампии, или трупы в подвале Ипатьевского дома.",
       "answer": "РОМАНОВЫ",
       "display": "Романовы",
       "cells": [
@@ -136,7 +136,7 @@
         48,
         37
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q112707"
     },
@@ -156,7 +156,7 @@
       "clue_prev": "Часть света, где лежат Франция и Италия"
     },
     {
-      "clue": "Длинная плеть, кнут на длинном кнутовище из мелко свитых ремней, верёвок",
+      "clue": "Длинная плеть, в честь которой твои одноклассники называли \"Доширак\" и Атиллу",
       "answer": "БИЧ",
       "display": "бич",
       "cells": [
@@ -164,7 +164,7 @@
         42,
         40
       ],
-      "clue_src": "ruwiktionary",
+      "clue_src": "owner",
       "clue_license": "CC BY-SA 4.0",
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B1%D0%B8%D1%87"
     },

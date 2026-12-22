@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Американский актёр",
+      "clue": "Лицо со шрамом",
       "answer": "АЛЬПАЧИНО",
       "display": "Аль Пачино",
       "cells": [
@@ -35,12 +35,12 @@
         7,
         21
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q41163"
     },
     {
-      "clue": "Российский криминальный сериал 2024 года",
+      "clue": "В названии российского сериала это прилагательное, вероятно, отсылает к 90-м",
       "answer": "ЛИХИЕ",
       "display": "Лихие",
       "cells": [
@@ -50,7 +50,7 @@
         17,
         2
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q123956512"
     },
@@ -70,7 +70,7 @@
       "clue_prev": "Государство в Северной Африке и на Синайском полуострове Азии"
     },
     {
-      "clue": "Мир, вселенная",
+      "clue": "В честь него назван редкий цвет латте",
       "answer": "КОСМОС",
       "display": "космос",
       "cells": [
@@ -81,12 +81,12 @@
         15,
         37
       ],
-      "clue_src": "ruwiktionary",
+      "clue_src": "owner",
       "clue_license": "CC BY-SA 4.0",
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D1%81"
     },
     {
-      "clue": "Время года",
+      "clue": "Время года (не какое-то конкретное, впрочем!)",
       "answer": "СЕЗОН",
       "display": "сезон",
       "cells": [
@@ -96,7 +96,7 @@
         6,
         45
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L161626"
     },
@@ -116,7 +116,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L85948"
     },
     {
-      "clue": "Страна в Океании",
+      "clue": "Страна в Океании, чье название начинается на на",
       "answer": "НАУРУ",
       "display": "Науру",
       "cells": [
@@ -126,12 +126,12 @@
         12,
         29
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q697"
     },
     {
-      "clue": "Часть кривой линии",
+      "clue": "\"Курская ...\" или \"ра...\"",
       "answer": "ДУГА",
       "display": "дуга",
       "cells": [
@@ -140,7 +140,7 @@
         49,
         62
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Lexeme:L107825"
     },
@@ -165,7 +165,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q210398"
     },
     {
-      "clue": "Химический элемент",
+      "clue": "Химический элемент, который находится в ВОСЬМОЙ десятке и имеет 7 по шкале Мооса",
       "answer": "ОСМИЙ",
       "display": "Осмий",
       "cells": [
@@ -175,7 +175,7 @@
         69,
         53
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q751"
     },
