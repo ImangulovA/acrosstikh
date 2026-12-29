@@ -37,7 +37,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1"
     },
     {
-      "clue": "Фильм Карин Кусамы",
+      "clue": "Ужастик с Меган Фокс или причина сумасшествия Бена Аффлека",
       "answer": "ТЕЛОДЖЕННИФЕР",
       "display": "Тело Дженнифер",
       "cells": [
@@ -55,12 +55,12 @@
         58,
         39
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q861640"
     },
     {
-      "clue": "Государство на одноимённом континенте в южном полушарии",
+      "clue": "Ансамблевый фильм с Николь Кидман и Хью Джекманом, которые, как выяснилось, земляки",
       "answer": "АВСТРАЛИЯ",
       "display": "Австралия",
       "cells": [
@@ -74,12 +74,12 @@
         11,
         35
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q408"
     },
     {
-      "clue": "Название породы гладкошёрстых собак",
+      "clue": "Название породы собак или название английских собак",
       "answer": "ДОГ",
       "display": "дог",
       "cells": [
@@ -87,12 +87,12 @@
         5,
         46
       ],
-      "clue_src": "ruwiktionary",
+      "clue_src": "owner",
       "clue_license": "CC BY-SA 4.0",
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B3"
     },
     {
-      "clue": "Испанский боец смешанного стиля",
+      "clue": "Испанский боец смешанного стиля (с фамилией, как у лидерки А-студио)",
       "answer": "ИЛИЯТОПУРИЯ",
       "display": "Илия Топурия",
       "cells": [
@@ -108,12 +108,12 @@
         47,
         42
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
       "clue_url": "https://www.wikidata.org/wiki/Q97185032"
     },
     {
-      "clue": "Роман С. Кинга, названный одним местоимением",
+      "clue": "Роман Кинга или Йоко",
       "answer": "ОНО",
       "display": "Оно",
       "cells": [
@@ -121,7 +121,7 @@
         10,
         29
       ],
-      "clue_src": "crossword:sinonim.org",
+      "clue_src": "owner",
       "clue_prev": "Употребляется при обозначении предмета речи",
       "clue_url": "https://sinonim.org/sc/825/100"
     },
