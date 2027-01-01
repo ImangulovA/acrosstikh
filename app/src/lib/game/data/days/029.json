@@ -37,7 +37,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q122248"
     },
     {
-      "clue": "Единица измерения объёма",
+      "clue": "Кубический дециметр",
       "answer": "ЛИТР",
       "display": "Литр",
       "cells": [
@@ -46,12 +46,13 @@
         50,
         21
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q11582"
+      "clue_url": "https://www.wikidata.org/wiki/Q11582",
+      "clue_prev": "Единица измерения объёма"
     },
     {
-      "clue": "Современный раздел математики",
+      "clue": "Раздел математики, который подойдёт для Ковальски",
       "answer": "АНАЛИЗ",
       "display": "анализ",
       "cells": [
@@ -62,9 +63,10 @@
         49,
         20
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L86242"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L86242",
+      "clue_prev": "Современный раздел математики"
     },
     {
       "clue": "Пластичное вещество, вырабатываемое пчёлами",
@@ -96,7 +98,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B1%D0%B5%D0%B3"
     },
     {
-      "clue": "Американская рождественская комедия 1990 года режиссёра Криса Коламбуса",
+      "clue": "КЕВИН!",
       "answer": "ОДИНДОМА",
       "display": "Один дома",
       "cells": [
@@ -109,9 +111,10 @@
         60,
         71
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q105031"
+      "clue_url": "https://www.wikidata.org/wiki/Q105031",
+      "clue_prev": "Американская рождественская комедия 1990 года режиссёра Криса Коламбуса"
     },
     {
       "clue": "Итальянский виноградный алкогольный напиток",
@@ -130,7 +133,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q693078"
     },
     {
-      "clue": "Изображение, оставшееся на чём-либо от надавливания другого предмета; след",
+      "clue": "Худого плеча на кафеле или пальцев",
       "answer": "ОТПЕЧАТОК",
       "display": "отпечаток",
       "cells": [
@@ -144,9 +147,10 @@
         32,
         30
       ],
-      "clue_src": "ruwiktionary",
+      "clue_src": "owner",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%BE%D0%BA"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%BE%D0%BA",
+      "clue_prev": "Изображение, оставшееся на чём-либо от надавливания другого предмета; след"
     },
     {
       "clue": "Мужское германское имя",
@@ -210,7 +214,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q654"
     },
     {
-      "clue": "Американский актёр и писатель",
+      "clue": "Бывший Умы Турман, которого я постоянно из-за фамилии путал со скейтбордистом",
       "answer": "ИТАНХОУК",
       "display": "Итан Хоук",
       "cells": [
@@ -223,9 +227,10 @@
         37,
         79
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q484615"
+      "clue_url": "https://www.wikidata.org/wiki/Q484615",
+      "clue_prev": "Американский актёр и писатель"
     },
     {
       "clue": "Англоамериканская единица измерения расстояния",

@@ -1,253 +1,189 @@
 {
   "format": "acrostic/1",
-  "id": "dyk-111",
-  "title": "Знаете ли вы 111",
-  "date": null,
-  "fact": "Бургундский герцог положил начало винному региону, запретив сажать высокоурожайный сорт винограда.",
-  "key": "винному региону",
+  "fact": "Для своих детей Диккенс пересказал не только историю Англии, но и Новый Завет.",
+  "key": "пересказал",
   "key_src": "bold_link_text",
   "key_note": "о ком или о чём этот факт",
   "source": {
-    "title": "Википедия: Божоле (аппелласьон)",
-    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%B6%D0%BE%D0%BB%D0%B5_%28%D0%B0%D0%BF%D0%BF%D0%B5%D0%BB%D0%BB%D0%B0%D1%81%D1%8C%D0%BE%D0%BD%29"
+    "title": "Википедия: Жизнь Господа нашего Иисуса Христа",
+    "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D0%B7%D0%BD%D1%8C_%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%B0_%D0%BD%D0%B0%D1%88%D0%B5%D0%B3%D0%BE_%D0%98%D0%B8%D1%81%D1%83%D1%81%D0%B0_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%B0"
   },
   "author": "Факт: русской Википедии, рубрика «Знаете ли вы», CC BY-SA 4.0",
   "fact_src": {
-    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2026-09#30_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_%E2%80%94_2_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F",
+    "archive_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82:%D0%97%D0%BD%D0%B0%D0%B5%D1%82%D0%B5_%D0%BB%D0%B8_%D0%B2%D1%8B/%D0%90%D1%80%D1%85%D0%B8%D0%B2_%D1%80%D1%83%D0%B1%D1%80%D0%B8%D0%BA%D0%B8/2025-06#21%E2%80%9424_%D0%B8%D1%8E%D0%BD%D1%8F",
     "license": "CC BY-SA 4.0",
-    "subject_pv_monthly": 252,
-    "ui_lab_id": "dyk-07",
-    "reorder_src": "day-010"
+    "subject_pv_monthly": 181,
+    "ui_lab_id": "dyk-77",
+    "reorder_src": "day-079"
   },
   "clues": [
     {
-      "clue": "Город России, основанный шведами",
-      "answer": "ВЫБОРГ",
-      "display": "Выборг",
-      "cells": [
-        59,
-        60,
-        1,
-        75,
-        3,
-        82
-      ],
-      "clue_src": "crossword:sinonim.org",
-      "clue_prev": "Город в России",
-      "clue_url": "https://sinonim.org/sc/40680/5"
-    },
-    {
-      "clue": "Крепкий заострённый стержень или шип из твёрдого материала",
-      "answer": "ИГЛА",
-      "display": "Игла",
-      "cells": [
-        10,
-        12,
-        29,
-        86
-      ],
-      "clue_src": "ruwiktionary",
-      "clue_prev": "Инструмент шитья",
-      "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B3%D0%BB%D0%B0"
-    },
-    {
-      "clue": "Американский актёр",
-      "answer": "НИКОЛАСКЕЙДЖ",
-      "display": "Николас Кейдж",
-      "cells": [
-        34,
-        23,
-        63,
-        35,
-        20,
-        69,
-        8,
-        9,
-        13,
-        70,
-        7,
-        68
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q42869"
-    },
-    {
-      "clue": "Бытовой режущий инструмент",
-      "answer": "НОЖНИЦЫ",
-      "display": "ножницы",
-      "cells": [
-        80,
-        67,
-        22,
-        6,
-        79,
-        15,
-        72
-      ],
-      "clue_src": "wikidata_lexeme",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L9436"
-    },
-    {
-      "clue": "Отражение нападения",
-      "answer": "ОТПОР",
-      "display": "отпор",
+      "clue": "Белорусский вокально-инструментальный ансамбль",
+      "answer": "ПЕСНЯРЫ",
+      "display": "Песняры",
       "cells": [
         21,
-        50,
+        12,
+        4,
+        55,
+        3,
+        23,
+        58
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q48875"
+    },
+    {
+      "clue": "Японский аниме-сериал про гигантских биороботов",
+      "answer": "ЕВАНГЕЛИОН",
+      "display": "Евангелион",
+      "cells": [
         18,
-        16,
-        66
+        62,
+        29,
+        52,
+        48,
+        32,
+        30,
+        54,
+        34,
+        47
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Аниме-сериал, выпускавшийся студией Gainax и манга в жанре сэйнэн",
+      "clue_url": "https://sinonim.org/sc/194331/1"
+    },
+    {
+      "clue": "Высота стоящего человека или животного",
+      "answer": "РОСТ",
+      "display": "рост",
+      "cells": [
+        43,
+        53,
+        20,
+        64
       ],
       "clue_src": "ruwiktionary",
       "clue_license": "CC BY-SA 4.0",
-      "clue_url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BF%D0%BE%D1%80"
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%80%D0%BE%D1%81%D1%82"
     },
     {
-      "clue": "Один из двух ладов гармонической тональности",
-      "answer": "МАЖОР",
-      "display": "Мажор",
+      "clue": "Млекопитающее из отряда однопроходных",
+      "answer": "ЕХИДНА",
+      "display": "Ехидна",
       "cells": [
-        36,
-        56,
-        55,
-        81,
-        83
+        10,
+        8,
+        44,
+        9,
+        19,
+        46
       ],
       "clue_src": "wikidata_lexeme",
-      "clue_prev": "Музыкальное качество",
+      "clue_prev": "Семейство млекопитающих из отряда однопроходных",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L124780"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L144542"
     },
     {
-      "clue": "Простое вещество, металл",
-      "answer": "УРАН",
-      "display": "Уран",
+      "clue": "Современник и наблюдатель чего-либо",
+      "answer": "СВИДЕТЕЛЬ",
+      "display": "свидетель",
       "cells": [
-        37,
-        38,
-        54,
-        25
+        25,
+        5,
+        15,
+        14,
+        22,
+        11,
+        63,
+        2,
+        36
       ],
-      "clue_src": "wikidata_lexeme",
-      "clue_prev": "Химический элемент",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L34893"
+      "clue_src": "ruwiktionary",
+      "clue_license": "CC BY-SA 4.0",
+      "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B2%D0%B8%D0%B4%D0%B5%D1%82%D0%B5%D0%BB%D1%8C"
     },
     {
-      "clue": "Единица СИ, в которой полный угол равен 2π",
-      "answer": "РАДИАН",
-      "display": "Радиан",
+      "clue": "Амфитеатр в Риме, Италия",
+      "answer": "КОЛИЗЕЙ",
+      "display": "Колизей",
       "cells": [
-        48,
-        46,
-        85,
-        32,
+        16,
+        6,
+        35,
+        50,
         28,
-        43
+        24,
+        13
       ],
-      "clue_src": "crossword:ru.wikipedia.org",
-      "clue_prev": "Единица плоского угла",
-      "clue_url": "https://ru.wikipedia.org/wiki/Радиан"
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q10285"
     },
     {
-      "clue": "\"Старая\" соседка Азии",
-      "answer": "ЕВРОПА",
-      "display": "Европа",
+      "clue": "Площадка для бесплатных объявлений",
+      "answer": "АВИТО",
+      "display": "Авито",
+      "cells": [
+        61,
+        57,
+        39,
+        41,
+        56
+      ],
+      "clue_src": "crossword:sinonim.org",
+      "clue_prev": "Российский интернет-сервис объявлений",
+      "clue_url": "https://sinonim.org/sc/139091/0"
+    },
+    {
+      "clue": "Присособление для защиты от дождя и солнца",
+      "answer": "ЗОНТИК",
+      "display": "зонтик",
+      "cells": [
+        60,
+        42,
+        31,
+        33,
+        51,
+        37
+      ],
+      "clue_src": "wikidata_lexeme",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L111471"
+    },
+    {
+      "clue": "Японское боевое искусство, созданное О-сэнсэем",
+      "answer": "АЙКИДО",
+      "display": "Айкидо",
+      "cells": [
+        27,
+        59,
+        26,
+        7,
+        1,
+        38
+      ],
+      "clue_src": "wikidata_desc",
+      "clue_license": "CC0 1.0",
+      "clue_url": "https://www.wikidata.org/wiki/Q43114"
+    },
+    {
+      "clue": "Единица измерения освещённости в СИ",
+      "answer": "ЛЮКС",
+      "display": "люкс",
       "cells": [
         49,
-        52,
-        76,
-        42,
-        47,
-        84
-      ],
-      "clue_src": "crossword:sinonim.org",
-      "clue_prev": "Часть света, где лежат Франция и Италия",
-      "clue_url": "https://sinonim.org/sc/4609/168"
-    },
-    {
-      "clue": "Справочно-информационный интернет-портал России",
-      "answer": "ГОСУСЛУГИ",
-      "display": "Госуслуги",
-      "cells": [
-        4,
-        19,
-        74,
-        5,
-        61,
-        24,
-        44,
-        17,
-        41
-      ],
-      "clue_src": "wikidata_desc",
-      "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q4373230"
-    },
-    {
-      "clue": "Сериал о затерянном в лесу городке, из которого невозможно уехать",
-      "answer": "ИЗВНЕ",
-      "display": "Извне",
-      "cells": [
-        51,
         45,
-        31,
-        71,
-        39
-      ],
-      "clue_src": "crossword:ru.wikipedia.org",
-      "clue_prev": "Снаружи, с внешней, наружной стороны, из-за пределов, границ чего-либо",
-      "clue_url": "https://ru.wikipedia.org/wiki/Извне_(телесериал)"
-    },
-    {
-      "clue": "Нечто устаревшее, не модное, в устах молодёжи",
-      "answer": "ОТСТОЙ",
-      "display": "отстой",
-      "cells": [
-        30,
-        77,
-        53,
-        57,
-        62,
-        73
-      ],
-      "clue_src": "crossword:sinonim.org",
-      "clue_prev": "Сленг нечто плохое, низкокачественное",
-      "clue_url": "https://sinonim.org/sc/52715/41"
-    },
-    {
-      "clue": "День и … -- сутки прочь",
-      "answer": "НОЧЬ",
-      "display": "ночь",
-      "cells": [
-        33,
-        64,
-        27,
-        58
-      ],
-      "clue_src": "crossword:sinonim.org",
-      "clue_prev": "Часть суток между вечером и утром",
-      "clue_url": "https://sinonim.org/sc/6013/187"
-    },
-    {
-      "clue": "Государство в Южной Америке",
-      "answer": "УРУГВАЙ",
-      "display": "Уругвай",
-      "cells": [
-        2,
-        14,
-        65,
-        40,
-        78,
-        26,
-        11
+        17,
+        40
       ],
       "clue_src": "wikidata_desc",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q77"
+      "clue_url": "https://www.wikidata.org/wiki/Q179836"
     }
-  ]
+  ],
+  "id": "dyk-111",
+  "title": "Знаете ли вы 111",
+  "date": null
 }

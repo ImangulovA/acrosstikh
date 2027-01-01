@@ -21,7 +21,7 @@
   },
   "clues": [
     {
-      "clue": "Субъект Российской Федерации",
+      "clue": "Цӕгат Ирыстон — это...",
       "answer": "СЕВЕРНАЯОСЕТИЯ",
       "display": "Северная Осетия",
       "cells": [
@@ -40,12 +40,13 @@
         38,
         66
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q5237"
+      "clue_url": "https://www.wikidata.org/wiki/Q5237",
+      "clue_prev": "Субъект Российской Федерации"
     },
     {
-      "clue": "Суперзлодей из комиксов Marvel",
+      "clue": "Суперзлодей, который все 2010-е собирал себе перчатку",
       "answer": "ТАНОС",
       "display": "Танос",
       "cells": [
@@ -55,9 +56,10 @@
         54,
         80
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q2276627"
+      "clue_url": "https://www.wikidata.org/wiki/Q2276627",
+      "clue_prev": "Суперзлодей из комиксов Marvel"
     },
     {
       "clue": "Государство в Южной Европе",
@@ -98,7 +100,7 @@
       "clue_url": "https://www.wikidata.org/wiki/Q11990"
     },
     {
-      "clue": "Аллотропная модификация химического элемента-кислорода",
+      "clue": "Аллотропная модификация кислорода, или стример, создавший «Тихого Дена»",
       "answer": "ОЗОН",
       "display": "Озон",
       "cells": [
@@ -107,12 +109,13 @@
         26,
         24
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q36933"
+      "clue_url": "https://www.wikidata.org/wiki/Q36933",
+      "clue_prev": "Аллотропная модификация химического элемента-кислорода"
     },
     {
-      "clue": "Американский писатель, журналист и общественный деятель",
+      "clue": "Американский писатель, слухи о смерти которого соответствуют действительности",
       "answer": "МАРКТВЕН",
       "display": "Марк Твен",
       "cells": [
@@ -125,12 +128,13 @@
         42,
         37
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q7245"
+      "clue_url": "https://www.wikidata.org/wiki/Q7245",
+      "clue_prev": "Американский писатель, журналист и общественный деятель"
     },
     {
-      "clue": "Государство в Юго-Восточной Азии",
+      "clue": "Государство в Юго-Восточной Азии, где Кхинг Хнин Вай просто хотела позаниматься аэробикой, но кое-что ей помешало",
       "answer": "МЬЯНМА",
       "display": "Мьянма",
       "cells": [
@@ -141,9 +145,10 @@
         56,
         75
       ],
-      "clue_src": "wikidata_desc",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Q836"
+      "clue_url": "https://www.wikidata.org/wiki/Q836",
+      "clue_prev": "Государство в Юго-Восточной Азии"
     },
     {
       "clue": "Некоторый класс отображений в математике",
@@ -180,7 +185,7 @@
       "clue_url": "https://ru.wiktionary.org/wiki/%D1%81%D1%83%D0%BF%D1%80%D1%83%D0%B3"
     },
     {
-      "clue": "Группа из 1000 объектов",
+      "clue": "Количество, которое, конечно, кратко кличут «к»",
       "answer": "ТЫСЯЧА",
       "display": "тысяча",
       "cells": [
@@ -191,9 +196,10 @@
         22,
         77
       ],
-      "clue_src": "wikidata_lexeme",
+      "clue_src": "owner",
       "clue_license": "CC0 1.0",
-      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L172201"
+      "clue_url": "https://www.wikidata.org/wiki/Lexeme:L172201",
+      "clue_prev": "Группа из 1000 объектов"
     },
     {
       "clue": "Комната, где актёры готовятся к выходу на сцену",
